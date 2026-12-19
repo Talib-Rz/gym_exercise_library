@@ -1,0 +1,170 @@
+{
+  "version": 1,
+  "plans": [
+    {
+      "id": "362c5b2ee1364a47a9492e132c6014b0",
+      "name": "Day 01 - Monday - Chest & Triceps",
+      "exercises": [
+        {
+          "group": "chest",
+          "section": "middle_and_lower_chest",
+          "filename": "flat_barbell_bench_press.gif"
+        },
+        {
+          "group": "chest",
+          "section": "middle_and_lower_chest",
+          "filename": "flat_cable_fly.gif"
+        },
+        {
+          "group": "chest",
+          "section": "upper_chest",
+          "filename": "incline_dumbbell_bench_press.gif"
+        },
+        {
+          "group": "triceps",
+          "section": "lateral_head",
+          "filename": "rope_triceps_pushdown.gif"
+        },
+        {
+          "group": "triceps",
+          "section": "long_head",
+          "filename": "overhead_dumbbell_triceps_extension.gif"
+        }
+      ]
+    },
+    {
+      "id": "1866417a3b1244b18b166f48f0921da3",
+      "name": "Day 02 - Tuesday - Back & Biceps",
+      "exercises": [
+        {
+          "group": "back",
+          "section": "lats",
+          "filename": "seated_cable_row.gif"
+        },
+        {
+          "group": "back",
+          "section": "lats",
+          "filename": "single_arm_dumbbell_row.gif"
+        },
+        {
+          "group": "back",
+          "section": "lats",
+          "filename": "wide_grip_lat_pulldown.gif"
+        },
+        {
+          "group": "biceps",
+          "section": "additional_exercises",
+          "filename": "hammer_curl.gif"
+        },
+        {
+          "group": "biceps",
+          "section": "long_head",
+          "filename": "standing_barbell_curl.gif"
+        }
+      ]
+    },
+    {
+      "id": "3fe3772366e14017aecf58322546bae1",
+      "name": "Day 03 - Wednesday - Shoulders & Forearms",
+      "exercises": [
+        {
+          "group": "forearms",
+          "section": "wrist_extensors",
+          "filename": "reverse_dumbbell_wrist_curl.gif"
+        },
+        {
+          "group": "forearms",
+          "section": "wrist_flexors",
+          "filename": "dumbbell_wrist_curl.gif"
+        },
+        {
+          "group": "shoulders",
+          "section": "front_deltoid",
+          "filename": "seated_dumbbell_shoulder_press.gif"
+        },
+        {
+          "group": "shoulders",
+          "section": "rear_deltoid",
+          "filename": "reverse_pec_deck.gif"
+        },
+        {
+          "group": "shoulders",
+          "section": "side_deltoid",
+          "filename": "standing_dumbbell_lateral_raise.gif"
+        }
+      ]
+    },
+    {
+      "id": "ab69e2f69a564b9dadc00d1b9717dc9d",
+      "name": "Day 04 - Thursday - Legs",
+      "exercises": [
+        {
+          "group": "legs",
+          "section": "calves",
+          "filename": "standing_machine_calf_raise.gif"
+        },
+        {
+          "group": "legs",
+          "section": "glutes",
+          "filename": "deep_squats.gif"
+        },
+        {
+          "group": "legs",
+          "section": "glutes",
+          "filename": "romanian_deadlift.gif"
+        },
+        {
+          "group": "legs",
+          "section": "hamstrings",
+          "filename": "romanian_deadlift.gif"
+        },
+        {
+          "group": "legs",
+          "section": "hamstrings",
+          "filename": "seated_leg_curl.gif"
+        },
+        {
+          "group": "legs",
+          "section": "quadriceps",
+          "filename": "barbell_back_squat.gif"
+        },
+        {
+          "group": "legs",
+          "section": "quadriceps",
+          "filename": "leg_press.gif"
+        }
+      ]
+    },
+    {
+      "id": "e6de19331d29425791e59eee703e1048",
+      "name": "Day 05 - Friday - Abs & Core",
+      "exercises": [
+        {
+          "group": "abs_and_core",
+          "section": "obliques",
+          "filename": "bicycle_crunches.gif"
+        },
+        {
+          "group": "abs_and_core",
+          "section": "rectus_abdominis",
+          "filename": "cable_crunch.gif"
+        },
+        {
+          "group": "abs_and_core",
+          "section": "rectus_abdominis",
+          "filename": "hanging_leg_raises.gif"
+        },
+        {
+          "group": "abs_and_core",
+          "section": "transverse_abdominis",
+          "filename": "ab_wheel_rollout.gif"
+        },
+        {
+          "group": "abs_and_core",
+          "section": "transverse_abdominis",
+          "filename": "dead_bug.gif"
+        }
+      ]
+    }
+  ]
+}

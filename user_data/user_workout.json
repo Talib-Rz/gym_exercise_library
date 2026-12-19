@@ -1,0 +1,8061 @@
+{
+  "version": 1,
+  "workouts": [
+    {
+      "id": "17f29656e7334d08ac42d0882711893e",
+      "date": "2026-09-21",
+      "exercise": {
+        "group": "chest",
+        "section": "middle_and_lower_chest",
+        "filename": "flat_cable_fly.gif"
+      },
+      "equipment": "cable",
+      "sets": [
+        {
+          "reps": 13,
+          "weight_kg": 12.5
+        },
+        {
+          "reps": 12,
+          "weight_kg": 12.5
+        },
+        {
+          "reps": 11,
+          "weight_kg": 12.5
+        }
+      ]
+    },
+    {
+      "id": "32f430c7fd6c4981a3fea8c8ba54a00f",
+      "date": "2026-09-21",
+      "exercise": {
+        "group": "triceps",
+        "section": "lateral_head",
+        "filename": "rope_triceps_pushdown.gif"
+      },
+      "equipment": "cable",
+      "sets": [
+        {
+          "reps": 13,
+          "weight_kg": 22.5
+        },
+        {
+          "reps": 12,
+          "weight_kg": 22.5
+        },
+        {
+          "reps": 11,
+          "weight_kg": 22.5
+        }
+      ]
+    },
+    {
+      "id": "51f68570e9864872856bedb030c86544",
+      "date": "2026-09-21",
+      "exercise": {
+        "group": "chest",
+        "section": "upper_chest",
+        "filename": "incline_dumbbell_bench_press.gif"
+      },
+      "equipment": "dumbbell",
+      "sets": [
+        {
+          "reps": 10,
+          "weight_kg": 20.0
+        },
+        {
+          "reps": 9,
+          "weight_kg": 20.0
+        },
+        {
+          "reps": 8,
+          "weight_kg": 20.0
+        }
+      ]
+    },
+    {
+      "id": "7c836aef1f454feea9bd4be46106db0a",
+      "date": "2026-09-21",
+      "exercise": {
+        "group": "chest",
+        "section": "middle_and_lower_chest",
+        "filename": "flat_barbell_bench_press.gif"
+      },
+      "equipment": "barbell",
+      "sets": [
+        {
+          "reps": 8,
+          "weight_kg": 55.0
+        },
+        {
+          "reps": 7,
+          "weight_kg": 55.0
+        },
+        {
+          "reps": 6,
+          "weight_kg": 55.0
+        },
+        {
+          "reps": 5,
+          "weight_kg": 55.0
+        }
+      ]
+    },
+    {
+      "id": "fe94d9fde8814a7587b774975d64c6f0",
+      "date": "2026-09-21",
+      "exercise": {
+        "group": "triceps",
+        "section": "long_head",
+        "filename": "overhead_dumbbell_triceps_extension.gif"
+      },
+      "equipment": "dumbbell",
+      "sets": [
+        {
+          "reps": 11,
+          "weight_kg": 16.0
+        },
+        {
+          "reps": 10,
+          "weight_kg": 16.0
+        },
+        {
+          "reps": 9,
+          "weight_kg": 16.0
+        }
+      ]
+    },
+    {
+      "id": "0f74b551b2844b2fbf61701a586a5140",
+      "date": "2026-09-22",
+      "exercise": {
+        "group": "back",
+        "section": "lats",
+        "filename": "wide_grip_lat_pulldown.gif"
+      },
+      "equipment": "cable",
+      "sets": [
+        {
+          "reps": 10,
+          "weight_kg": 45.0
+        },
+        {
+          "reps": 9,
+          "weight_kg": 45.0
+        },
+        {
+          "reps": 8,
+          "weight_kg": 45.0
+        },
+        {
+          "reps": 7,
+          "weight_kg": 45.0
+        }
+      ]
+    },
+    {
+      "id": "360555b97a0d4482a5da78fa7b958556",
+      "date": "2026-09-22",
+      "exercise": {
+        "group": "biceps",
+        "section": "additional_exercises",
+        "filename": "hammer_curl.gif"
+      },
+      "equipment": "dumbbell",
+      "sets": [
+        {
+          "reps": 13,
+          "weight_kg": 10.0
+        },
+        {
+          "reps": 12,
+          "weight_kg": 10.0
+        },
+        {
+          "reps": 11,
+          "weight_kg": 10.0
+        }
+      ]
+    },
+    {
+      "id": "38a04ce8c4444526a9987988fed3fb20",
+      "date": "2026-09-22",
+      "exercise": {
+        "group": "back",
+        "section": "lats",
+        "filename": "seated_cable_row.gif"
+      },
+      "equipment": "cable",
+      "sets": [
+        {
+          "reps": 11,
+          "weight_kg": 42.5
+        },
+        {
+          "reps": 10,
+          "weight_kg": 42.5
+        },
+        {
+          "reps": 9,
+          "weight_kg": 42.5
+        }
+      ]
+    },
+    {
+      "id": "3fcdbbdad0444b0aa67b857e07ce5d77",
+      "date": "2026-09-22",
+      "exercise": {
+        "group": "back",
+        "section": "lats",
+        "filename": "single_arm_dumbbell_row.gif"
+      },
+      "equipment": "dumbbell",
+      "sets": [
+        {
+          "reps": 11,
+          "weight_kg": 22.0
+        },
+        {
+          "reps": 10,
+          "weight_kg": 22.0
+        },
+        {
+          "reps": 9,
+          "weight_kg": 22.0
+        }
+      ]
+    },
+    {
+      "id": "5db8c6efc9614f069ae9bec5cdad9b3c",
+      "date": "2026-09-22",
+      "exercise": {
+        "group": "biceps",
+        "section": "long_head",
+        "filename": "standing_barbell_curl.gif"
+      },
+      "equipment": "barbell",
+      "sets": [
+        {
+          "reps": 11,
+          "weight_kg": 20.0
+        },
+        {
+          "reps": 10,
+          "weight_kg": 20.0
+        },
+        {
+          "reps": 9,
+          "weight_kg": 20.0
+        }
+      ]
+    },
+    {
+      "id": "5aac54eb61af400782261d5d1d75a43b",
+      "date": "2026-09-23",
+      "exercise": {
+        "group": "shoulders",
+        "section": "front_deltoid",
+        "filename": "seated_dumbbell_shoulder_press.gif"
+      },
+      "equipment": "dumbbell",
+      "sets": [
+        {
+          "reps": 11,
+          "weight_kg": 16.0
+        },
+        {
+          "reps": 10,
+          "weight_kg": 16.0
+        },
+        {
+          "reps": 9,
+          "weight_kg": 16.0
+        },
+        {
+          "reps": 8,
+          "weight_kg": 16.0
+        }
+      ]
+    },
+    {
+      "id": "69926b43ce4f424dabb5411e721d4d43",
+      "date": "2026-09-23",
+      "exercise": {
+        "group": "forearms",
+        "section": "wrist_flexors",
+        "filename": "dumbbell_wrist_curl.gif"
+      },
+      "equipment": "dumbbell",
+      "sets": [
+        {
+          "reps": 16,
+          "weight_kg": 8.0
+        },
+        {
+          "reps": 15,
+          "weight_kg": 8.0
+        },
+        {
+          "reps": 14,
+          "weight_kg": 8.0
+        }
+      ]
+    },
+    {
+      "id": "8320a9e79415402fb74897509b49215e",
+      "date": "2026-09-23",
+      "exercise": {
+        "group": "forearms",
+        "section": "wrist_extensors",
+        "filename": "reverse_dumbbell_wrist_curl.gif"
+      },
+      "equipment": "dumbbell",
+      "sets": [
+        {
+          "reps": 15,
+          "weight_kg": 5.0
+        },
+        {
+          "reps": 14,
+          "weight_kg": 5.0
+        },
+        {
+          "reps": 13,
+          "weight_kg": 5.0
+        }
+      ]
+    },
+    {
+      "id": "83cfad7f50d94a3b8a3b06b84c131989",
+      "date": "2026-09-23",
+      "exercise": {
+        "group": "shoulders",
+        "section": "side_deltoid",
+        "filename": "standing_dumbbell_lateral_raise.gif"
+      },
+      "equipment": "dumbbell",
+      "sets": [
+        {
+          "reps": 12,
+          "weight_kg": 7.0
+        },
+        {
+          "reps": 11,
+          "weight_kg": 7.0
+        },
+        {
+          "reps": 10,
+          "weight_kg": 7.0
+        }
+      ]
+    },
+    {
+      "id": "d0bfc865aad443c4a8f02494e07fcc2e",
+      "date": "2026-09-23",
+      "exercise": {
+        "group": "shoulders",
+        "section": "rear_deltoid",
+        "filename": "reverse_pec_deck.gif"
+      },
+      "equipment": "machine",
+      "sets": [
+        {
+          "reps": 11,
+          "weight_kg": 25.0
+        },
+        {
+          "reps": 10,
+          "weight_kg": 25.0
+        },
+        {
+          "reps": 9,
+          "weight_kg": 25.0
+        }
+      ]
+    },
+    {
+      "id": "62e049f29871439d96419fdb4ed6732c",
+      "date": "2026-09-24",
+      "exercise": {
+        "group": "legs",
+        "section": "hamstrings",
+        "filename": "seated_leg_curl.gif"
+      },
+      "equipment": "machine",
+      "sets": [
+        {
+          "reps": 12,
+          "weight_kg": 30.0
+        },
+        {
+          "reps": 11,
+          "weight_kg": 30.0
+        },
+        {
+          "reps": 10,
+          "weight_kg": 30.0
+        }
+      ]
+    },
+    {
+      "id": "67ae822378434b9894017968030a5597",
+      "date": "2026-09-24",
+      "exercise": {
+        "group": "legs",
+        "section": "hamstrings",
+        "filename": "romanian_deadlift.gif"
+      },
+      "equipment": "barbell",
+      "sets": [
+        {
+          "reps": 9,
+          "weight_kg": 60.0
+        },
+        {
+          "reps": 8,
+          "weight_kg": 60.0
+        },
+        {
+          "reps": 7,
+          "weight_kg": 60.0
+        }
+      ]
+    },
+    {
+      "id": "7ec345f7da2e4db0a2f11bee404085c4",
+      "date": "2026-09-24",
+      "exercise": {
+        "group": "legs",
+        "section": "quadriceps",
+        "filename": "barbell_back_squat.gif"
+      },
+      "equipment": "barbell",
+      "sets": [
+        {
+          "reps": 8,
+          "weight_kg": 65.0
+        },
+        {
+          "reps": 7,
+          "weight_kg": 65.0
+        },
+        {
+          "reps": 6,
+          "weight_kg": 65.0
+        },
+        {
+          "reps": 5,
+          "weight_kg": 65.0
+        }
+      ]
+    },
+    {
+      "id": "933a0249478e409a93a8b205fd0d0f0a",
+      "date": "2026-09-24",
+      "exercise": {
+        "group": "legs",
+        "section": "quadriceps",
+        "filename": "leg_press.gif"
+      },
+      "equipment": "machine",
+      "sets": [
+        {
+          "reps": 10,
+          "weight_kg": 100.0
+        },
+        {
+          "reps": 9,
+          "weight_kg": 100.0
+        },
+        {
+          "reps": 8,
+          "weight_kg": 100.0
+        }
+      ]
+    },
+    {
+      "id": "d4223920d8b84c3599edb8049b0d4f62",
+      "date": "2026-09-24",
+      "exercise": {
+        "group": "legs",
+        "section": "calves",
+        "filename": "standing_machine_calf_raise.gif"
+      },
+      "equipment": "machine",
+      "sets": [
+        {
+          "reps": 15,
+          "weight_kg": 40.0
+        },
+        {
+          "reps": 14,
+          "weight_kg": 40.0
+        },
+        {
+          "reps": 13,
+          "weight_kg": 40.0
+        }
+      ]
+    },
+    {
+      "id": "016a790decaf4208ae1b39bae5793600",
+      "date": "2026-09-25",
+      "exercise": {
+        "group": "abs_and_core",
+        "section": "obliques",
+        "filename": "bicycle_crunches.gif"
+      },
+      "equipment": "bodyweight",
+      "sets": [
+        {
+          "reps": 19,
+          "weight_kg": null
+        },
+        {
+          "reps": 18,
+          "weight_kg": null
+        },
+        {
+          "reps": 17,
+          "weight_kg": null
+        }
+      ]
+    },
+    {
+      "id": "527b4e35172047f2add1eb9769d6fa2f",
+      "date": "2026-09-25",
+      "exercise": {
+        "group": "abs_and_core",
+        "section": "transverse_abdominis",
+        "filename": "ab_wheel_rollout.gif"
+      },
+      "equipment": "other",
+      "sets": [
+        {
+          "reps": 9,
+          "weight_kg": null
+        },
+        {
+          "reps": 8,
+          "weight_kg": null
+        },
+        {
+          "reps": 7,
+          "weight_kg": null
+        }
+      ]
+    },
+    {
+      "id": "619f12bd9ee94657a8aea31d12538990",
+      "date": "2026-09-25",
+      "exercise": {
+        "group": "abs_and_core",
+        "section": "rectus_abdominis",
+        "filename": "cable_crunch.gif"
+      },
+      "equipment": "cable",
+      "sets": [
+        {
+          "reps": 11,
+          "weight_kg": 25.0
+        },
+        {
+          "reps": 10,
+          "weight_kg": 25.0
+        },
+        {
+          "reps": 9,
+          "weight_kg": 25.0
+        }
+      ]
+    },
+    {
+      "id": "c33d9360e11b48408b37eb5a4b3f9649",
+      "date": "2026-09-25",
+      "exercise": {
+        "group": "abs_and_core",
+        "section": "transverse_abdominis",
+        "filename": "dead_bug.gif"
+      },
+      "equipment": "bodyweight",
+      "sets": [
+        {
+          "reps": 13,
+          "weight_kg": null
+        },
+        {
+          "reps": 12,
+          "weight_kg": null
+        },
+        {
+          "reps": 11,
+          "weight_kg": null
+        }
+      ]
+    },
+    {
+      "id": "e806a0f46f494f83981e08df8d19cc15",
+      "date": "2026-09-25",
+      "exercise": {
+        "group": "abs_and_core",
+        "section": "rectus_abdominis",
+        "filename": "hanging_leg_raises.gif"
+      },
+      "equipment": "bodyweight",
+      "sets": [
+        {
+          "reps": 9,
+          "weight_kg": null
+        },
+        {
+          "reps": 8,
+          "weight_kg": null
+        },
+        {
+          "reps": 7,
+          "weight_kg": null
+        }
+      ]
+    },
+    {
+      "id": "4bf44d1647cf49c392a8ebf2e088d2de",
+      "date": "2026-09-28",
+      "exercise": {
+        "group": "triceps",
+        "section": "lateral_head",
+        "filename": "rope_triceps_pushdown.gif"
+      },
+      "equipment": "cable",
+      "sets": [
+        {
+          "reps": 12,
+          "weight_kg": 22.5
+        },
+        {
+          "reps": 11,
+          "weight_kg": 22.5
+        },
+        {
+          "reps": 10,
+          "weight_kg": 22.5
+        }
+      ]
+    },
+    {
+      "id": "509977dacf264f05838b7fe3a51537ca",
+      "date": "2026-09-28",
+      "exercise": {
+        "group": "chest",
+        "section": "middle_and_lower_chest",
+        "filename": "flat_barbell_bench_press.gif"
+      },
+      "equipment": "barbell",
+      "sets": [
+        {
+          "reps": 7,
+          "weight_kg": 55.0
+        },
+        {
+          "reps": 6,
+          "weight_kg": 55.0
+        },
+        {
+          "reps": 5,
+          "weight_kg": 55.0
+        },
+        {
+          "reps": 4,
+          "weight_kg": 55.0
+        }
+      ]
+    },
+    {
+      "id": "7060045384c64101a704f872209c8f1f",
+      "date": "2026-09-28",
+      "exercise": {
+        "group": "chest",
+        "section": "middle_and_lower_chest",
+        "filename": "flat_cable_fly.gif"
+      },
+      "equipment": "cable",
+      "sets": [
+        {
+          "reps": 13,
+          "weight_kg": 12.5
+        },
+        {
+          "reps": 12,
+          "weight_kg": 12.5
+        },
+        {
+          "reps": 11,
+          "weight_kg": 12.5
+        }
+      ]
+    },
+    {
+      "id": "a95d642f0e7942638161a3a0bb599579",
+      "date": "2026-09-28",
+      "exercise": {
+        "group": "chest",
+        "section": "upper_chest",
+        "filename": "incline_dumbbell_bench_press.gif"
+      },
+      "equipment": "dumbbell",
+      "sets": [
+        {
+          "reps": 11,
+          "weight_kg": 20.0
+        },
+        {
+          "reps": 10,
+          "weight_kg": 20.0
+        },
+        {
+          "reps": 9,
+          "weight_kg": 20.0
+        }
+      ]
+    },
+    {
+      "id": "f36c425118aa4edf92928c7a03aba8bb",
+      "date": "2026-09-28",
+      "exercise": {
+        "group": "triceps",
+        "section": "long_head",
+        "filename": "overhead_dumbbell_triceps_extension.gif"
+      },
+      "equipment": "dumbbell",
+      "sets": [
+        {
+          "reps": 11,
+          "weight_kg": 16.0
+        },
+        {
+          "reps": 10,
+          "weight_kg": 16.0
+        },
+        {
+          "reps": 9,
+          "weight_kg": 16.0
+        }
+      ]
+    },
+    {
+      "id": "032f9782adc94e97908d1a751ddf590e",
+      "date": "2026-09-29",
+      "exercise": {
+        "group": "biceps",
+        "section": "long_head",
+        "filename": "standing_barbell_curl.gif"
+      },
+      "equipment": "barbell",
+      "sets": [
+        {
+          "reps": 11,
+          "weight_kg": 20.0
+        },
+        {
+          "reps": 10,
+          "weight_kg": 20.0
+        },
+        {
+          "reps": 9,
+          "weight_kg": 20.0
+        }
+      ]
+    },
+    {
+      "id": "1ec960a9226049a085a3a854d78c5f5f",
+      "date": "2026-09-29",
+      "exercise": {
+        "group": "back",
+        "section": "lats",
+        "filename": "single_arm_dumbbell_row.gif"
+      },
+      "equipment": "dumbbell",
+      "sets": [
+        {
+          "reps": 10,
+          "weight_kg": 22.0
+        },
+        {
+          "reps": 9,
+          "weight_kg": 22.0
+        },
+        {
+          "reps": 8,
+          "weight_kg": 22.0
+        }
+      ]
+    },
+    {
+      "id": "72991ee74ee7494ba890c72c15588a74",
+      "date": "2026-09-29",
+      "exercise": {
+        "group": "back",
+        "section": "lats",
+        "filename": "wide_grip_lat_pulldown.gif"
+      },
+      "equipment": "cable",
+      "sets": [
+        {
+          "reps": 10,
+          "weight_kg": 45.0
+        },
+        {
+          "reps": 9,
+          "weight_kg": 45.0
+        },
+        {
+          "reps": 8,
+          "weight_kg": 45.0
+        },
+        {
+          "reps": 7,
+          "weight_kg": 45.0
+        }
+      ]
+    },
+    {
+      "id": "7b8962c4de174e48b674105536f7e0e6",
+      "date": "2026-09-29",
+      "exercise": {
+        "group": "biceps",
+        "section": "additional_exercises",
+        "filename": "hammer_curl.gif"
+      },
+      "equipment": "dumbbell",
+      "sets": [
+        {
+          "reps": 12,
+          "weight_kg": 10.0
+        },
+        {
+          "reps": 11,
+          "weight_kg": 10.0
+        },
+        {
+          "reps": 10,
+          "weight_kg": 10.0
+        }
+      ]
+    },
+    {
+      "id": "c6078178372d47d38a1dd2d2d6b9d93d",
+      "date": "2026-09-29",
+      "exercise": {
+        "group": "back",
+        "section": "lats",
+        "filename": "seated_cable_row.gif"
+      },
+      "equipment": "cable",
+      "sets": [
+        {
+          "reps": 10,
+          "weight_kg": 42.5
+        },
+        {
+          "reps": 9,
+          "weight_kg": 42.5
+        },
+        {
+          "reps": 8,
+          "weight_kg": 42.5
+        }
+      ]
+    },
+    {
+      "id": "383ed09db8f54963bb6516ba54a567d3",
+      "date": "2026-09-30",
+      "exercise": {
+        "group": "shoulders",
+        "section": "front_deltoid",
+        "filename": "seated_dumbbell_shoulder_press.gif"
+      },
+      "equipment": "dumbbell",
+      "sets": [
+        {
+          "reps": 9,
+          "weight_kg": 16.0
+        },
+        {
+          "reps": 8,
+          "weight_kg": 16.0
+        },
+        {
+          "reps": 7,
+          "weight_kg": 16.0
+        },
+        {
+          "reps": 6,
+          "weight_kg": 16.0
+        }
+      ]
+    },
+    {
+      "id": "3a1e5504deb94b96ba2aa038eb18337c",
+      "date": "2026-09-30",
+      "exercise": {
+        "group": "shoulders",
+        "section": "rear_deltoid",
+        "filename": "reverse_pec_deck.gif"
+      },
+      "equipment": "machine",
+      "sets": [
+        {
+          "reps": 11,
+          "weight_kg": 25.0
+        },
+        {
+          "reps": 10,
+          "weight_kg": 25.0
+        },
+        {
+          "reps": 9,
+          "weight_kg": 25.0
+        }
+      ]
+    },
+    {
+      "id": "62e359ef88df47718d6f9533708baf9a",
+      "date": "2026-09-30",
+      "exercise": {
+        "group": "forearms",
+        "section": "wrist_extensors",
+        "filename": "reverse_dumbbell_wrist_curl.gif"
+      },
+      "equipment": "dumbbell",
+      "sets": [
+        {
+          "reps": 14,
+          "weight_kg": 5.0
+        },
+        {
+          "reps": 13,
+          "weight_kg": 5.0
+        },
+        {
+          "reps": 12,
+          "weight_kg": 5.0
+        }
+      ]
+    },
+    {
+      "id": "97171a8740ef43c89f92e82725b13c56",
+      "date": "2026-09-30",
+      "exercise": {
+        "group": "shoulders",
+        "section": "side_deltoid",
+        "filename": "standing_dumbbell_lateral_raise.gif"
+      },
+      "equipment": "dumbbell",
+      "sets": [
+        {
+          "reps": 12,
+          "weight_kg": 7.0
+        },
+        {
+          "reps": 11,
+          "weight_kg": 7.0
+        },
+        {
+          "reps": 10,
+          "weight_kg": 7.0
+        }
+      ]
+    },
+    {
+      "id": "d277c5f9d5724129a956e59e27906fdd",
+      "date": "2026-09-30",
+      "exercise": {
+        "group": "forearms",
+        "section": "wrist_flexors",
+        "filename": "dumbbell_wrist_curl.gif"
+      },
+      "equipment": "dumbbell",
+      "sets": [
+        {
+          "reps": 15,
+          "weight_kg": 8.0
+        },
+        {
+          "reps": 14,
+          "weight_kg": 8.0
+        },
+        {
+          "reps": 13,
+          "weight_kg": 8.0
+        }
+      ]
+    },
+    {
+      "id": "143a6925d32746f7821a4dc89351b674",
+      "date": "2026-10-01",
+      "exercise": {
+        "group": "legs",
+        "section": "quadriceps",
+        "filename": "leg_press.gif"
+      },
+      "equipment": "machine",
+      "sets": [
+        {
+          "reps": 10,
+          "weight_kg": 100.0
+        },
+        {
+          "reps": 9,
+          "weight_kg": 100.0
+        },
+        {
+          "reps": 8,
+          "weight_kg": 100.0
+        }
+      ]
+    },
+    {
+      "id": "74b64bbb51ec4dfa8cd68c9bdea1fc59",
+      "date": "2026-10-01",
+      "exercise": {
+        "group": "legs",
+        "section": "calves",
+        "filename": "standing_machine_calf_raise.gif"
+      },
+      "equipment": "machine",
+      "sets": [
+        {
+          "reps": 14,
+          "weight_kg": 40.0
+        },
+        {
+          "reps": 13,
+          "weight_kg": 40.0
+        },
+        {
+          "reps": 12,
+          "weight_kg": 40.0
+        }
+      ]
+    },
+    {
+      "id": "9a40419908b7491483e6b9eaa086bbc9",
+      "date": "2026-10-01",
+      "exercise": {
+        "group": "legs",
+        "section": "quadriceps",
+        "filename": "barbell_back_squat.gif"
+      },
+      "equipment": "barbell",
+      "sets": [
+        {
+          "reps": 7,
+          "weight_kg": 65.0
+        },
+        {
+          "reps": 6,
+          "weight_kg": 65.0
+        },
+        {
+          "reps": 5,
+          "weight_kg": 65.0
+        },
+        {
+          "reps": 4,
+          "weight_kg": 65.0
+        }
+      ]
+    },
+    {
+      "id": "e2ccc35e079f4b93a367f2ddf8f29f3d",
+      "date": "2026-10-01",
+      "exercise": {
+        "group": "legs",
+        "section": "hamstrings",
+        "filename": "seated_leg_curl.gif"
+      },
+      "equipment": "machine",
+      "sets": [
+        {
+          "reps": 13,
+          "weight_kg": 30.0
+        },
+        {
+          "reps": 12,
+          "weight_kg": 30.0
+        },
+        {
+          "reps": 11,
+          "weight_kg": 30.0
+        }
+      ]
+    },
+    {
+      "id": "ed04b0d7e86e4e70ab2415f6dae19407",
+      "date": "2026-10-01",
+      "exercise": {
+        "group": "legs",
+        "section": "hamstrings",
+        "filename": "romanian_deadlift.gif"
+      },
+      "equipment": "barbell",
+      "sets": [
+        {
+          "reps": 9,
+          "weight_kg": 60.0
+        },
+        {
+          "reps": 8,
+          "weight_kg": 60.0
+        },
+        {
+          "reps": 7,
+          "weight_kg": 60.0
+        }
+      ]
+    },
+    {
+      "id": "00b0aac8e42143dc88f0cae9816ffe53",
+      "date": "2026-10-02",
+      "exercise": {
+        "group": "abs_and_core",
+        "section": "rectus_abdominis",
+        "filename": "hanging_leg_raises.gif"
+      },
+      "equipment": "bodyweight",
+      "sets": [
+        {
+          "reps": 10,
+          "weight_kg": null
+        },
+        {
+          "reps": 9,
+          "weight_kg": null
+        },
+        {
+          "reps": 8,
+          "weight_kg": null
+        }
+      ]
+    },
+    {
+      "id": "bae58ed408a84adb992fe8c45d266ad2",
+      "date": "2026-10-02",
+      "exercise": {
+        "group": "abs_and_core",
+        "section": "transverse_abdominis",
+        "filename": "dead_bug.gif"
+      },
+      "equipment": "bodyweight",
+      "sets": [
+        {
+          "reps": 12,
+          "weight_kg": null
+        },
+        {
+          "reps": 11,
+          "weight_kg": null
+        },
+        {
+          "reps": 10,
+          "weight_kg": null
+        }
+      ]
+    },
+    {
+      "id": "bc35cc9f09f44486bdc089876f83901d",
+      "date": "2026-10-02",
+      "exercise": {
+        "group": "abs_and_core",
+        "section": "rectus_abdominis",
+        "filename": "cable_crunch.gif"
+      },
+      "equipment": "cable",
+      "sets": [
+        {
+          "reps": 11,
+          "weight_kg": 25.0
+        },
+        {
+          "reps": 10,
+          "weight_kg": 25.0
+        },
+        {
+          "reps": 9,
+          "weight_kg": 25.0
+        }
+      ]
+    },
+    {
+      "id": "f4ea715cd1be4a068f78666ef002d544",
+      "date": "2026-10-02",
+      "exercise": {
+        "group": "abs_and_core",
+        "section": "obliques",
+        "filename": "bicycle_crunches.gif"
+      },
+      "equipment": "bodyweight",
+      "sets": [
+        {
+          "reps": 18,
+          "weight_kg": null
+        },
+        {
+          "reps": 17,
+          "weight_kg": null
+        },
+        {
+          "reps": 16,
+          "weight_kg": null
+        }
+      ]
+    },
+    {
+      "id": "f7b85022965246dc91061e3ef1b79585",
+      "date": "2026-10-02",
+      "exercise": {
+        "group": "abs_and_core",
+        "section": "transverse_abdominis",
+        "filename": "ab_wheel_rollout.gif"
+      },
+      "equipment": "other",
+      "sets": [
+        {
+          "reps": 7,
+          "weight_kg": null
+        },
+        {
+          "reps": 6,
+          "weight_kg": null
+        },
+        {
+          "reps": 5,
+          "weight_kg": null
+        }
+      ]
+    },
+    {
+      "id": "066a41925d0446a2bc9e0dbb5047e662",
+      "date": "2026-10-05",
+      "exercise": {
+        "group": "chest",
+        "section": "middle_and_lower_chest",
+        "filename": "flat_barbell_bench_press.gif"
+      },
+      "equipment": "barbell",
+      "sets": [
+        {
+          "reps": 8,
+          "weight_kg": 55.0
+        },
+        {
+          "reps": 7,
+          "weight_kg": 55.0
+        },
+        {
+          "reps": 6,
+          "weight_kg": 55.0
+        },
+        {
+          "reps": 5,
+          "weight_kg": 55.0
+        }
+      ]
+    },
+    {
+      "id": "1152e4f9e13a4132b457877abacf9ed7",
+      "date": "2026-10-05",
+      "exercise": {
+        "group": "triceps",
+        "section": "lateral_head",
+        "filename": "rope_triceps_pushdown.gif"
+      },
+      "equipment": "cable",
+      "sets": [
+        {
+          "reps": 13,
+          "weight_kg": 22.5
+        },
+        {
+          "reps": 12,
+          "weight_kg": 22.5
+        },
+        {
+          "reps": 11,
+          "weight_kg": 22.5
+        }
+      ]
+    },
+    {
+      "id": "9678587cafdf44c59f2264b798f6e4c3",
+      "date": "2026-10-05",
+      "exercise": {
+        "group": "triceps",
+        "section": "long_head",
+        "filename": "overhead_dumbbell_triceps_extension.gif"
+      },
+      "equipment": "dumbbell",
+      "sets": [
+        {
+          "reps": 10,
+          "weight_kg": 16.0
+        },
+        {
+          "reps": 9,
+          "weight_kg": 16.0
+        },
+        {
+          "reps": 8,
+          "weight_kg": 16.0
+        }
+      ]
+    },
+    {
+      "id": "ba8d3c10f2c04a3eb03f916d57d3afd5",
+      "date": "2026-10-05",
+      "exercise": {
+        "group": "chest",
+        "section": "middle_and_lower_chest",
+        "filename": "flat_cable_fly.gif"
+      },
+      "equipment": "cable",
+      "sets": [
+        {
+          "reps": 11,
+          "weight_kg": 12.5
+        },
+        {
+          "reps": 10,
+          "weight_kg": 12.5
+        },
+        {
+          "reps": 9,
+          "weight_kg": 12.5
+        }
+      ]
+    },
+    {
+      "id": "de9f5b7e96f34597857bff8502f183a7",
+      "date": "2026-10-05",
+      "exercise": {
+        "group": "chest",
+        "section": "upper_chest",
+        "filename": "incline_dumbbell_bench_press.gif"
+      },
+      "equipment": "dumbbell",
+      "sets": [
+        {
+          "reps": 9,
+          "weight_kg": 20.0
+        },
+        {
+          "reps": 8,
+          "weight_kg": 20.0
+        },
+        {
+          "reps": 7,
+          "weight_kg": 20.0
+        }
+      ]
+    },
+    {
+      "id": "16b00cd3759d43d7bc2e34ae06234977",
+      "date": "2026-10-06",
+      "exercise": {
+        "group": "biceps",
+        "section": "additional_exercises",
+        "filename": "hammer_curl.gif"
+      },
+      "equipment": "dumbbell",
+      "sets": [
+        {
+          "reps": 12,
+          "weight_kg": 10.0
+        },
+        {
+          "reps": 11,
+          "weight_kg": 10.0
+        },
+        {
+          "reps": 10,
+          "weight_kg": 10.0
+        }
+      ]
+    },
+    {
+      "id": "2b6ce61d99b04d9481c9c16b6d644d12",
+      "date": "2026-10-06",
+      "exercise": {
+        "group": "back",
+        "section": "lats",
+        "filename": "seated_cable_row.gif"
+      },
+      "equipment": "cable",
+      "sets": [
+        {
+          "reps": 9,
+          "weight_kg": 42.5
+        },
+        {
+          "reps": 8,
+          "weight_kg": 42.5
+        },
+        {
+          "reps": 7,
+          "weight_kg": 42.5
+        }
+      ]
+    },
+    {
+      "id": "2f246f86441149a49d006324ed5a1daa",
+      "date": "2026-10-06",
+      "exercise": {
+        "group": "back",
+        "section": "lats",
+        "filename": "wide_grip_lat_pulldown.gif"
+      },
+      "equipment": "cable",
+      "sets": [
+        {
+          "reps": 10,
+          "weight_kg": 45.0
+        },
+        {
+          "reps": 9,
+          "weight_kg": 45.0
+        },
+        {
+          "reps": 8,
+          "weight_kg": 45.0
+        },
+        {
+          "reps": 7,
+          "weight_kg": 45.0
+        }
+      ]
+    },
+    {
+      "id": "433c6a7d8cb6407194f22aa5c913180c",
+      "date": "2026-10-06",
+      "exercise": {
+        "group": "back",
+        "section": "lats",
+        "filename": "single_arm_dumbbell_row.gif"
+      },
+      "equipment": "dumbbell",
+      "sets": [
+        {
+          "reps": 10,
+          "weight_kg": 22.0
+        },
+        {
+          "reps": 9,
+          "weight_kg": 22.0
+        },
+        {
+          "reps": 8,
+          "weight_kg": 22.0
+        }
+      ]
+    },
+    {
+      "id": "e76366527eca4f01bdd39bdb9b4a788d",
+      "date": "2026-10-06",
+      "exercise": {
+        "group": "biceps",
+        "section": "long_head",
+        "filename": "standing_barbell_curl.gif"
+      },
+      "equipment": "barbell",
+      "sets": [
+        {
+          "reps": 10,
+          "weight_kg": 20.0
+        },
+        {
+          "reps": 9,
+          "weight_kg": 20.0
+        },
+        {
+          "reps": 8,
+          "weight_kg": 20.0
+        }
+      ]
+    },
+    {
+      "id": "0bcd7530d9bf49b6a76dcd62903ab7ab",
+      "date": "2026-10-07",
+      "exercise": {
+        "group": "forearms",
+        "section": "wrist_flexors",
+        "filename": "dumbbell_wrist_curl.gif"
+      },
+      "equipment": "dumbbell",
+      "sets": [
+        {
+          "reps": 15,
+          "weight_kg": 8.0
+        },
+        {
+          "reps": 14,
+          "weight_kg": 8.0
+        },
+        {
+          "reps": 13,
+          "weight_kg": 8.0
+        }
+      ]
+    },
+    {
+      "id": "8498e85f8bb74f92a855a37016715fbf",
+      "date": "2026-10-07",
+      "exercise": {
+        "group": "shoulders",
+        "section": "front_deltoid",
+        "filename": "seated_dumbbell_shoulder_press.gif"
+      },
+      "equipment": "dumbbell",
+      "sets": [
+        {
+          "reps": 10,
+          "weight_kg": 16.0
+        },
+        {
+          "reps": 9,
+          "weight_kg": 16.0
+        },
+        {
+          "reps": 8,
+          "weight_kg": 16.0
+        },
+        {
+          "reps": 7,
+          "weight_kg": 16.0
+        }
+      ]
+    },
+    {
+      "id": "94fe206b7bb54642977143ed850be8a9",
+      "date": "2026-10-07",
+      "exercise": {
+        "group": "shoulders",
+        "section": "side_deltoid",
+        "filename": "standing_dumbbell_lateral_raise.gif"
+      },
+      "equipment": "dumbbell",
+      "sets": [
+        {
+          "reps": 12,
+          "weight_kg": 7.0
+        },
+        {
+          "reps": 11,
+          "weight_kg": 7.0
+        },
+        {
+          "reps": 10,
+          "weight_kg": 7.0
+        }
+      ]
+    },
+    {
+      "id": "c6a1c4765fd94324b8d8e15f5bb1913d",
+      "date": "2026-10-07",
+      "exercise": {
+        "group": "shoulders",
+        "section": "rear_deltoid",
+        "filename": "reverse_pec_deck.gif"
+      },
+      "equipment": "machine",
+      "sets": [
+        {
+          "reps": 12,
+          "weight_kg": 25.0
+        },
+        {
+          "reps": 11,
+          "weight_kg": 25.0
+        },
+        {
+          "reps": 10,
+          "weight_kg": 25.0
+        }
+      ]
+    },
+    {
+      "id": "fbee9e369cd846d5978e2fe3688dea1c",
+      "date": "2026-10-07",
+      "exercise": {
+        "group": "forearms",
+        "section": "wrist_extensors",
+        "filename": "reverse_dumbbell_wrist_curl.gif"
+      },
+      "equipment": "dumbbell",
+      "sets": [
+        {
+          "reps": 15,
+          "weight_kg": 5.0
+        },
+        {
+          "reps": 14,
+          "weight_kg": 5.0
+        },
+        {
+          "reps": 13,
+          "weight_kg": 5.0
+        }
+      ]
+    },
+    {
+      "id": "4b4f7236ddf84a6a87250f9cbf945a99",
+      "date": "2026-10-08",
+      "exercise": {
+        "group": "legs",
+        "section": "quadriceps",
+        "filename": "leg_press.gif"
+      },
+      "equipment": "machine",
+      "sets": [
+        {
+          "reps": 10,
+          "weight_kg": 100.0
+        },
+        {
+          "reps": 9,
+          "weight_kg": 100.0
+        },
+        {
+          "reps": 8,
+          "weight_kg": 100.0
+        }
+      ]
+    },
+    {
+      "id": "8067d3e4da354f9093b28959edf072a6",
+      "date": "2026-10-08",
+      "exercise": {
+        "group": "legs",
+        "section": "quadriceps",
+        "filename": "barbell_back_squat.gif"
+      },
+      "equipment": "barbell",
+      "sets": [
+        {
+          "reps": 7,
+          "weight_kg": 65.0
+        },
+        {
+          "reps": 6,
+          "weight_kg": 65.0
+        },
+        {
+          "reps": 5,
+          "weight_kg": 65.0
+        },
+        {
+          "reps": 4,
+          "weight_kg": 65.0
+        }
+      ]
+    },
+    {
+      "id": "a812c5131fc145b598dfff895baa45cd",
+      "date": "2026-10-08",
+      "exercise": {
+        "group": "legs",
+        "section": "hamstrings",
+        "filename": "seated_leg_curl.gif"
+      },
+      "equipment": "machine",
+      "sets": [
+        {
+          "reps": 12,
+          "weight_kg": 30.0
+        },
+        {
+          "reps": 11,
+          "weight_kg": 30.0
+        },
+        {
+          "reps": 10,
+          "weight_kg": 30.0
+        }
+      ]
+    },
+    {
+      "id": "bca90f683e204bafa7f9977fa46129a4",
+      "date": "2026-10-08",
+      "exercise": {
+        "group": "legs",
+        "section": "hamstrings",
+        "filename": "romanian_deadlift.gif"
+      },
+      "equipment": "barbell",
+      "sets": [
+        {
+          "reps": 7,
+          "weight_kg": 60.0
+        },
+        {
+          "reps": 6,
+          "weight_kg": 60.0
+        },
+        {
+          "reps": 5,
+          "weight_kg": 60.0
+        }
+      ]
+    },
+    {
+      "id": "e260763d6533454fb7ea3caff545b7a5",
+      "date": "2026-10-08",
+      "exercise": {
+        "group": "legs",
+        "section": "calves",
+        "filename": "standing_machine_calf_raise.gif"
+      },
+      "equipment": "machine",
+      "sets": [
+        {
+          "reps": 16,
+          "weight_kg": 40.0
+        },
+        {
+          "reps": 15,
+          "weight_kg": 40.0
+        },
+        {
+          "reps": 14,
+          "weight_kg": 40.0
+        }
+      ]
+    },
+    {
+      "id": "0a93d73d664c4b62b8547978a37c7e19",
+      "date": "2026-10-09",
+      "exercise": {
+        "group": "abs_and_core",
+        "section": "rectus_abdominis",
+        "filename": "hanging_leg_raises.gif"
+      },
+      "equipment": "bodyweight",
+      "sets": [
+        {
+          "reps": 10,
+          "weight_kg": null
+        },
+        {
+          "reps": 9,
+          "weight_kg": null
+        },
+        {
+          "reps": 8,
+          "weight_kg": null
+        }
+      ]
+    },
+    {
+      "id": "180ca46644be482b98279ff0a5aba3b6",
+      "date": "2026-10-09",
+      "exercise": {
+        "group": "abs_and_core",
+        "section": "transverse_abdominis",
+        "filename": "dead_bug.gif"
+      },
+      "equipment": "bodyweight",
+      "sets": [
+        {
+          "reps": 11,
+          "weight_kg": null
+        },
+        {
+          "reps": 10,
+          "weight_kg": null
+        },
+        {
+          "reps": 9,
+          "weight_kg": null
+        }
+      ]
+    },
+    {
+      "id": "43aea007b8d2469b9e965cc0699cdf5a",
+      "date": "2026-10-09",
+      "exercise": {
+        "group": "abs_and_core",
+        "section": "obliques",
+        "filename": "bicycle_crunches.gif"
+      },
+      "equipment": "bodyweight",
+      "sets": [
+        {
+          "reps": 18,
+          "weight_kg": null
+        },
+        {
+          "reps": 17,
+          "weight_kg": null
+        },
+        {
+          "reps": 16,
+          "weight_kg": null
+        }
+      ]
+    },
+    {
+      "id": "870c2d8baf444445bfca611772cd6dfd",
+      "date": "2026-10-09",
+      "exercise": {
+        "group": "abs_and_core",
+        "section": "transverse_abdominis",
+        "filename": "ab_wheel_rollout.gif"
+      },
+      "equipment": "other",
+      "sets": [
+        {
+          "reps": 7,
+          "weight_kg": null
+        },
+        {
+          "reps": 6,
+          "weight_kg": null
+        },
+        {
+          "reps": 5,
+          "weight_kg": null
+        }
+      ]
+    },
+    {
+      "id": "b0854145344f439da81d953f605e0022",
+      "date": "2026-10-09",
+      "exercise": {
+        "group": "abs_and_core",
+        "section": "rectus_abdominis",
+        "filename": "cable_crunch.gif"
+      },
+      "equipment": "cable",
+      "sets": [
+        {
+          "reps": 11,
+          "weight_kg": 25.0
+        },
+        {
+          "reps": 10,
+          "weight_kg": 25.0
+        },
+        {
+          "reps": 9,
+          "weight_kg": 25.0
+        }
+      ]
+    },
+    {
+      "id": "153ca59bed7d4953936d54426e41c16e",
+      "date": "2026-10-12",
+      "exercise": {
+        "group": "triceps",
+        "section": "lateral_head",
+        "filename": "rope_triceps_pushdown.gif"
+      },
+      "equipment": "cable",
+      "sets": [
+        {
+          "reps": 11,
+          "weight_kg": 22.5
+        },
+        {
+          "reps": 10,
+          "weight_kg": 22.5
+        },
+        {
+          "reps": 9,
+          "weight_kg": 22.5
+        }
+      ]
+    },
+    {
+      "id": "39786e423702492d8c3ac0da6d215ab3",
+      "date": "2026-10-12",
+      "exercise": {
+        "group": "chest",
+        "section": "middle_and_lower_chest",
+        "filename": "flat_cable_fly.gif"
+      },
+      "equipment": "cable",
+      "sets": [
+        {
+          "reps": 12,
+          "weight_kg": 12.5
+        },
+        {
+          "reps": 11,
+          "weight_kg": 12.5
+        },
+        {
+          "reps": 10,
+          "weight_kg": 12.5
+        }
+      ]
+    },
+    {
+      "id": "63cd73c4ffa44073aa5ca203369c9c32",
+      "date": "2026-10-12",
+      "exercise": {
+        "group": "triceps",
+        "section": "long_head",
+        "filename": "overhead_dumbbell_triceps_extension.gif"
+      },
+      "equipment": "dumbbell",
+      "sets": [
+        {
+          "reps": 10,
+          "weight_kg": 16.0
+        },
+        {
+          "reps": 9,
+          "weight_kg": 16.0
+        },
+        {
+          "reps": 8,
+          "weight_kg": 16.0
+        }
+      ]
+    },
+    {
+      "id": "a185e2461680428493461c3c20ae40ac",
+      "date": "2026-10-12",
+      "exercise": {
+        "group": "chest",
+        "section": "upper_chest",
+        "filename": "incline_dumbbell_bench_press.gif"
+      },
+      "equipment": "dumbbell",
+      "sets": [
+        {
+          "reps": 9,
+          "weight_kg": 20.0
+        },
+        {
+          "reps": 8,
+          "weight_kg": 20.0
+        },
+        {
+          "reps": 7,
+          "weight_kg": 20.0
+        }
+      ]
+    },
+    {
+      "id": "a796cd0fccf9480ba41f40fcbd88c631",
+      "date": "2026-10-12",
+      "exercise": {
+        "group": "chest",
+        "section": "middle_and_lower_chest",
+        "filename": "flat_barbell_bench_press.gif"
+      },
+      "equipment": "barbell",
+      "sets": [
+        {
+          "reps": 7,
+          "weight_kg": 55.0
+        },
+        {
+          "reps": 6,
+          "weight_kg": 55.0
+        },
+        {
+          "reps": 5,
+          "weight_kg": 55.0
+        },
+        {
+          "reps": 4,
+          "weight_kg": 55.0
+        }
+      ]
+    },
+    {
+      "id": "1c32441aec9343f280e1d88fbc40ec76",
+      "date": "2026-10-13",
+      "exercise": {
+        "group": "back",
+        "section": "lats",
+        "filename": "seated_cable_row.gif"
+      },
+      "equipment": "cable",
+      "sets": [
+        {
+          "reps": 10,
+          "weight_kg": 42.5
+        },
+        {
+          "reps": 9,
+          "weight_kg": 42.5
+        },
+        {
+          "reps": 8,
+          "weight_kg": 42.5
+        }
+      ]
+    },
+    {
+      "id": "2e4f330f6cd547d0b0ee8eb8e26de0e7",
+      "date": "2026-10-13",
+      "exercise": {
+        "group": "biceps",
+        "section": "long_head",
+        "filename": "standing_barbell_curl.gif"
+      },
+      "equipment": "barbell",
+      "sets": [
+        {
+          "reps": 9,
+          "weight_kg": 20.0
+        },
+        {
+          "reps": 8,
+          "weight_kg": 20.0
+        },
+        {
+          "reps": 7,
+          "weight_kg": 20.0
+        }
+      ]
+    },
+    {
+      "id": "affe944492f2411f8d81c116b97f7355",
+      "date": "2026-10-13",
+      "exercise": {
+        "group": "back",
+        "section": "lats",
+        "filename": "single_arm_dumbbell_row.gif"
+      },
+      "equipment": "dumbbell",
+      "sets": [
+        {
+          "reps": 10,
+          "weight_kg": 22.0
+        },
+        {
+          "reps": 9,
+          "weight_kg": 22.0
+        },
+        {
+          "reps": 8,
+          "weight_kg": 22.0
+        }
+      ]
+    },
+    {
+      "id": "b855fd27130e48bfb91c5074fe0ae513",
+      "date": "2026-10-13",
+      "exercise": {
+        "group": "biceps",
+        "section": "additional_exercises",
+        "filename": "hammer_curl.gif"
+      },
+      "equipment": "dumbbell",
+      "sets": [
+        {
+          "reps": 11,
+          "weight_kg": 10.0
+        },
+        {
+          "reps": 10,
+          "weight_kg": 10.0
+        },
+        {
+          "reps": 9,
+          "weight_kg": 10.0
+        }
+      ]
+    },
+    {
+      "id": "bd76b3e03fa5498fa5ac4ebd1758640c",
+      "date": "2026-10-13",
+      "exercise": {
+        "group": "back",
+        "section": "lats",
+        "filename": "wide_grip_lat_pulldown.gif"
+      },
+      "equipment": "cable",
+      "sets": [
+        {
+          "reps": 11,
+          "weight_kg": 45.0
+        },
+        {
+          "reps": 10,
+          "weight_kg": 45.0
+        },
+        {
+          "reps": 9,
+          "weight_kg": 45.0
+        },
+        {
+          "reps": 8,
+          "weight_kg": 45.0
+        }
+      ]
+    },
+    {
+      "id": "32a0d3521ef64e35b2dd94923078fcb0",
+      "date": "2026-10-14",
+      "exercise": {
+        "group": "forearms",
+        "section": "wrist_extensors",
+        "filename": "reverse_dumbbell_wrist_curl.gif"
+      },
+      "equipment": "dumbbell",
+      "sets": [
+        {
+          "reps": 16,
+          "weight_kg": 5.0
+        },
+        {
+          "reps": 15,
+          "weight_kg": 5.0
+        },
+        {
+          "reps": 14,
+          "weight_kg": 5.0
+        }
+      ]
+    },
+    {
+      "id": "4d83aa6e12134fe2b37cfed79c73773e",
+      "date": "2026-10-14",
+      "exercise": {
+        "group": "forearms",
+        "section": "wrist_flexors",
+        "filename": "dumbbell_wrist_curl.gif"
+      },
+      "equipment": "dumbbell",
+      "sets": [
+        {
+          "reps": 15,
+          "weight_kg": 8.0
+        },
+        {
+          "reps": 14,
+          "weight_kg": 8.0
+        },
+        {
+          "reps": 13,
+          "weight_kg": 8.0
+        }
+      ]
+    },
+    {
+      "id": "58c60d944d7e4290832de9b9bcb220a5",
+      "date": "2026-10-14",
+      "exercise": {
+        "group": "shoulders",
+        "section": "front_deltoid",
+        "filename": "seated_dumbbell_shoulder_press.gif"
+      },
+      "equipment": "dumbbell",
+      "sets": [
+        {
+          "reps": 11,
+          "weight_kg": 16.0
+        },
+        {
+          "reps": 10,
+          "weight_kg": 16.0
+        },
+        {
+          "reps": 9,
+          "weight_kg": 16.0
+        },
+        {
+          "reps": 8,
+          "weight_kg": 16.0
+        }
+      ]
+    },
+    {
+      "id": "8ae05b6b966d4d468b0a3b6f38e44ada",
+      "date": "2026-10-14",
+      "exercise": {
+        "group": "shoulders",
+        "section": "side_deltoid",
+        "filename": "standing_dumbbell_lateral_raise.gif"
+      },
+      "equipment": "dumbbell",
+      "sets": [
+        {
+          "reps": 12,
+          "weight_kg": 7.0
+        },
+        {
+          "reps": 11,
+          "weight_kg": 7.0
+        },
+        {
+          "reps": 10,
+          "weight_kg": 7.0
+        }
+      ]
+    },
+    {
+      "id": "fc5fda01ed8749a09639945f760da8dd",
+      "date": "2026-10-14",
+      "exercise": {
+        "group": "shoulders",
+        "section": "rear_deltoid",
+        "filename": "reverse_pec_deck.gif"
+      },
+      "equipment": "machine",
+      "sets": [
+        {
+          "reps": 12,
+          "weight_kg": 25.0
+        },
+        {
+          "reps": 11,
+          "weight_kg": 25.0
+        },
+        {
+          "reps": 10,
+          "weight_kg": 25.0
+        }
+      ]
+    },
+    {
+      "id": "34bed912f7be490e8e4f47fb18c0da3b",
+      "date": "2026-10-15",
+      "exercise": {
+        "group": "legs",
+        "section": "hamstrings",
+        "filename": "romanian_deadlift.gif"
+      },
+      "equipment": "barbell",
+      "sets": [
+        {
+          "reps": 9,
+          "weight_kg": 60.0
+        },
+        {
+          "reps": 8,
+          "weight_kg": 60.0
+        },
+        {
+          "reps": 7,
+          "weight_kg": 60.0
+        }
+      ]
+    },
+    {
+      "id": "41af09c4cb5c4343875305c72a63e6a9",
+      "date": "2026-10-15",
+      "exercise": {
+        "group": "legs",
+        "section": "calves",
+        "filename": "standing_machine_calf_raise.gif"
+      },
+      "equipment": "machine",
+      "sets": [
+        {
+          "reps": 15,
+          "weight_kg": 40.0
+        },
+        {
+          "reps": 14,
+          "weight_kg": 40.0
+        },
+        {
+          "reps": 13,
+          "weight_kg": 40.0
+        }
+      ]
+    },
+    {
+      "id": "6e8f6e36a5e7461b8e43bf263ee86b06",
+      "date": "2026-10-15",
+      "exercise": {
+        "group": "legs",
+        "section": "quadriceps",
+        "filename": "barbell_back_squat.gif"
+      },
+      "equipment": "barbell",
+      "sets": [
+        {
+          "reps": 9,
+          "weight_kg": 65.0
+        },
+        {
+          "reps": 8,
+          "weight_kg": 65.0
+        },
+        {
+          "reps": 7,
+          "weight_kg": 65.0
+        },
+        {
+          "reps": 6,
+          "weight_kg": 65.0
+        }
+      ]
+    },
+    {
+      "id": "b13622e38b3f42e7a901fc84efb23d00",
+      "date": "2026-10-15",
+      "exercise": {
+        "group": "legs",
+        "section": "hamstrings",
+        "filename": "seated_leg_curl.gif"
+      },
+      "equipment": "machine",
+      "sets": [
+        {
+          "reps": 11,
+          "weight_kg": 30.0
+        },
+        {
+          "reps": 10,
+          "weight_kg": 30.0
+        },
+        {
+          "reps": 9,
+          "weight_kg": 30.0
+        }
+      ]
+    },
+    {
+      "id": "fba5ec4d0fc94c9f95880e1c7fbe85cf",
+      "date": "2026-10-15",
+      "exercise": {
+        "group": "legs",
+        "section": "quadriceps",
+        "filename": "leg_press.gif"
+      },
+      "equipment": "machine",
+      "sets": [
+        {
+          "reps": 10,
+          "weight_kg": 100.0
+        },
+        {
+          "reps": 9,
+          "weight_kg": 100.0
+        },
+        {
+          "reps": 8,
+          "weight_kg": 100.0
+        }
+      ]
+    },
+    {
+      "id": "1abe73d7021b4c389f75008a6bae7401",
+      "date": "2026-10-16",
+      "exercise": {
+        "group": "abs_and_core",
+        "section": "rectus_abdominis",
+        "filename": "hanging_leg_raises.gif"
+      },
+      "equipment": "bodyweight",
+      "sets": [
+        {
+          "reps": 11,
+          "weight_kg": null
+        },
+        {
+          "reps": 10,
+          "weight_kg": null
+        },
+        {
+          "reps": 9,
+          "weight_kg": null
+        }
+      ]
+    },
+    {
+      "id": "274a7bdacf114cc0bd5feb3b525757d9",
+      "date": "2026-10-16",
+      "exercise": {
+        "group": "abs_and_core",
+        "section": "transverse_abdominis",
+        "filename": "dead_bug.gif"
+      },
+      "equipment": "bodyweight",
+      "sets": [
+        {
+          "reps": 12,
+          "weight_kg": null
+        },
+        {
+          "reps": 11,
+          "weight_kg": null
+        },
+        {
+          "reps": 10,
+          "weight_kg": null
+        }
+      ]
+    },
+    {
+      "id": "6a324d0195fc4723a7439e1fdda48997",
+      "date": "2026-10-16",
+      "exercise": {
+        "group": "abs_and_core",
+        "section": "obliques",
+        "filename": "bicycle_crunches.gif"
+      },
+      "equipment": "bodyweight",
+      "sets": [
+        {
+          "reps": 18,
+          "weight_kg": null
+        },
+        {
+          "reps": 17,
+          "weight_kg": null
+        },
+        {
+          "reps": 16,
+          "weight_kg": null
+        }
+      ]
+    },
+    {
+      "id": "77322325488e4f10b951d23b8fdce80f",
+      "date": "2026-10-16",
+      "exercise": {
+        "group": "abs_and_core",
+        "section": "transverse_abdominis",
+        "filename": "ab_wheel_rollout.gif"
+      },
+      "equipment": "other",
+      "sets": [
+        {
+          "reps": 8,
+          "weight_kg": null
+        },
+        {
+          "reps": 7,
+          "weight_kg": null
+        },
+        {
+          "reps": 6,
+          "weight_kg": null
+        }
+      ]
+    },
+    {
+      "id": "becf981e708f4b139e57fc6846e7fc9d",
+      "date": "2026-10-16",
+      "exercise": {
+        "group": "abs_and_core",
+        "section": "rectus_abdominis",
+        "filename": "cable_crunch.gif"
+      },
+      "equipment": "cable",
+      "sets": [
+        {
+          "reps": 12,
+          "weight_kg": 25.0
+        },
+        {
+          "reps": 11,
+          "weight_kg": 25.0
+        },
+        {
+          "reps": 10,
+          "weight_kg": 25.0
+        }
+      ]
+    },
+    {
+      "id": "1f7314d54f3c4a449a59c85809725397",
+      "date": "2026-10-19",
+      "exercise": {
+        "group": "chest",
+        "section": "upper_chest",
+        "filename": "incline_dumbbell_bench_press.gif"
+      },
+      "equipment": "dumbbell",
+      "sets": [
+        {
+          "reps": 10,
+          "weight_kg": 22.5
+        },
+        {
+          "reps": 9,
+          "weight_kg": 22.5
+        },
+        {
+          "reps": 8,
+          "weight_kg": 22.5
+        }
+      ]
+    },
+    {
+      "id": "54e7138f487b4cb0bfd5fde9e2869054",
+      "date": "2026-10-19",
+      "exercise": {
+        "group": "triceps",
+        "section": "long_head",
+        "filename": "overhead_dumbbell_triceps_extension.gif"
+      },
+      "equipment": "dumbbell",
+      "sets": [
+        {
+          "reps": 9,
+          "weight_kg": 17.0
+        },
+        {
+          "reps": 8,
+          "weight_kg": 17.0
+        },
+        {
+          "reps": 7,
+          "weight_kg": 17.0
+        }
+      ]
+    },
+    {
+      "id": "7af3104a60c14284980e0a911e47bb8a",
+      "date": "2026-10-19",
+      "exercise": {
+        "group": "chest",
+        "section": "middle_and_lower_chest",
+        "filename": "flat_barbell_bench_press.gif"
+      },
+      "equipment": "barbell",
+      "sets": [
+        {
+          "reps": 7,
+          "weight_kg": 57.5
+        },
+        {
+          "reps": 6,
+          "weight_kg": 57.5
+        },
+        {
+          "reps": 5,
+          "weight_kg": 57.5
+        },
+        {
+          "reps": 4,
+          "weight_kg": 57.5
+        }
+      ]
+    },
+    {
+      "id": "855c996886ee4026baac63620978091f",
+      "date": "2026-10-19",
+      "exercise": {
+        "group": "chest",
+        "section": "middle_and_lower_chest",
+        "filename": "flat_cable_fly.gif"
+      },
+      "equipment": "cable",
+      "sets": [
+        {
+          "reps": 11,
+          "weight_kg": 13.5
+        },
+        {
+          "reps": 10,
+          "weight_kg": 13.5
+        },
+        {
+          "reps": 9,
+          "weight_kg": 13.5
+        }
+      ]
+    },
+    {
+      "id": "c2a9df2cf8ad475bbaf25c022ef2cfc1",
+      "date": "2026-10-19",
+      "exercise": {
+        "group": "triceps",
+        "section": "lateral_head",
+        "filename": "rope_triceps_pushdown.gif"
+      },
+      "equipment": "cable",
+      "sets": [
+        {
+          "reps": 11,
+          "weight_kg": 25.0
+        },
+        {
+          "reps": 10,
+          "weight_kg": 25.0
+        },
+        {
+          "reps": 9,
+          "weight_kg": 25.0
+        }
+      ]
+    },
+    {
+      "id": "78a5074a462c41598e6a6f76984c7ec5",
+      "date": "2026-10-20",
+      "exercise": {
+        "group": "biceps",
+        "section": "long_head",
+        "filename": "standing_barbell_curl.gif"
+      },
+      "equipment": "barbell",
+      "sets": [
+        {
+          "reps": 11,
+          "weight_kg": 22.5
+        },
+        {
+          "reps": 10,
+          "weight_kg": 22.5
+        },
+        {
+          "reps": 9,
+          "weight_kg": 22.5
+        }
+      ]
+    },
+    {
+      "id": "7b1aacecc7c04b01aab33c0fd1617ea9",
+      "date": "2026-10-20",
+      "exercise": {
+        "group": "back",
+        "section": "lats",
+        "filename": "single_arm_dumbbell_row.gif"
+      },
+      "equipment": "dumbbell",
+      "sets": [
+        {
+          "reps": 10,
+          "weight_kg": 24.5
+        },
+        {
+          "reps": 9,
+          "weight_kg": 24.5
+        },
+        {
+          "reps": 8,
+          "weight_kg": 24.5
+        }
+      ]
+    },
+    {
+      "id": "a37f0fe0fcb94997bc456a1e6919e332",
+      "date": "2026-10-20",
+      "exercise": {
+        "group": "biceps",
+        "section": "additional_exercises",
+        "filename": "hammer_curl.gif"
+      },
+      "equipment": "dumbbell",
+      "sets": [
+        {
+          "reps": 12,
+          "weight_kg": 11.0
+        },
+        {
+          "reps": 11,
+          "weight_kg": 11.0
+        },
+        {
+          "reps": 10,
+          "weight_kg": 11.0
+        }
+      ]
+    },
+    {
+      "id": "bb491d2f766b43bbb80c78be47f66b4c",
+      "date": "2026-10-20",
+      "exercise": {
+        "group": "back",
+        "section": "lats",
+        "filename": "wide_grip_lat_pulldown.gif"
+      },
+      "equipment": "cable",
+      "sets": [
+        {
+          "reps": 10,
+          "weight_kg": 47.5
+        },
+        {
+          "reps": 9,
+          "weight_kg": 47.5
+        },
+        {
+          "reps": 8,
+          "weight_kg": 47.5
+        },
+        {
+          "reps": 7,
+          "weight_kg": 47.5
+        }
+      ]
+    },
+    {
+      "id": "c38f1022dd32481faec8d14c85766879",
+      "date": "2026-10-20",
+      "exercise": {
+        "group": "back",
+        "section": "lats",
+        "filename": "seated_cable_row.gif"
+      },
+      "equipment": "cable",
+      "sets": [
+        {
+          "reps": 10,
+          "weight_kg": 45.0
+        },
+        {
+          "reps": 9,
+          "weight_kg": 45.0
+        },
+        {
+          "reps": 8,
+          "weight_kg": 45.0
+        }
+      ]
+    },
+    {
+      "id": "1fde8cf79774461faba8c613d1a9ab1c",
+      "date": "2026-10-21",
+      "exercise": {
+        "group": "shoulders",
+        "section": "side_deltoid",
+        "filename": "standing_dumbbell_lateral_raise.gif"
+      },
+      "equipment": "dumbbell",
+      "sets": [
+        {
+          "reps": 11,
+          "weight_kg": 7.5
+        },
+        {
+          "reps": 10,
+          "weight_kg": 7.5
+        },
+        {
+          "reps": 9,
+          "weight_kg": 7.5
+        }
+      ]
+    },
+    {
+      "id": "28daa685236a4ec7a82e9bfcbbab90c7",
+      "date": "2026-10-21",
+      "exercise": {
+        "group": "forearms",
+        "section": "wrist_flexors",
+        "filename": "dumbbell_wrist_curl.gif"
+      },
+      "equipment": "dumbbell",
+      "sets": [
+        {
+          "reps": 15,
+          "weight_kg": 8.5
+        },
+        {
+          "reps": 14,
+          "weight_kg": 8.5
+        },
+        {
+          "reps": 13,
+          "weight_kg": 8.5
+        }
+      ]
+    },
+    {
+      "id": "5d5d9e585cd24169ac0752c8fd7b1861",
+      "date": "2026-10-21",
+      "exercise": {
+        "group": "shoulders",
+        "section": "front_deltoid",
+        "filename": "seated_dumbbell_shoulder_press.gif"
+      },
+      "equipment": "dumbbell",
+      "sets": [
+        {
+          "reps": 10,
+          "weight_kg": 17.0
+        },
+        {
+          "reps": 9,
+          "weight_kg": 17.0
+        },
+        {
+          "reps": 8,
+          "weight_kg": 17.0
+        },
+        {
+          "reps": 7,
+          "weight_kg": 17.0
+        }
+      ]
+    },
+    {
+      "id": "8a800443dc8c4a5ba02df63d600972ae",
+      "date": "2026-10-21",
+      "exercise": {
+        "group": "forearms",
+        "section": "wrist_extensors",
+        "filename": "reverse_dumbbell_wrist_curl.gif"
+      },
+      "equipment": "dumbbell",
+      "sets": [
+        {
+          "reps": 15,
+          "weight_kg": 5.5
+        },
+        {
+          "reps": 14,
+          "weight_kg": 5.5
+        },
+        {
+          "reps": 13,
+          "weight_kg": 5.5
+        }
+      ]
+    },
+    {
+      "id": "9c50f2a63b754a75838afdde387d71b9",
+      "date": "2026-10-21",
+      "exercise": {
+        "group": "shoulders",
+        "section": "rear_deltoid",
+        "filename": "reverse_pec_deck.gif"
+      },
+      "equipment": "machine",
+      "sets": [
+        {
+          "reps": 13,
+          "weight_kg": 27.5
+        },
+        {
+          "reps": 12,
+          "weight_kg": 27.5
+        },
+        {
+          "reps": 11,
+          "weight_kg": 27.5
+        }
+      ]
+    },
+    {
+      "id": "00ce410a54644af1aed7c4de9e307ebd",
+      "date": "2026-10-22",
+      "exercise": {
+        "group": "legs",
+        "section": "calves",
+        "filename": "standing_machine_calf_raise.gif"
+      },
+      "equipment": "machine",
+      "sets": [
+        {
+          "reps": 16,
+          "weight_kg": 42.5
+        },
+        {
+          "reps": 15,
+          "weight_kg": 42.5
+        },
+        {
+          "reps": 14,
+          "weight_kg": 42.5
+        }
+      ]
+    },
+    {
+      "id": "29a4a65bdfad47a48629a955c0452cd5",
+      "date": "2026-10-22",
+      "exercise": {
+        "group": "legs",
+        "section": "quadriceps",
+        "filename": "leg_press.gif"
+      },
+      "equipment": "machine",
+      "sets": [
+        {
+          "reps": 10,
+          "weight_kg": 102.5
+        },
+        {
+          "reps": 9,
+          "weight_kg": 102.5
+        },
+        {
+          "reps": 8,
+          "weight_kg": 102.5
+        }
+      ]
+    },
+    {
+      "id": "56224042a6dd451982eea3649ea1b817",
+      "date": "2026-10-22",
+      "exercise": {
+        "group": "legs",
+        "section": "quadriceps",
+        "filename": "barbell_back_squat.gif"
+      },
+      "equipment": "barbell",
+      "sets": [
+        {
+          "reps": 7,
+          "weight_kg": 67.5
+        },
+        {
+          "reps": 6,
+          "weight_kg": 67.5
+        },
+        {
+          "reps": 5,
+          "weight_kg": 67.5
+        },
+        {
+          "reps": 4,
+          "weight_kg": 67.5
+        }
+      ]
+    },
+    {
+      "id": "f366cfb6b2734d5cb0e9ce887143ad9d",
+      "date": "2026-10-22",
+      "exercise": {
+        "group": "legs",
+        "section": "hamstrings",
+        "filename": "seated_leg_curl.gif"
+      },
+      "equipment": "machine",
+      "sets": [
+        {
+          "reps": 12,
+          "weight_kg": 32.5
+        },
+        {
+          "reps": 11,
+          "weight_kg": 32.5
+        },
+        {
+          "reps": 10,
+          "weight_kg": 32.5
+        }
+      ]
+    },
+    {
+      "id": "f3f81980fdf3476893a82333bc37f4da",
+      "date": "2026-10-22",
+      "exercise": {
+        "group": "legs",
+        "section": "hamstrings",
+        "filename": "romanian_deadlift.gif"
+      },
+      "equipment": "barbell",
+      "sets": [
+        {
+          "reps": 8,
+          "weight_kg": 62.5
+        },
+        {
+          "reps": 7,
+          "weight_kg": 62.5
+        },
+        {
+          "reps": 6,
+          "weight_kg": 62.5
+        }
+      ]
+    },
+    {
+      "id": "2b8c980ea94a49c1bb32f8d909993d18",
+      "date": "2026-10-23",
+      "exercise": {
+        "group": "abs_and_core",
+        "section": "transverse_abdominis",
+        "filename": "dead_bug.gif"
+      },
+      "equipment": "bodyweight",
+      "sets": [
+        {
+          "reps": 12,
+          "weight_kg": null
+        },
+        {
+          "reps": 11,
+          "weight_kg": null
+        },
+        {
+          "reps": 10,
+          "weight_kg": null
+        }
+      ]
+    },
+    {
+      "id": "39760103389c4e0ba1bdbc5d315f6d65",
+      "date": "2026-10-23",
+      "exercise": {
+        "group": "abs_and_core",
+        "section": "obliques",
+        "filename": "bicycle_crunches.gif"
+      },
+      "equipment": "bodyweight",
+      "sets": [
+        {
+          "reps": 18,
+          "weight_kg": null
+        },
+        {
+          "reps": 17,
+          "weight_kg": null
+        },
+        {
+          "reps": 16,
+          "weight_kg": null
+        }
+      ]
+    },
+    {
+      "id": "7e43307f7a254d3d8e71572b67ea543c",
+      "date": "2026-10-23",
+      "exercise": {
+        "group": "abs_and_core",
+        "section": "transverse_abdominis",
+        "filename": "ab_wheel_rollout.gif"
+      },
+      "equipment": "other",
+      "sets": [
+        {
+          "reps": 9,
+          "weight_kg": null
+        },
+        {
+          "reps": 8,
+          "weight_kg": null
+        },
+        {
+          "reps": 7,
+          "weight_kg": null
+        }
+      ]
+    },
+    {
+      "id": "8eb39f951cec40febd84663919f7a1b9",
+      "date": "2026-10-23",
+      "exercise": {
+        "group": "abs_and_core",
+        "section": "rectus_abdominis",
+        "filename": "cable_crunch.gif"
+      },
+      "equipment": "cable",
+      "sets": [
+        {
+          "reps": 12,
+          "weight_kg": 27.5
+        },
+        {
+          "reps": 11,
+          "weight_kg": 27.5
+        },
+        {
+          "reps": 10,
+          "weight_kg": 27.5
+        }
+      ]
+    },
+    {
+      "id": "c7e8da6af90649e4820773f2015575e0",
+      "date": "2026-10-23",
+      "exercise": {
+        "group": "abs_and_core",
+        "section": "rectus_abdominis",
+        "filename": "hanging_leg_raises.gif"
+      },
+      "equipment": "bodyweight",
+      "sets": [
+        {
+          "reps": 10,
+          "weight_kg": null
+        },
+        {
+          "reps": 9,
+          "weight_kg": null
+        },
+        {
+          "reps": 8,
+          "weight_kg": null
+        }
+      ]
+    },
+    {
+      "id": "549b4361bd6748129b75b4c50417281d",
+      "date": "2026-10-26",
+      "exercise": {
+        "group": "triceps",
+        "section": "lateral_head",
+        "filename": "rope_triceps_pushdown.gif"
+      },
+      "equipment": "cable",
+      "sets": [
+        {
+          "reps": 12,
+          "weight_kg": 25.0
+        },
+        {
+          "reps": 11,
+          "weight_kg": 25.0
+        },
+        {
+          "reps": 10,
+          "weight_kg": 25.0
+        }
+      ]
+    },
+    {
+      "id": "a0ab2ec4f48745e3bd9a75718846a3e0",
+      "date": "2026-10-26",
+      "exercise": {
+        "group": "chest",
+        "section": "upper_chest",
+        "filename": "incline_dumbbell_bench_press.gif"
+      },
+      "equipment": "dumbbell",
+      "sets": [
+        {
+          "reps": 11,
+          "weight_kg": 22.5
+        },
+        {
+          "reps": 10,
+          "weight_kg": 22.5
+        },
+        {
+          "reps": 9,
+          "weight_kg": 22.5
+        }
+      ]
+    },
+    {
+      "id": "c8ea1e5908374a00aeaa6762af256e33",
+      "date": "2026-10-26",
+      "exercise": {
+        "group": "chest",
+        "section": "middle_and_lower_chest",
+        "filename": "flat_barbell_bench_press.gif"
+      },
+      "equipment": "barbell",
+      "sets": [
+        {
+          "reps": 7,
+          "weight_kg": 57.5
+        },
+        {
+          "reps": 6,
+          "weight_kg": 57.5
+        },
+        {
+          "reps": 5,
+          "weight_kg": 57.5
+        },
+        {
+          "reps": 4,
+          "weight_kg": 57.5
+        }
+      ]
+    },
+    {
+      "id": "ed47053fc1cb43fd98732a60dfc9641d",
+      "date": "2026-10-26",
+      "exercise": {
+        "group": "chest",
+        "section": "middle_and_lower_chest",
+        "filename": "flat_cable_fly.gif"
+      },
+      "equipment": "cable",
+      "sets": [
+        {
+          "reps": 11,
+          "weight_kg": 13.5
+        },
+        {
+          "reps": 10,
+          "weight_kg": 13.5
+        },
+        {
+          "reps": 9,
+          "weight_kg": 13.5
+        }
+      ]
+    },
+    {
+      "id": "ef8ee730a279485cbe8b4c1647cb7cf2",
+      "date": "2026-10-26",
+      "exercise": {
+        "group": "triceps",
+        "section": "long_head",
+        "filename": "overhead_dumbbell_triceps_extension.gif"
+      },
+      "equipment": "dumbbell",
+      "sets": [
+        {
+          "reps": 9,
+          "weight_kg": 17.0
+        },
+        {
+          "reps": 8,
+          "weight_kg": 17.0
+        },
+        {
+          "reps": 7,
+          "weight_kg": 17.0
+        }
+      ]
+    },
+    {
+      "id": "2a6b8c18cf644ee1952b9dfce8720260",
+      "date": "2026-10-27",
+      "exercise": {
+        "group": "back",
+        "section": "lats",
+        "filename": "seated_cable_row.gif"
+      },
+      "equipment": "cable",
+      "sets": [
+        {
+          "reps": 9,
+          "weight_kg": 45.0
+        },
+        {
+          "reps": 8,
+          "weight_kg": 45.0
+        },
+        {
+          "reps": 7,
+          "weight_kg": 45.0
+        }
+      ]
+    },
+    {
+      "id": "2ab480ec25384dc9b0d9754ddcbb6e8a",
+      "date": "2026-10-27",
+      "exercise": {
+        "group": "back",
+        "section": "lats",
+        "filename": "wide_grip_lat_pulldown.gif"
+      },
+      "equipment": "cable",
+      "sets": [
+        {
+          "reps": 11,
+          "weight_kg": 47.5
+        },
+        {
+          "reps": 10,
+          "weight_kg": 47.5
+        },
+        {
+          "reps": 9,
+          "weight_kg": 47.5
+        },
+        {
+          "reps": 8,
+          "weight_kg": 47.5
+        }
+      ]
+    },
+    {
+      "id": "3e9318418cf74f7a8fce4b3c31a8fefe",
+      "date": "2026-10-27",
+      "exercise": {
+        "group": "back",
+        "section": "lats",
+        "filename": "single_arm_dumbbell_row.gif"
+      },
+      "equipment": "dumbbell",
+      "sets": [
+        {
+          "reps": 11,
+          "weight_kg": 24.5
+        },
+        {
+          "reps": 10,
+          "weight_kg": 24.5
+        },
+        {
+          "reps": 9,
+          "weight_kg": 24.5
+        }
+      ]
+    },
+    {
+      "id": "aee7006d9ec54db3aba000ddec55246b",
+      "date": "2026-10-27",
+      "exercise": {
+        "group": "biceps",
+        "section": "additional_exercises",
+        "filename": "hammer_curl.gif"
+      },
+      "equipment": "dumbbell",
+      "sets": [
+        {
+          "reps": 13,
+          "weight_kg": 11.0
+        },
+        {
+          "reps": 12,
+          "weight_kg": 11.0
+        },
+        {
+          "reps": 11,
+          "weight_kg": 11.0
+        }
+      ]
+    },
+    {
+      "id": "f79c83708b6c427ea062b747da761f49",
+      "date": "2026-10-27",
+      "exercise": {
+        "group": "biceps",
+        "section": "long_head",
+        "filename": "standing_barbell_curl.gif"
+      },
+      "equipment": "barbell",
+      "sets": [
+        {
+          "reps": 11,
+          "weight_kg": 22.5
+        },
+        {
+          "reps": 10,
+          "weight_kg": 22.5
+        },
+        {
+          "reps": 9,
+          "weight_kg": 22.5
+        }
+      ]
+    },
+    {
+      "id": "139fd83a46d64109b2e94c110ceb2f7f",
+      "date": "2026-10-28",
+      "exercise": {
+        "group": "shoulders",
+        "section": "front_deltoid",
+        "filename": "seated_dumbbell_shoulder_press.gif"
+      },
+      "equipment": "dumbbell",
+      "sets": [
+        {
+          "reps": 9,
+          "weight_kg": 17.0
+        },
+        {
+          "reps": 8,
+          "weight_kg": 17.0
+        },
+        {
+          "reps": 7,
+          "weight_kg": 17.0
+        },
+        {
+          "reps": 6,
+          "weight_kg": 17.0
+        }
+      ]
+    },
+    {
+      "id": "6e65148743d1459bb485562296263c88",
+      "date": "2026-10-28",
+      "exercise": {
+        "group": "shoulders",
+        "section": "side_deltoid",
+        "filename": "standing_dumbbell_lateral_raise.gif"
+      },
+      "equipment": "dumbbell",
+      "sets": [
+        {
+          "reps": 13,
+          "weight_kg": 7.5
+        },
+        {
+          "reps": 12,
+          "weight_kg": 7.5
+        },
+        {
+          "reps": 11,
+          "weight_kg": 7.5
+        }
+      ]
+    },
+    {
+      "id": "762a2da14d164e72aa32c5963613859f",
+      "date": "2026-10-28",
+      "exercise": {
+        "group": "forearms",
+        "section": "wrist_extensors",
+        "filename": "reverse_dumbbell_wrist_curl.gif"
+      },
+      "equipment": "dumbbell",
+      "sets": [
+        {
+          "reps": 15,
+          "weight_kg": 5.5
+        },
+        {
+          "reps": 14,
+          "weight_kg": 5.5
+        },
+        {
+          "reps": 13,
+          "weight_kg": 5.5
+        }
+      ]
+    },
+    {
+      "id": "bc18ae3436a840b6839d3d480ab36e97",
+      "date": "2026-10-28",
+      "exercise": {
+        "group": "shoulders",
+        "section": "rear_deltoid",
+        "filename": "reverse_pec_deck.gif"
+      },
+      "equipment": "machine",
+      "sets": [
+        {
+          "reps": 11,
+          "weight_kg": 27.5
+        },
+        {
+          "reps": 10,
+          "weight_kg": 27.5
+        },
+        {
+          "reps": 9,
+          "weight_kg": 27.5
+        }
+      ]
+    },
+    {
+      "id": "f3b0c553013f4123a1bbbe80fd0444c1",
+      "date": "2026-10-28",
+      "exercise": {
+        "group": "forearms",
+        "section": "wrist_flexors",
+        "filename": "dumbbell_wrist_curl.gif"
+      },
+      "equipment": "dumbbell",
+      "sets": [
+        {
+          "reps": 16,
+          "weight_kg": 8.5
+        },
+        {
+          "reps": 15,
+          "weight_kg": 8.5
+        },
+        {
+          "reps": 14,
+          "weight_kg": 8.5
+        }
+      ]
+    },
+    {
+      "id": "0de760b2e25e497599db6eee1e8c9f9e",
+      "date": "2026-10-29",
+      "exercise": {
+        "group": "legs",
+        "section": "quadriceps",
+        "filename": "barbell_back_squat.gif"
+      },
+      "equipment": "barbell",
+      "sets": [
+        {
+          "reps": 8,
+          "weight_kg": 67.5
+        },
+        {
+          "reps": 7,
+          "weight_kg": 67.5
+        },
+        {
+          "reps": 6,
+          "weight_kg": 67.5
+        },
+        {
+          "reps": 5,
+          "weight_kg": 67.5
+        }
+      ]
+    },
+    {
+      "id": "2fae4b8cc00343749716659b4bf2569a",
+      "date": "2026-10-29",
+      "exercise": {
+        "group": "legs",
+        "section": "hamstrings",
+        "filename": "seated_leg_curl.gif"
+      },
+      "equipment": "machine",
+      "sets": [
+        {
+          "reps": 12,
+          "weight_kg": 32.5
+        },
+        {
+          "reps": 11,
+          "weight_kg": 32.5
+        },
+        {
+          "reps": 10,
+          "weight_kg": 32.5
+        }
+      ]
+    },
+    {
+      "id": "55820645e3db4bb1b0ead82401a1d271",
+      "date": "2026-10-29",
+      "exercise": {
+        "group": "legs",
+        "section": "quadriceps",
+        "filename": "leg_press.gif"
+      },
+      "equipment": "machine",
+      "sets": [
+        {
+          "reps": 9,
+          "weight_kg": 102.5
+        },
+        {
+          "reps": 8,
+          "weight_kg": 102.5
+        },
+        {
+          "reps": 7,
+          "weight_kg": 102.5
+        }
+      ]
+    },
+    {
+      "id": "8396fac2f030479b94ae588cc412f88c",
+      "date": "2026-10-29",
+      "exercise": {
+        "group": "legs",
+        "section": "hamstrings",
+        "filename": "romanian_deadlift.gif"
+      },
+      "equipment": "barbell",
+      "sets": [
+        {
+          "reps": 8,
+          "weight_kg": 62.5
+        },
+        {
+          "reps": 7,
+          "weight_kg": 62.5
+        },
+        {
+          "reps": 6,
+          "weight_kg": 62.5
+        }
+      ]
+    },
+    {
+      "id": "f0176860c2ff469f8e6adc9bc9d89a46",
+      "date": "2026-10-29",
+      "exercise": {
+        "group": "legs",
+        "section": "calves",
+        "filename": "standing_machine_calf_raise.gif"
+      },
+      "equipment": "machine",
+      "sets": [
+        {
+          "reps": 15,
+          "weight_kg": 42.5
+        },
+        {
+          "reps": 14,
+          "weight_kg": 42.5
+        },
+        {
+          "reps": 13,
+          "weight_kg": 42.5
+        }
+      ]
+    },
+    {
+      "id": "2601667cda9a41d2bbe987d69a00470e",
+      "date": "2026-10-30",
+      "exercise": {
+        "group": "abs_and_core",
+        "section": "transverse_abdominis",
+        "filename": "ab_wheel_rollout.gif"
+      },
+      "equipment": "other",
+      "sets": [
+        {
+          "reps": 7,
+          "weight_kg": null
+        },
+        {
+          "reps": 6,
+          "weight_kg": null
+        },
+        {
+          "reps": 5,
+          "weight_kg": null
+        }
+      ]
+    },
+    {
+      "id": "46b599565e7f408888da315b9518f267",
+      "date": "2026-10-30",
+      "exercise": {
+        "group": "abs_and_core",
+        "section": "rectus_abdominis",
+        "filename": "hanging_leg_raises.gif"
+      },
+      "equipment": "bodyweight",
+      "sets": [
+        {
+          "reps": 9,
+          "weight_kg": null
+        },
+        {
+          "reps": 8,
+          "weight_kg": null
+        },
+        {
+          "reps": 7,
+          "weight_kg": null
+        }
+      ]
+    },
+    {
+      "id": "651bee26c5ea4703a88569e534f77f0c",
+      "date": "2026-10-30",
+      "exercise": {
+        "group": "abs_and_core",
+        "section": "transverse_abdominis",
+        "filename": "dead_bug.gif"
+      },
+      "equipment": "bodyweight",
+      "sets": [
+        {
+          "reps": 12,
+          "weight_kg": null
+        },
+        {
+          "reps": 11,
+          "weight_kg": null
+        },
+        {
+          "reps": 10,
+          "weight_kg": null
+        }
+      ]
+    },
+    {
+      "id": "6c115e5186c54dc682c4dbb3124ebfcd",
+      "date": "2026-10-30",
+      "exercise": {
+        "group": "abs_and_core",
+        "section": "obliques",
+        "filename": "bicycle_crunches.gif"
+      },
+      "equipment": "bodyweight",
+      "sets": [
+        {
+          "reps": 17,
+          "weight_kg": null
+        },
+        {
+          "reps": 16,
+          "weight_kg": null
+        },
+        {
+          "reps": 15,
+          "weight_kg": null
+        }
+      ]
+    },
+    {
+      "id": "c0e01f57d4c04cf2a922aadb92f253ea",
+      "date": "2026-10-30",
+      "exercise": {
+        "group": "abs_and_core",
+        "section": "rectus_abdominis",
+        "filename": "cable_crunch.gif"
+      },
+      "equipment": "cable",
+      "sets": [
+        {
+          "reps": 11,
+          "weight_kg": 27.5
+        },
+        {
+          "reps": 10,
+          "weight_kg": 27.5
+        },
+        {
+          "reps": 9,
+          "weight_kg": 27.5
+        }
+      ]
+    },
+    {
+      "id": "07a3d5b50029445b8763fb45c3d64f93",
+      "date": "2026-11-02",
+      "exercise": {
+        "group": "chest",
+        "section": "middle_and_lower_chest",
+        "filename": "flat_cable_fly.gif"
+      },
+      "equipment": "cable",
+      "sets": [
+        {
+          "reps": 12,
+          "weight_kg": 12.0
+        },
+        {
+          "reps": 11,
+          "weight_kg": 12.0
+        },
+        {
+          "reps": 10,
+          "weight_kg": 12.0
+        }
+      ]
+    },
+    {
+      "id": "14c36062c3894c42875eea586f7955f4",
+      "date": "2026-11-02",
+      "exercise": {
+        "group": "chest",
+        "section": "upper_chest",
+        "filename": "incline_dumbbell_bench_press.gif"
+      },
+      "equipment": "dumbbell",
+      "sets": [
+        {
+          "reps": 10,
+          "weight_kg": 20.0
+        },
+        {
+          "reps": 9,
+          "weight_kg": 20.0
+        },
+        {
+          "reps": 8,
+          "weight_kg": 20.0
+        }
+      ]
+    },
+    {
+      "id": "3043bd18df784da6b26862fb3cf4c6d2",
+      "date": "2026-11-02",
+      "exercise": {
+        "group": "chest",
+        "section": "middle_and_lower_chest",
+        "filename": "flat_barbell_bench_press.gif"
+      },
+      "equipment": "barbell",
+      "sets": [
+        {
+          "reps": 9,
+          "weight_kg": 52.5
+        },
+        {
+          "reps": 8,
+          "weight_kg": 52.5
+        },
+        {
+          "reps": 7,
+          "weight_kg": 52.5
+        },
+        {
+          "reps": 6,
+          "weight_kg": 52.5
+        }
+      ]
+    },
+    {
+      "id": "3e4df45029ff4a6d8dffb54f887cd419",
+      "date": "2026-11-02",
+      "exercise": {
+        "group": "triceps",
+        "section": "lateral_head",
+        "filename": "rope_triceps_pushdown.gif"
+      },
+      "equipment": "cable",
+      "sets": [
+        {
+          "reps": 11,
+          "weight_kg": 22.5
+        },
+        {
+          "reps": 10,
+          "weight_kg": 22.5
+        },
+        {
+          "reps": 9,
+          "weight_kg": 22.5
+        }
+      ]
+    },
+    {
+      "id": "6cd8bca7f9484232bc77f62e60cf0d7a",
+      "date": "2026-11-02",
+      "exercise": {
+        "group": "triceps",
+        "section": "long_head",
+        "filename": "overhead_dumbbell_triceps_extension.gif"
+      },
+      "equipment": "dumbbell",
+      "sets": [
+        {
+          "reps": 10,
+          "weight_kg": 15.0
+        },
+        {
+          "reps": 9,
+          "weight_kg": 15.0
+        },
+        {
+          "reps": 8,
+          "weight_kg": 15.0
+        }
+      ]
+    },
+    {
+      "id": "00c8693103b64f1caf91252ec2d89ba8",
+      "date": "2026-11-03",
+      "exercise": {
+        "group": "biceps",
+        "section": "long_head",
+        "filename": "standing_barbell_curl.gif"
+      },
+      "equipment": "barbell",
+      "sets": [
+        {
+          "reps": 10,
+          "weight_kg": 20.0
+        },
+        {
+          "reps": 9,
+          "weight_kg": 20.0
+        },
+        {
+          "reps": 8,
+          "weight_kg": 20.0
+        }
+      ]
+    },
+    {
+      "id": "3478c71622234813920fabadf02293bd",
+      "date": "2026-11-03",
+      "exercise": {
+        "group": "back",
+        "section": "lats",
+        "filename": "seated_cable_row.gif"
+      },
+      "equipment": "cable",
+      "sets": [
+        {
+          "reps": 11,
+          "weight_kg": 40.0
+        },
+        {
+          "reps": 10,
+          "weight_kg": 40.0
+        },
+        {
+          "reps": 9,
+          "weight_kg": 40.0
+        }
+      ]
+    },
+    {
+      "id": "925b012a0c584abf8b3e3cb5676f4a4f",
+      "date": "2026-11-03",
+      "exercise": {
+        "group": "back",
+        "section": "lats",
+        "filename": "single_arm_dumbbell_row.gif"
+      },
+      "equipment": "dumbbell",
+      "sets": [
+        {
+          "reps": 9,
+          "weight_kg": 22.5
+        },
+        {
+          "reps": 8,
+          "weight_kg": 22.5
+        },
+        {
+          "reps": 7,
+          "weight_kg": 22.5
+        }
+      ]
+    },
+    {
+      "id": "ef7b455f9b2f48bf8749cdc207346312",
+      "date": "2026-11-03",
+      "exercise": {
+        "group": "biceps",
+        "section": "additional_exercises",
+        "filename": "hammer_curl.gif"
+      },
+      "equipment": "dumbbell",
+      "sets": [
+        {
+          "reps": 11,
+          "weight_kg": 10.0
+        },
+        {
+          "reps": 10,
+          "weight_kg": 10.0
+        },
+        {
+          "reps": 9,
+          "weight_kg": 10.0
+        }
+      ]
+    },
+    {
+      "id": "f5c121fbd2d24b92b2c8ecd49a1434e6",
+      "date": "2026-11-03",
+      "exercise": {
+        "group": "back",
+        "section": "lats",
+        "filename": "wide_grip_lat_pulldown.gif"
+      },
+      "equipment": "cable",
+      "sets": [
+        {
+          "reps": 11,
+          "weight_kg": 42.5
+        },
+        {
+          "reps": 10,
+          "weight_kg": 42.5
+        },
+        {
+          "reps": 9,
+          "weight_kg": 42.5
+        },
+        {
+          "reps": 8,
+          "weight_kg": 42.5
+        }
+      ]
+    },
+    {
+      "id": "378ed08f31fd4f41811dfbcdd5676d12",
+      "date": "2026-11-04",
+      "exercise": {
+        "group": "shoulders",
+        "section": "rear_deltoid",
+        "filename": "reverse_pec_deck.gif"
+      },
+      "equipment": "machine",
+      "sets": [
+        {
+          "reps": 13,
+          "weight_kg": 25.0
+        },
+        {
+          "reps": 12,
+          "weight_kg": 25.0
+        },
+        {
+          "reps": 11,
+          "weight_kg": 25.0
+        }
+      ]
+    },
+    {
+      "id": "637cf5bcc62e4087bed7ec0ede218d55",
+      "date": "2026-11-04",
+      "exercise": {
+        "group": "forearms",
+        "section": "wrist_extensors",
+        "filename": "reverse_dumbbell_wrist_curl.gif"
+      },
+      "equipment": "dumbbell",
+      "sets": [
+        {
+          "reps": 15,
+          "weight_kg": 5.0
+        },
+        {
+          "reps": 14,
+          "weight_kg": 5.0
+        },
+        {
+          "reps": 13,
+          "weight_kg": 5.0
+        }
+      ]
+    },
+    {
+      "id": "d872a5639c3e4379ab3ea655fc61367b",
+      "date": "2026-11-04",
+      "exercise": {
+        "group": "shoulders",
+        "section": "front_deltoid",
+        "filename": "seated_dumbbell_shoulder_press.gif"
+      },
+      "equipment": "dumbbell",
+      "sets": [
+        {
+          "reps": 9,
+          "weight_kg": 15.0
+        },
+        {
+          "reps": 8,
+          "weight_kg": 15.0
+        },
+        {
+          "reps": 7,
+          "weight_kg": 15.0
+        },
+        {
+          "reps": 6,
+          "weight_kg": 15.0
+        }
+      ]
+    },
+    {
+      "id": "dee0bfecd5ea4f5991afd0b257ad3007",
+      "date": "2026-11-04",
+      "exercise": {
+        "group": "forearms",
+        "section": "wrist_flexors",
+        "filename": "dumbbell_wrist_curl.gif"
+      },
+      "equipment": "dumbbell",
+      "sets": [
+        {
+          "reps": 16,
+          "weight_kg": 7.5
+        },
+        {
+          "reps": 15,
+          "weight_kg": 7.5
+        },
+        {
+          "reps": 14,
+          "weight_kg": 7.5
+        }
+      ]
+    },
+    {
+      "id": "fd351c86ad134acf832b8e4a20f25f01",
+      "date": "2026-11-04",
+      "exercise": {
+        "group": "shoulders",
+        "section": "side_deltoid",
+        "filename": "standing_dumbbell_lateral_raise.gif"
+      },
+      "equipment": "dumbbell",
+      "sets": [
+        {
+          "reps": 11,
+          "weight_kg": 7.0
+        },
+        {
+          "reps": 10,
+          "weight_kg": 7.0
+        },
+        {
+          "reps": 9,
+          "weight_kg": 7.0
+        }
+      ]
+    },
+    {
+      "id": "1861d77c613c4f87830807c88ddb2b16",
+      "date": "2026-11-05",
+      "exercise": {
+        "group": "legs",
+        "section": "quadriceps",
+        "filename": "leg_press.gif"
+      },
+      "equipment": "machine",
+      "sets": [
+        {
+          "reps": 9,
+          "weight_kg": 92.5
+        },
+        {
+          "reps": 8,
+          "weight_kg": 92.5
+        },
+        {
+          "reps": 7,
+          "weight_kg": 92.5
+        }
+      ]
+    },
+    {
+      "id": "3d5f21bddba64249a5677a929aafce3f",
+      "date": "2026-11-05",
+      "exercise": {
+        "group": "legs",
+        "section": "quadriceps",
+        "filename": "barbell_back_squat.gif"
+      },
+      "equipment": "barbell",
+      "sets": [
+        {
+          "reps": 8,
+          "weight_kg": 60.0
+        },
+        {
+          "reps": 7,
+          "weight_kg": 60.0
+        },
+        {
+          "reps": 6,
+          "weight_kg": 60.0
+        },
+        {
+          "reps": 5,
+          "weight_kg": 60.0
+        }
+      ]
+    },
+    {
+      "id": "663a6338e2ab4534a6ee71feae5d7340",
+      "date": "2026-11-05",
+      "exercise": {
+        "group": "legs",
+        "section": "calves",
+        "filename": "standing_machine_calf_raise.gif"
+      },
+      "equipment": "machine",
+      "sets": [
+        {
+          "reps": 15,
+          "weight_kg": 37.5
+        },
+        {
+          "reps": 14,
+          "weight_kg": 37.5
+        },
+        {
+          "reps": 13,
+          "weight_kg": 37.5
+        }
+      ]
+    },
+    {
+      "id": "ea0f7c95cdf6409db786722d8abdf0e7",
+      "date": "2026-11-05",
+      "exercise": {
+        "group": "legs",
+        "section": "hamstrings",
+        "filename": "seated_leg_curl.gif"
+      },
+      "equipment": "machine",
+      "sets": [
+        {
+          "reps": 12,
+          "weight_kg": 30.0
+        },
+        {
+          "reps": 11,
+          "weight_kg": 30.0
+        },
+        {
+          "reps": 10,
+          "weight_kg": 30.0
+        }
+      ]
+    },
+    {
+      "id": "ebba8a6c375b4b85803c536544b4f40f",
+      "date": "2026-11-05",
+      "exercise": {
+        "group": "legs",
+        "section": "hamstrings",
+        "filename": "romanian_deadlift.gif"
+      },
+      "equipment": "barbell",
+      "sets": [
+        {
+          "reps": 8,
+          "weight_kg": 55.0
+        },
+        {
+          "reps": 7,
+          "weight_kg": 55.0
+        },
+        {
+          "reps": 6,
+          "weight_kg": 55.0
+        }
+      ]
+    },
+    {
+      "id": "131e32b5c55843309b0809f7ccaecc86",
+      "date": "2026-11-06",
+      "exercise": {
+        "group": "abs_and_core",
+        "section": "rectus_abdominis",
+        "filename": "hanging_leg_raises.gif"
+      },
+      "equipment": "bodyweight",
+      "sets": [
+        {
+          "reps": 11,
+          "weight_kg": null
+        },
+        {
+          "reps": 10,
+          "weight_kg": null
+        },
+        {
+          "reps": 9,
+          "weight_kg": null
+        }
+      ]
+    },
+    {
+      "id": "4175a3aadaf3434a8976faed90d1fa65",
+      "date": "2026-11-06",
+      "exercise": {
+        "group": "abs_and_core",
+        "section": "transverse_abdominis",
+        "filename": "ab_wheel_rollout.gif"
+      },
+      "equipment": "other",
+      "sets": [
+        {
+          "reps": 9,
+          "weight_kg": null
+        },
+        {
+          "reps": 8,
+          "weight_kg": null
+        },
+        {
+          "reps": 7,
+          "weight_kg": null
+        }
+      ]
+    },
+    {
+      "id": "5219dcdd70404baa848fc726592aeca9",
+      "date": "2026-11-06",
+      "exercise": {
+        "group": "abs_and_core",
+        "section": "transverse_abdominis",
+        "filename": "dead_bug.gif"
+      },
+      "equipment": "bodyweight",
+      "sets": [
+        {
+          "reps": 14,
+          "weight_kg": null
+        },
+        {
+          "reps": 13,
+          "weight_kg": null
+        },
+        {
+          "reps": 12,
+          "weight_kg": null
+        }
+      ]
+    },
+    {
+      "id": "7a6b957b36de47c49a89304b1ade2de4",
+      "date": "2026-11-06",
+      "exercise": {
+        "group": "abs_and_core",
+        "section": "obliques",
+        "filename": "bicycle_crunches.gif"
+      },
+      "equipment": "bodyweight",
+      "sets": [
+        {
+          "reps": 19,
+          "weight_kg": null
+        },
+        {
+          "reps": 18,
+          "weight_kg": null
+        },
+        {
+          "reps": 17,
+          "weight_kg": null
+        }
+      ]
+    },
+    {
+      "id": "96db05d21c97418d941c255c05b1439a",
+      "date": "2026-11-06",
+      "exercise": {
+        "group": "abs_and_core",
+        "section": "rectus_abdominis",
+        "filename": "cable_crunch.gif"
+      },
+      "equipment": "cable",
+      "sets": [
+        {
+          "reps": 13,
+          "weight_kg": 25.0
+        },
+        {
+          "reps": 12,
+          "weight_kg": 25.0
+        },
+        {
+          "reps": 11,
+          "weight_kg": 25.0
+        }
+      ]
+    },
+    {
+      "id": "06020010874e4dc0bbe7b451336a1548",
+      "date": "2026-11-09",
+      "exercise": {
+        "group": "triceps",
+        "section": "long_head",
+        "filename": "overhead_dumbbell_triceps_extension.gif"
+      },
+      "equipment": "dumbbell",
+      "sets": [
+        {
+          "reps": 10,
+          "weight_kg": 17.0
+        },
+        {
+          "reps": 9,
+          "weight_kg": 17.0
+        },
+        {
+          "reps": 8,
+          "weight_kg": 17.0
+        }
+      ]
+    },
+    {
+      "id": "18516479535547b5a21d33de98207957",
+      "date": "2026-11-09",
+      "exercise": {
+        "group": "chest",
+        "section": "upper_chest",
+        "filename": "incline_dumbbell_bench_press.gif"
+      },
+      "equipment": "dumbbell",
+      "sets": [
+        {
+          "reps": 10,
+          "weight_kg": 22.5
+        },
+        {
+          "reps": 9,
+          "weight_kg": 22.5
+        },
+        {
+          "reps": 8,
+          "weight_kg": 22.5
+        }
+      ]
+    },
+    {
+      "id": "4dfde52403aa45c4a3255a648cadf9fd",
+      "date": "2026-11-09",
+      "exercise": {
+        "group": "chest",
+        "section": "middle_and_lower_chest",
+        "filename": "flat_barbell_bench_press.gif"
+      },
+      "equipment": "barbell",
+      "sets": [
+        {
+          "reps": 7,
+          "weight_kg": 57.5
+        },
+        {
+          "reps": 6,
+          "weight_kg": 57.5
+        },
+        {
+          "reps": 5,
+          "weight_kg": 57.5
+        },
+        {
+          "reps": 4,
+          "weight_kg": 57.5
+        }
+      ]
+    },
+    {
+      "id": "6d7f541b2c3440028384328f2699b487",
+      "date": "2026-11-09",
+      "exercise": {
+        "group": "triceps",
+        "section": "lateral_head",
+        "filename": "rope_triceps_pushdown.gif"
+      },
+      "equipment": "cable",
+      "sets": [
+        {
+          "reps": 11,
+          "weight_kg": 25.0
+        },
+        {
+          "reps": 10,
+          "weight_kg": 25.0
+        },
+        {
+          "reps": 9,
+          "weight_kg": 25.0
+        }
+      ]
+    },
+    {
+      "id": "9f31fed3f82f4b4ba4cdadde3768d49e",
+      "date": "2026-11-09",
+      "exercise": {
+        "group": "chest",
+        "section": "middle_and_lower_chest",
+        "filename": "flat_cable_fly.gif"
+      },
+      "equipment": "cable",
+      "sets": [
+        {
+          "reps": 12,
+          "weight_kg": 13.5
+        },
+        {
+          "reps": 11,
+          "weight_kg": 13.5
+        },
+        {
+          "reps": 10,
+          "weight_kg": 13.5
+        }
+      ]
+    },
+    {
+      "id": "72ea760580424cfcb129c69e9f45d031",
+      "date": "2026-11-10",
+      "exercise": {
+        "group": "biceps",
+        "section": "additional_exercises",
+        "filename": "hammer_curl.gif"
+      },
+      "equipment": "dumbbell",
+      "sets": [
+        {
+          "reps": 11,
+          "weight_kg": 11.0
+        },
+        {
+          "reps": 10,
+          "weight_kg": 11.0
+        },
+        {
+          "reps": 9,
+          "weight_kg": 11.0
+        }
+      ]
+    },
+    {
+      "id": "7ac6eba857254bee91f49f45bee55b9d",
+      "date": "2026-11-10",
+      "exercise": {
+        "group": "back",
+        "section": "lats",
+        "filename": "wide_grip_lat_pulldown.gif"
+      },
+      "equipment": "cable",
+      "sets": [
+        {
+          "reps": 10,
+          "weight_kg": 47.5
+        },
+        {
+          "reps": 9,
+          "weight_kg": 47.5
+        },
+        {
+          "reps": 8,
+          "weight_kg": 47.5
+        },
+        {
+          "reps": 7,
+          "weight_kg": 47.5
+        }
+      ]
+    },
+    {
+      "id": "b40bfd413b46415dbd02be3395388f27",
+      "date": "2026-11-10",
+      "exercise": {
+        "group": "back",
+        "section": "lats",
+        "filename": "single_arm_dumbbell_row.gif"
+      },
+      "equipment": "dumbbell",
+      "sets": [
+        {
+          "reps": 10,
+          "weight_kg": 24.5
+        },
+        {
+          "reps": 9,
+          "weight_kg": 24.5
+        },
+        {
+          "reps": 8,
+          "weight_kg": 24.5
+        }
+      ]
+    },
+    {
+      "id": "bebd20aa5de146bd81cb12c72b417e3a",
+      "date": "2026-11-10",
+      "exercise": {
+        "group": "back",
+        "section": "lats",
+        "filename": "seated_cable_row.gif"
+      },
+      "equipment": "cable",
+      "sets": [
+        {
+          "reps": 9,
+          "weight_kg": 45.0
+        },
+        {
+          "reps": 8,
+          "weight_kg": 45.0
+        },
+        {
+          "reps": 7,
+          "weight_kg": 45.0
+        }
+      ]
+    },
+    {
+      "id": "ff87535ba2ec492ba9b3b22c36dfd10e",
+      "date": "2026-11-10",
+      "exercise": {
+        "group": "biceps",
+        "section": "long_head",
+        "filename": "standing_barbell_curl.gif"
+      },
+      "equipment": "barbell",
+      "sets": [
+        {
+          "reps": 10,
+          "weight_kg": 22.5
+        },
+        {
+          "reps": 9,
+          "weight_kg": 22.5
+        },
+        {
+          "reps": 8,
+          "weight_kg": 22.5
+        }
+      ]
+    },
+    {
+      "id": "0aac51afb6a241f39d3c5611957a435d",
+      "date": "2026-11-11",
+      "exercise": {
+        "group": "shoulders",
+        "section": "rear_deltoid",
+        "filename": "reverse_pec_deck.gif"
+      },
+      "equipment": "machine",
+      "sets": [
+        {
+          "reps": 12,
+          "weight_kg": 27.5
+        },
+        {
+          "reps": 11,
+          "weight_kg": 27.5
+        },
+        {
+          "reps": 10,
+          "weight_kg": 27.5
+        }
+      ]
+    },
+    {
+      "id": "1a3e03825fc442f79826c614366555ea",
+      "date": "2026-11-11",
+      "exercise": {
+        "group": "shoulders",
+        "section": "side_deltoid",
+        "filename": "standing_dumbbell_lateral_raise.gif"
+      },
+      "equipment": "dumbbell",
+      "sets": [
+        {
+          "reps": 13,
+          "weight_kg": 7.5
+        },
+        {
+          "reps": 12,
+          "weight_kg": 7.5
+        },
+        {
+          "reps": 11,
+          "weight_kg": 7.5
+        }
+      ]
+    },
+    {
+      "id": "920e10d559f04f7fb7c4ddb7a6585d41",
+      "date": "2026-11-11",
+      "exercise": {
+        "group": "forearms",
+        "section": "wrist_extensors",
+        "filename": "reverse_dumbbell_wrist_curl.gif"
+      },
+      "equipment": "dumbbell",
+      "sets": [
+        {
+          "reps": 15,
+          "weight_kg": 5.5
+        },
+        {
+          "reps": 14,
+          "weight_kg": 5.5
+        },
+        {
+          "reps": 13,
+          "weight_kg": 5.5
+        }
+      ]
+    },
+    {
+      "id": "98758091291a4740966ae60c695ce986",
+      "date": "2026-11-11",
+      "exercise": {
+        "group": "forearms",
+        "section": "wrist_flexors",
+        "filename": "dumbbell_wrist_curl.gif"
+      },
+      "equipment": "dumbbell",
+      "sets": [
+        {
+          "reps": 15,
+          "weight_kg": 8.5
+        },
+        {
+          "reps": 14,
+          "weight_kg": 8.5
+        },
+        {
+          "reps": 13,
+          "weight_kg": 8.5
+        }
+      ]
+    },
+    {
+      "id": "dfaa7af0d79a403fa7317f9f267ef4be",
+      "date": "2026-11-11",
+      "exercise": {
+        "group": "shoulders",
+        "section": "front_deltoid",
+        "filename": "seated_dumbbell_shoulder_press.gif"
+      },
+      "equipment": "dumbbell",
+      "sets": [
+        {
+          "reps": 9,
+          "weight_kg": 17.0
+        },
+        {
+          "reps": 8,
+          "weight_kg": 17.0
+        },
+        {
+          "reps": 7,
+          "weight_kg": 17.0
+        },
+        {
+          "reps": 6,
+          "weight_kg": 17.0
+        }
+      ]
+    },
+    {
+      "id": "2c58a5327a7e46aeb4dc91c49dab2f12",
+      "date": "2026-11-12",
+      "exercise": {
+        "group": "legs",
+        "section": "calves",
+        "filename": "standing_machine_calf_raise.gif"
+      },
+      "equipment": "machine",
+      "sets": [
+        {
+          "reps": 16,
+          "weight_kg": 42.5
+        },
+        {
+          "reps": 15,
+          "weight_kg": 42.5
+        },
+        {
+          "reps": 14,
+          "weight_kg": 42.5
+        }
+      ]
+    },
+    {
+      "id": "4144335dc6be4d8099be9d901d4834b0",
+      "date": "2026-11-12",
+      "exercise": {
+        "group": "legs",
+        "section": "hamstrings",
+        "filename": "romanian_deadlift.gif"
+      },
+      "equipment": "barbell",
+      "sets": [
+        {
+          "reps": 8,
+          "weight_kg": 62.5
+        },
+        {
+          "reps": 7,
+          "weight_kg": 62.5
+        },
+        {
+          "reps": 6,
+          "weight_kg": 62.5
+        }
+      ]
+    },
+    {
+      "id": "6d368af338624465a311db9a3a0e848c",
+      "date": "2026-11-12",
+      "exercise": {
+        "group": "legs",
+        "section": "quadriceps",
+        "filename": "barbell_back_squat.gif"
+      },
+      "equipment": "barbell",
+      "sets": [
+        {
+          "reps": 8,
+          "weight_kg": 67.5
+        },
+        {
+          "reps": 7,
+          "weight_kg": 67.5
+        },
+        {
+          "reps": 6,
+          "weight_kg": 67.5
+        },
+        {
+          "reps": 5,
+          "weight_kg": 67.5
+        }
+      ]
+    },
+    {
+      "id": "88b7bc3cb4ce45c9b02e64df8ad25111",
+      "date": "2026-11-12",
+      "exercise": {
+        "group": "legs",
+        "section": "hamstrings",
+        "filename": "seated_leg_curl.gif"
+      },
+      "equipment": "machine",
+      "sets": [
+        {
+          "reps": 12,
+          "weight_kg": 32.5
+        },
+        {
+          "reps": 11,
+          "weight_kg": 32.5
+        },
+        {
+          "reps": 10,
+          "weight_kg": 32.5
+        }
+      ]
+    },
+    {
+      "id": "a0e67ca7263a48b79c8b1909ee086c34",
+      "date": "2026-11-12",
+      "exercise": {
+        "group": "legs",
+        "section": "quadriceps",
+        "filename": "leg_press.gif"
+      },
+      "equipment": "machine",
+      "sets": [
+        {
+          "reps": 10,
+          "weight_kg": 102.5
+        },
+        {
+          "reps": 9,
+          "weight_kg": 102.5
+        },
+        {
+          "reps": 8,
+          "weight_kg": 102.5
+        }
+      ]
+    },
+    {
+      "id": "0c0dd27d6d444cf29d80c451783bf546",
+      "date": "2026-11-13",
+      "exercise": {
+        "group": "abs_and_core",
+        "section": "transverse_abdominis",
+        "filename": "dead_bug.gif"
+      },
+      "equipment": "bodyweight",
+      "sets": [
+        {
+          "reps": 13,
+          "weight_kg": null
+        },
+        {
+          "reps": 12,
+          "weight_kg": null
+        },
+        {
+          "reps": 11,
+          "weight_kg": null
+        }
+      ]
+    },
+    {
+      "id": "0c809f8e84de46aaa8603e5e227e2bad",
+      "date": "2026-11-13",
+      "exercise": {
+        "group": "abs_and_core",
+        "section": "transverse_abdominis",
+        "filename": "ab_wheel_rollout.gif"
+      },
+      "equipment": "other",
+      "sets": [
+        {
+          "reps": 10,
+          "weight_kg": null
+        },
+        {
+          "reps": 9,
+          "weight_kg": null
+        },
+        {
+          "reps": 8,
+          "weight_kg": null
+        }
+      ]
+    },
+    {
+      "id": "0f8ec73156d7455ba496cabcea9dab8e",
+      "date": "2026-11-13",
+      "exercise": {
+        "group": "abs_and_core",
+        "section": "rectus_abdominis",
+        "filename": "hanging_leg_raises.gif"
+      },
+      "equipment": "bodyweight",
+      "sets": [
+        {
+          "reps": 11,
+          "weight_kg": null
+        },
+        {
+          "reps": 10,
+          "weight_kg": null
+        },
+        {
+          "reps": 9,
+          "weight_kg": null
+        }
+      ]
+    },
+    {
+      "id": "67ea4305adf74f3887cfe344bf5d6108",
+      "date": "2026-11-13",
+      "exercise": {
+        "group": "abs_and_core",
+        "section": "rectus_abdominis",
+        "filename": "cable_crunch.gif"
+      },
+      "equipment": "cable",
+      "sets": [
+        {
+          "reps": 11,
+          "weight_kg": 27.5
+        },
+        {
+          "reps": 10,
+          "weight_kg": 27.5
+        },
+        {
+          "reps": 9,
+          "weight_kg": 27.5
+        }
+      ]
+    },
+    {
+      "id": "d407ce764f884ce1b5c3c81efaf8d9a6",
+      "date": "2026-11-13",
+      "exercise": {
+        "group": "abs_and_core",
+        "section": "obliques",
+        "filename": "bicycle_crunches.gif"
+      },
+      "equipment": "bodyweight",
+      "sets": [
+        {
+          "reps": 19,
+          "weight_kg": null
+        },
+        {
+          "reps": 18,
+          "weight_kg": null
+        },
+        {
+          "reps": 17,
+          "weight_kg": null
+        }
+      ]
+    },
+    {
+      "id": "27a8a78172894b4ea374b21a2623789c",
+      "date": "2026-11-16",
+      "exercise": {
+        "group": "triceps",
+        "section": "lateral_head",
+        "filename": "rope_triceps_pushdown.gif"
+      },
+      "equipment": "cable",
+      "sets": [
+        {
+          "reps": 12,
+          "weight_kg": 27.5
+        },
+        {
+          "reps": 11,
+          "weight_kg": 27.5
+        },
+        {
+          "reps": 10,
+          "weight_kg": 27.5
+        }
+      ]
+    },
+    {
+      "id": "483e779d623a4b3f85e44585704bf84a",
+      "date": "2026-11-16",
+      "exercise": {
+        "group": "chest",
+        "section": "middle_and_lower_chest",
+        "filename": "flat_barbell_bench_press.gif"
+      },
+      "equipment": "barbell",
+      "sets": [
+        {
+          "reps": 8,
+          "weight_kg": 60.0
+        },
+        {
+          "reps": 7,
+          "weight_kg": 60.0
+        },
+        {
+          "reps": 6,
+          "weight_kg": 60.0
+        },
+        {
+          "reps": 5,
+          "weight_kg": 60.0
+        }
+      ]
+    },
+    {
+      "id": "6efe28ea216d477cbc24a30fc5f21979",
+      "date": "2026-11-16",
+      "exercise": {
+        "group": "chest",
+        "section": "middle_and_lower_chest",
+        "filename": "flat_cable_fly.gif"
+      },
+      "equipment": "cable",
+      "sets": [
+        {
+          "reps": 12,
+          "weight_kg": 14.5
+        },
+        {
+          "reps": 11,
+          "weight_kg": 14.5
+        },
+        {
+          "reps": 10,
+          "weight_kg": 14.5
+        }
+      ]
+    },
+    {
+      "id": "ab13480cc9b34fd5bc5dee7e15ee9ae0",
+      "date": "2026-11-16",
+      "exercise": {
+        "group": "chest",
+        "section": "upper_chest",
+        "filename": "incline_dumbbell_bench_press.gif"
+      },
+      "equipment": "dumbbell",
+      "sets": [
+        {
+          "reps": 10,
+          "weight_kg": 25.0
+        },
+        {
+          "reps": 9,
+          "weight_kg": 25.0
+        },
+        {
+          "reps": 8,
+          "weight_kg": 25.0
+        }
+      ]
+    },
+    {
+      "id": "e66bfd70a349431c81d7b9c2771a936b",
+      "date": "2026-11-16",
+      "exercise": {
+        "group": "triceps",
+        "section": "long_head",
+        "filename": "overhead_dumbbell_triceps_extension.gif"
+      },
+      "equipment": "dumbbell",
+      "sets": [
+        {
+          "reps": 10,
+          "weight_kg": 18.0
+        },
+        {
+          "reps": 9,
+          "weight_kg": 18.0
+        },
+        {
+          "reps": 8,
+          "weight_kg": 18.0
+        }
+      ]
+    },
+    {
+      "id": "23f4fe2e6ed244cfabaf339eec85dcb0",
+      "date": "2026-11-17",
+      "exercise": {
+        "group": "back",
+        "section": "lats",
+        "filename": "seated_cable_row.gif"
+      },
+      "equipment": "cable",
+      "sets": [
+        {
+          "reps": 11,
+          "weight_kg": 47.5
+        },
+        {
+          "reps": 10,
+          "weight_kg": 47.5
+        },
+        {
+          "reps": 9,
+          "weight_kg": 47.5
+        }
+      ]
+    },
+    {
+      "id": "2f80fd07201f42438e71570468d1075b",
+      "date": "2026-11-17",
+      "exercise": {
+        "group": "back",
+        "section": "lats",
+        "filename": "single_arm_dumbbell_row.gif"
+      },
+      "equipment": "dumbbell",
+      "sets": [
+        {
+          "reps": 10,
+          "weight_kg": 27.0
+        },
+        {
+          "reps": 9,
+          "weight_kg": 27.0
+        },
+        {
+          "reps": 8,
+          "weight_kg": 27.0
+        }
+      ]
+    },
+    {
+      "id": "771c0599a4be41f3a6114c5f4504ec43",
+      "date": "2026-11-17",
+      "exercise": {
+        "group": "back",
+        "section": "lats",
+        "filename": "wide_grip_lat_pulldown.gif"
+      },
+      "equipment": "cable",
+      "sets": [
+        {
+          "reps": 10,
+          "weight_kg": 50.0
+        },
+        {
+          "reps": 9,
+          "weight_kg": 50.0
+        },
+        {
+          "reps": 8,
+          "weight_kg": 50.0
+        },
+        {
+          "reps": 7,
+          "weight_kg": 50.0
+        }
+      ]
+    },
+    {
+      "id": "8914fb87a39e4e8a86df7f73a0e2386b",
+      "date": "2026-11-17",
+      "exercise": {
+        "group": "biceps",
+        "section": "long_head",
+        "filename": "standing_barbell_curl.gif"
+      },
+      "equipment": "barbell",
+      "sets": [
+        {
+          "reps": 10,
+          "weight_kg": 25.0
+        },
+        {
+          "reps": 9,
+          "weight_kg": 25.0
+        },
+        {
+          "reps": 8,
+          "weight_kg": 25.0
+        }
+      ]
+    },
+    {
+      "id": "b490301a2e634dd2aa47c39ed8570d23",
+      "date": "2026-11-17",
+      "exercise": {
+        "group": "biceps",
+        "section": "additional_exercises",
+        "filename": "hammer_curl.gif"
+      },
+      "equipment": "dumbbell",
+      "sets": [
+        {
+          "reps": 13,
+          "weight_kg": 12.0
+        },
+        {
+          "reps": 12,
+          "weight_kg": 12.0
+        },
+        {
+          "reps": 11,
+          "weight_kg": 12.0
+        }
+      ]
+    },
+    {
+      "id": "5d51081805e040c681630076cfe74f5f",
+      "date": "2026-11-18",
+      "exercise": {
+        "group": "shoulders",
+        "section": "side_deltoid",
+        "filename": "standing_dumbbell_lateral_raise.gif"
+      },
+      "equipment": "dumbbell",
+      "sets": [
+        {
+          "reps": 13,
+          "weight_kg": 8.0
+        },
+        {
+          "reps": 12,
+          "weight_kg": 8.0
+        },
+        {
+          "reps": 11,
+          "weight_kg": 8.0
+        }
+      ]
+    },
+    {
+      "id": "6ad9f6d8c2f246c1bf82979fac4805dc",
+      "date": "2026-11-18",
+      "exercise": {
+        "group": "shoulders",
+        "section": "front_deltoid",
+        "filename": "seated_dumbbell_shoulder_press.gif"
+      },
+      "equipment": "dumbbell",
+      "sets": [
+        {
+          "reps": 10,
+          "weight_kg": 18.0
+        },
+        {
+          "reps": 9,
+          "weight_kg": 18.0
+        },
+        {
+          "reps": 8,
+          "weight_kg": 18.0
+        },
+        {
+          "reps": 7,
+          "weight_kg": 18.0
+        }
+      ]
+    },
+    {
+      "id": "b3c942b5d6634bd9b2c233f4b1f89ec3",
+      "date": "2026-11-18",
+      "exercise": {
+        "group": "forearms",
+        "section": "wrist_extensors",
+        "filename": "reverse_dumbbell_wrist_curl.gif"
+      },
+      "equipment": "dumbbell",
+      "sets": [
+        {
+          "reps": 15,
+          "weight_kg": 6.0
+        },
+        {
+          "reps": 14,
+          "weight_kg": 6.0
+        },
+        {
+          "reps": 13,
+          "weight_kg": 6.0
+        }
+      ]
+    },
+    {
+      "id": "b4552f6e7eaa4d988cac2240db19cb53",
+      "date": "2026-11-18",
+      "exercise": {
+        "group": "forearms",
+        "section": "wrist_flexors",
+        "filename": "dumbbell_wrist_curl.gif"
+      },
+      "equipment": "dumbbell",
+      "sets": [
+        {
+          "reps": 14,
+          "weight_kg": 9.0
+        },
+        {
+          "reps": 13,
+          "weight_kg": 9.0
+        },
+        {
+          "reps": 12,
+          "weight_kg": 9.0
+        }
+      ]
+    },
+    {
+      "id": "bb40f77c1bbd49b5a30416ffe810310f",
+      "date": "2026-11-18",
+      "exercise": {
+        "group": "shoulders",
+        "section": "rear_deltoid",
+        "filename": "reverse_pec_deck.gif"
+      },
+      "equipment": "machine",
+      "sets": [
+        {
+          "reps": 13,
+          "weight_kg": 30.0
+        },
+        {
+          "reps": 12,
+          "weight_kg": 30.0
+        },
+        {
+          "reps": 11,
+          "weight_kg": 30.0
+        }
+      ]
+    },
+    {
+      "id": "026f7e6f319a472b8485fe9f1c6d2392",
+      "date": "2026-11-19",
+      "exercise": {
+        "group": "legs",
+        "section": "quadriceps",
+        "filename": "leg_press.gif"
+      },
+      "equipment": "machine",
+      "sets": [
+        {
+          "reps": 10,
+          "weight_kg": 105.0
+        },
+        {
+          "reps": 9,
+          "weight_kg": 105.0
+        },
+        {
+          "reps": 8,
+          "weight_kg": 105.0
+        }
+      ]
+    },
+    {
+      "id": "42640039385d46768742e07ae705ea25",
+      "date": "2026-11-19",
+      "exercise": {
+        "group": "legs",
+        "section": "hamstrings",
+        "filename": "romanian_deadlift.gif"
+      },
+      "equipment": "barbell",
+      "sets": [
+        {
+          "reps": 7,
+          "weight_kg": 65.0
+        },
+        {
+          "reps": 6,
+          "weight_kg": 65.0
+        },
+        {
+          "reps": 5,
+          "weight_kg": 65.0
+        }
+      ]
+    },
+    {
+      "id": "7cfc0ad5122b4d78a46cc9ef5834a434",
+      "date": "2026-11-19",
+      "exercise": {
+        "group": "legs",
+        "section": "hamstrings",
+        "filename": "seated_leg_curl.gif"
+      },
+      "equipment": "machine",
+      "sets": [
+        {
+          "reps": 12,
+          "weight_kg": 35.0
+        },
+        {
+          "reps": 11,
+          "weight_kg": 35.0
+        },
+        {
+          "reps": 10,
+          "weight_kg": 35.0
+        }
+      ]
+    },
+    {
+      "id": "92a6d03a10624d8f978a2379c857b13c",
+      "date": "2026-11-19",
+      "exercise": {
+        "group": "legs",
+        "section": "quadriceps",
+        "filename": "barbell_back_squat.gif"
+      },
+      "equipment": "barbell",
+      "sets": [
+        {
+          "reps": 7,
+          "weight_kg": 70.0
+        },
+        {
+          "reps": 6,
+          "weight_kg": 70.0
+        },
+        {
+          "reps": 5,
+          "weight_kg": 70.0
+        },
+        {
+          "reps": 4,
+          "weight_kg": 70.0
+        }
+      ]
+    },
+    {
+      "id": "dbe770b174db4893834d2d6f6379d76e",
+      "date": "2026-11-19",
+      "exercise": {
+        "group": "legs",
+        "section": "calves",
+        "filename": "standing_machine_calf_raise.gif"
+      },
+      "equipment": "machine",
+      "sets": [
+        {
+          "reps": 15,
+          "weight_kg": 45.0
+        },
+        {
+          "reps": 14,
+          "weight_kg": 45.0
+        },
+        {
+          "reps": 13,
+          "weight_kg": 45.0
+        }
+      ]
+    },
+    {
+      "id": "0e6d38d9771d42929e39277cfb0a967e",
+      "date": "2026-11-20",
+      "exercise": {
+        "group": "abs_and_core",
+        "section": "transverse_abdominis",
+        "filename": "dead_bug.gif"
+      },
+      "equipment": "bodyweight",
+      "sets": [
+        {
+          "reps": 12,
+          "weight_kg": null
+        },
+        {
+          "reps": 11,
+          "weight_kg": null
+        },
+        {
+          "reps": 10,
+          "weight_kg": null
+        }
+      ]
+    },
+    {
+      "id": "188d1240d2744fcba85691685c39ebb0",
+      "date": "2026-11-20",
+      "exercise": {
+        "group": "abs_and_core",
+        "section": "transverse_abdominis",
+        "filename": "ab_wheel_rollout.gif"
+      },
+      "equipment": "other",
+      "sets": [
+        {
+          "reps": 9,
+          "weight_kg": null
+        },
+        {
+          "reps": 8,
+          "weight_kg": null
+        },
+        {
+          "reps": 7,
+          "weight_kg": null
+        }
+      ]
+    },
+    {
+      "id": "2bc17cbfce8d44e5bc7d99167bc31888",
+      "date": "2026-11-20",
+      "exercise": {
+        "group": "abs_and_core",
+        "section": "obliques",
+        "filename": "bicycle_crunches.gif"
+      },
+      "equipment": "bodyweight",
+      "sets": [
+        {
+          "reps": 19,
+          "weight_kg": null
+        },
+        {
+          "reps": 18,
+          "weight_kg": null
+        },
+        {
+          "reps": 17,
+          "weight_kg": null
+        }
+      ]
+    },
+    {
+      "id": "d60da2e70c7b408fbaaab649476162f6",
+      "date": "2026-11-20",
+      "exercise": {
+        "group": "abs_and_core",
+        "section": "rectus_abdominis",
+        "filename": "cable_crunch.gif"
+      },
+      "equipment": "cable",
+      "sets": [
+        {
+          "reps": 13,
+          "weight_kg": 30.0
+        },
+        {
+          "reps": 12,
+          "weight_kg": 30.0
+        },
+        {
+          "reps": 11,
+          "weight_kg": 30.0
+        }
+      ]
+    },
+    {
+      "id": "f5c222419fed4b87852dd1534473f7db",
+      "date": "2026-11-20",
+      "exercise": {
+        "group": "abs_and_core",
+        "section": "rectus_abdominis",
+        "filename": "hanging_leg_raises.gif"
+      },
+      "equipment": "bodyweight",
+      "sets": [
+        {
+          "reps": 11,
+          "weight_kg": null
+        },
+        {
+          "reps": 10,
+          "weight_kg": null
+        },
+        {
+          "reps": 9,
+          "weight_kg": null
+        }
+      ]
+    },
+    {
+      "id": "097961f43dee4de98386a00e189c2e85",
+      "date": "2026-11-23",
+      "exercise": {
+        "group": "chest",
+        "section": "middle_and_lower_chest",
+        "filename": "flat_barbell_bench_press.gif"
+      },
+      "equipment": "barbell",
+      "sets": [
+        {
+          "reps": 8,
+          "weight_kg": 60.0
+        },
+        {
+          "reps": 7,
+          "weight_kg": 60.0
+        },
+        {
+          "reps": 6,
+          "weight_kg": 60.0
+        },
+        {
+          "reps": 5,
+          "weight_kg": 60.0
+        }
+      ]
+    },
+    {
+      "id": "0ecb56a769c24045aa0707e49768c03e",
+      "date": "2026-11-23",
+      "exercise": {
+        "group": "triceps",
+        "section": "long_head",
+        "filename": "overhead_dumbbell_triceps_extension.gif"
+      },
+      "equipment": "dumbbell",
+      "sets": [
+        {
+          "reps": 10,
+          "weight_kg": 18.0
+        },
+        {
+          "reps": 9,
+          "weight_kg": 18.0
+        },
+        {
+          "reps": 8,
+          "weight_kg": 18.0
+        }
+      ]
+    },
+    {
+      "id": "12b3de296169451fa8cf3a4b15fba330",
+      "date": "2026-11-23",
+      "exercise": {
+        "group": "triceps",
+        "section": "lateral_head",
+        "filename": "rope_triceps_pushdown.gif"
+      },
+      "equipment": "cable",
+      "sets": [
+        {
+          "reps": 12,
+          "weight_kg": 27.5
+        },
+        {
+          "reps": 11,
+          "weight_kg": 27.5
+        },
+        {
+          "reps": 10,
+          "weight_kg": 27.5
+        }
+      ]
+    },
+    {
+      "id": "e172de9b8238481d938c75f24affd561",
+      "date": "2026-11-23",
+      "exercise": {
+        "group": "chest",
+        "section": "upper_chest",
+        "filename": "incline_dumbbell_bench_press.gif"
+      },
+      "equipment": "dumbbell",
+      "sets": [
+        {
+          "reps": 11,
+          "weight_kg": 25.0
+        },
+        {
+          "reps": 10,
+          "weight_kg": 25.0
+        },
+        {
+          "reps": 9,
+          "weight_kg": 25.0
+        }
+      ]
+    },
+    {
+      "id": "e8281b34cbce4c99b8b6cbf789c88f5e",
+      "date": "2026-11-23",
+      "exercise": {
+        "group": "chest",
+        "section": "middle_and_lower_chest",
+        "filename": "flat_cable_fly.gif"
+      },
+      "equipment": "cable",
+      "sets": [
+        {
+          "reps": 13,
+          "weight_kg": 14.5
+        },
+        {
+          "reps": 12,
+          "weight_kg": 14.5
+        },
+        {
+          "reps": 11,
+          "weight_kg": 14.5
+        }
+      ]
+    },
+    {
+      "id": "0abb7bb9165742ab9436eefb15c55e14",
+      "date": "2026-11-24",
+      "exercise": {
+        "group": "back",
+        "section": "lats",
+        "filename": "single_arm_dumbbell_row.gif"
+      },
+      "equipment": "dumbbell",
+      "sets": [
+        {
+          "reps": 9,
+          "weight_kg": 27.0
+        },
+        {
+          "reps": 8,
+          "weight_kg": 27.0
+        },
+        {
+          "reps": 7,
+          "weight_kg": 27.0
+        }
+      ]
+    },
+    {
+      "id": "6934314d80aa4ce9810e665deec33f98",
+      "date": "2026-11-24",
+      "exercise": {
+        "group": "biceps",
+        "section": "additional_exercises",
+        "filename": "hammer_curl.gif"
+      },
+      "equipment": "dumbbell",
+      "sets": [
+        {
+          "reps": 11,
+          "weight_kg": 12.0
+        },
+        {
+          "reps": 10,
+          "weight_kg": 12.0
+        },
+        {
+          "reps": 9,
+          "weight_kg": 12.0
+        }
+      ]
+    },
+    {
+      "id": "826e2d3f0bc64f49921614973560cbc2",
+      "date": "2026-11-24",
+      "exercise": {
+        "group": "back",
+        "section": "lats",
+        "filename": "seated_cable_row.gif"
+      },
+      "equipment": "cable",
+      "sets": [
+        {
+          "reps": 9,
+          "weight_kg": 47.5
+        },
+        {
+          "reps": 8,
+          "weight_kg": 47.5
+        },
+        {
+          "reps": 7,
+          "weight_kg": 47.5
+        }
+      ]
+    },
+    {
+      "id": "aef849c75b904177aa2f867c58aba203",
+      "date": "2026-11-24",
+      "exercise": {
+        "group": "biceps",
+        "section": "long_head",
+        "filename": "standing_barbell_curl.gif"
+      },
+      "equipment": "barbell",
+      "sets": [
+        {
+          "reps": 11,
+          "weight_kg": 25.0
+        },
+        {
+          "reps": 10,
+          "weight_kg": 25.0
+        },
+        {
+          "reps": 9,
+          "weight_kg": 25.0
+        }
+      ]
+    },
+    {
+      "id": "b20c478ef4dc4cf08c987a5c0ae9cff3",
+      "date": "2026-11-24",
+      "exercise": {
+        "group": "back",
+        "section": "lats",
+        "filename": "wide_grip_lat_pulldown.gif"
+      },
+      "equipment": "cable",
+      "sets": [
+        {
+          "reps": 10,
+          "weight_kg": 50.0
+        },
+        {
+          "reps": 9,
+          "weight_kg": 50.0
+        },
+        {
+          "reps": 8,
+          "weight_kg": 50.0
+        },
+        {
+          "reps": 7,
+          "weight_kg": 50.0
+        }
+      ]
+    },
+    {
+      "id": "17a47d29e703476aa2859fff1823a94d",
+      "date": "2026-11-25",
+      "exercise": {
+        "group": "shoulders",
+        "section": "front_deltoid",
+        "filename": "seated_dumbbell_shoulder_press.gif"
+      },
+      "equipment": "dumbbell",
+      "sets": [
+        {
+          "reps": 10,
+          "weight_kg": 18.0
+        },
+        {
+          "reps": 9,
+          "weight_kg": 18.0
+        },
+        {
+          "reps": 8,
+          "weight_kg": 18.0
+        },
+        {
+          "reps": 7,
+          "weight_kg": 18.0
+        }
+      ]
+    },
+    {
+      "id": "66d41e087fb442f5a84de2e08449504c",
+      "date": "2026-11-25",
+      "exercise": {
+        "group": "shoulders",
+        "section": "side_deltoid",
+        "filename": "standing_dumbbell_lateral_raise.gif"
+      },
+      "equipment": "dumbbell",
+      "sets": [
+        {
+          "reps": 11,
+          "weight_kg": 8.0
+        },
+        {
+          "reps": 10,
+          "weight_kg": 8.0
+        },
+        {
+          "reps": 9,
+          "weight_kg": 8.0
+        }
+      ]
+    },
+    {
+      "id": "c39a41644ef24d2288c54d36eeb5c369",
+      "date": "2026-11-25",
+      "exercise": {
+        "group": "forearms",
+        "section": "wrist_flexors",
+        "filename": "dumbbell_wrist_curl.gif"
+      },
+      "equipment": "dumbbell",
+      "sets": [
+        {
+          "reps": 15,
+          "weight_kg": 9.0
+        },
+        {
+          "reps": 14,
+          "weight_kg": 9.0
+        },
+        {
+          "reps": 13,
+          "weight_kg": 9.0
+        }
+      ]
+    },
+    {
+      "id": "ef57594977c94f8b9dc356edba1a80ab",
+      "date": "2026-11-25",
+      "exercise": {
+        "group": "shoulders",
+        "section": "rear_deltoid",
+        "filename": "reverse_pec_deck.gif"
+      },
+      "equipment": "machine",
+      "sets": [
+        {
+          "reps": 12,
+          "weight_kg": 30.0
+        },
+        {
+          "reps": 11,
+          "weight_kg": 30.0
+        },
+        {
+          "reps": 10,
+          "weight_kg": 30.0
+        }
+      ]
+    },
+    {
+      "id": "fedf9139a0d04df3a845b3c78d1a3333",
+      "date": "2026-11-25",
+      "exercise": {
+        "group": "forearms",
+        "section": "wrist_extensors",
+        "filename": "reverse_dumbbell_wrist_curl.gif"
+      },
+      "equipment": "dumbbell",
+      "sets": [
+        {
+          "reps": 14,
+          "weight_kg": 6.0
+        },
+        {
+          "reps": 13,
+          "weight_kg": 6.0
+        },
+        {
+          "reps": 12,
+          "weight_kg": 6.0
+        }
+      ]
+    },
+    {
+      "id": "3adc9d32ae3c4bd8bb766a5ce51ee4fe",
+      "date": "2026-11-26",
+      "exercise": {
+        "group": "legs",
+        "section": "hamstrings",
+        "filename": "seated_leg_curl.gif"
+      },
+      "equipment": "machine",
+      "sets": [
+        {
+          "reps": 12,
+          "weight_kg": 35.0
+        },
+        {
+          "reps": 11,
+          "weight_kg": 35.0
+        },
+        {
+          "reps": 10,
+          "weight_kg": 35.0
+        }
+      ]
+    },
+    {
+      "id": "606b55dd7f834c43a5e211cb100f16b1",
+      "date": "2026-11-26",
+      "exercise": {
+        "group": "legs",
+        "section": "quadriceps",
+        "filename": "barbell_back_squat.gif"
+      },
+      "equipment": "barbell",
+      "sets": [
+        {
+          "reps": 9,
+          "weight_kg": 70.0
+        },
+        {
+          "reps": 8,
+          "weight_kg": 70.0
+        },
+        {
+          "reps": 7,
+          "weight_kg": 70.0
+        },
+        {
+          "reps": 6,
+          "weight_kg": 70.0
+        }
+      ]
+    },
+    {
+      "id": "99a12aa64d79410e8a19d7efbaf3aadc",
+      "date": "2026-11-26",
+      "exercise": {
+        "group": "legs",
+        "section": "calves",
+        "filename": "standing_machine_calf_raise.gif"
+      },
+      "equipment": "machine",
+      "sets": [
+        {
+          "reps": 15,
+          "weight_kg": 45.0
+        },
+        {
+          "reps": 14,
+          "weight_kg": 45.0
+        },
+        {
+          "reps": 13,
+          "weight_kg": 45.0
+        }
+      ]
+    },
+    {
+      "id": "ae10542fe3a14404b9d4e44308ceceeb",
+      "date": "2026-11-26",
+      "exercise": {
+        "group": "legs",
+        "section": "hamstrings",
+        "filename": "romanian_deadlift.gif"
+      },
+      "equipment": "barbell",
+      "sets": [
+        {
+          "reps": 7,
+          "weight_kg": 65.0
+        },
+        {
+          "reps": 6,
+          "weight_kg": 65.0
+        },
+        {
+          "reps": 5,
+          "weight_kg": 65.0
+        }
+      ]
+    },
+    {
+      "id": "cfc562fc8a6646a093ebc52b7fc304cc",
+      "date": "2026-11-26",
+      "exercise": {
+        "group": "legs",
+        "section": "quadriceps",
+        "filename": "leg_press.gif"
+      },
+      "equipment": "machine",
+      "sets": [
+        {
+          "reps": 10,
+          "weight_kg": 105.0
+        },
+        {
+          "reps": 9,
+          "weight_kg": 105.0
+        },
+        {
+          "reps": 8,
+          "weight_kg": 105.0
+        }
+      ]
+    },
+    {
+      "id": "1183cb10946945e88b2a36ee028cf885",
+      "date": "2026-11-27",
+      "exercise": {
+        "group": "abs_and_core",
+        "section": "obliques",
+        "filename": "bicycle_crunches.gif"
+      },
+      "equipment": "bodyweight",
+      "sets": [
+        {
+          "reps": 18,
+          "weight_kg": null
+        },
+        {
+          "reps": 17,
+          "weight_kg": null
+        },
+        {
+          "reps": 16,
+          "weight_kg": null
+        }
+      ]
+    },
+    {
+      "id": "8302009dfdf14ba6bd9824f3ca3b58bc",
+      "date": "2026-11-27",
+      "exercise": {
+        "group": "abs_and_core",
+        "section": "rectus_abdominis",
+        "filename": "cable_crunch.gif"
+      },
+      "equipment": "cable",
+      "sets": [
+        {
+          "reps": 13,
+          "weight_kg": 30.0
+        },
+        {
+          "reps": 12,
+          "weight_kg": 30.0
+        },
+        {
+          "reps": 11,
+          "weight_kg": 30.0
+        }
+      ]
+    },
+    {
+      "id": "bc34696652594d499c42effbcc9ce555",
+      "date": "2026-11-27",
+      "exercise": {
+        "group": "abs_and_core",
+        "section": "transverse_abdominis",
+        "filename": "dead_bug.gif"
+      },
+      "equipment": "bodyweight",
+      "sets": [
+        {
+          "reps": 14,
+          "weight_kg": null
+        },
+        {
+          "reps": 13,
+          "weight_kg": null
+        },
+        {
+          "reps": 12,
+          "weight_kg": null
+        }
+      ]
+    },
+    {
+      "id": "d08f49ed4de4423ba3fcd589a1624b13",
+      "date": "2026-11-27",
+      "exercise": {
+        "group": "abs_and_core",
+        "section": "transverse_abdominis",
+        "filename": "ab_wheel_rollout.gif"
+      },
+      "equipment": "other",
+      "sets": [
+        {
+          "reps": 9,
+          "weight_kg": null
+        },
+        {
+          "reps": 8,
+          "weight_kg": null
+        },
+        {
+          "reps": 7,
+          "weight_kg": null
+        }
+      ]
+    },
+    {
+      "id": "f56ad0ffeddf45109c03659375aebf06",
+      "date": "2026-11-27",
+      "exercise": {
+        "group": "abs_and_core",
+        "section": "rectus_abdominis",
+        "filename": "hanging_leg_raises.gif"
+      },
+      "equipment": "bodyweight",
+      "sets": [
+        {
+          "reps": 12,
+          "weight_kg": null
+        },
+        {
+          "reps": 11,
+          "weight_kg": null
+        },
+        {
+          "reps": 10,
+          "weight_kg": null
+        }
+      ]
+    },
+    {
+      "id": "1645cba011394a93b2be9f348ea5ce07",
+      "date": "2026-11-30",
+      "exercise": {
+        "group": "triceps",
+        "section": "lateral_head",
+        "filename": "rope_triceps_pushdown.gif"
+      },
+      "equipment": "cable",
+      "sets": [
+        {
+          "reps": 13,
+          "weight_kg": 27.5
+        },
+        {
+          "reps": 12,
+          "weight_kg": 27.5
+        },
+        {
+          "reps": 11,
+          "weight_kg": 27.5
+        }
+      ]
+    },
+    {
+      "id": "63a62cde8588426dbc254f4e701a7940",
+      "date": "2026-11-30",
+      "exercise": {
+        "group": "triceps",
+        "section": "long_head",
+        "filename": "overhead_dumbbell_triceps_extension.gif"
+      },
+      "equipment": "dumbbell",
+      "sets": [
+        {
+          "reps": 10,
+          "weight_kg": 18.0
+        },
+        {
+          "reps": 9,
+          "weight_kg": 18.0
+        },
+        {
+          "reps": 8,
+          "weight_kg": 18.0
+        }
+      ]
+    },
+    {
+      "id": "b50746d975eb4bbe92b1e8fcb7653856",
+      "date": "2026-11-30",
+      "exercise": {
+        "group": "chest",
+        "section": "upper_chest",
+        "filename": "incline_dumbbell_bench_press.gif"
+      },
+      "equipment": "dumbbell",
+      "sets": [
+        {
+          "reps": 10,
+          "weight_kg": 25.0
+        },
+        {
+          "reps": 9,
+          "weight_kg": 25.0
+        },
+        {
+          "reps": 8,
+          "weight_kg": 25.0
+        }
+      ]
+    },
+    {
+      "id": "c774d5c2fc1a4cf5a371d83edb8b7502",
+      "date": "2026-11-30",
+      "exercise": {
+        "group": "chest",
+        "section": "middle_and_lower_chest",
+        "filename": "flat_cable_fly.gif"
+      },
+      "equipment": "cable",
+      "sets": [
+        {
+          "reps": 12,
+          "weight_kg": 14.5
+        },
+        {
+          "reps": 11,
+          "weight_kg": 14.5
+        },
+        {
+          "reps": 10,
+          "weight_kg": 14.5
+        }
+      ]
+    },
+    {
+      "id": "ca7711a815e84f11842bc8dd521411f8",
+      "date": "2026-11-30",
+      "exercise": {
+        "group": "chest",
+        "section": "middle_and_lower_chest",
+        "filename": "flat_barbell_bench_press.gif"
+      },
+      "equipment": "barbell",
+      "sets": [
+        {
+          "reps": 8,
+          "weight_kg": 60.0
+        },
+        {
+          "reps": 7,
+          "weight_kg": 60.0
+        },
+        {
+          "reps": 6,
+          "weight_kg": 60.0
+        },
+        {
+          "reps": 5,
+          "weight_kg": 60.0
+        }
+      ]
+    },
+    {
+      "id": "127b1d0c4e914df8a439c0aea0547fc0",
+      "date": "2026-12-01",
+      "exercise": {
+        "group": "biceps",
+        "section": "long_head",
+        "filename": "standing_barbell_curl.gif"
+      },
+      "equipment": "barbell",
+      "sets": [
+        {
+          "reps": 10,
+          "weight_kg": 25.0
+        },
+        {
+          "reps": 9,
+          "weight_kg": 25.0
+        },
+        {
+          "reps": 8,
+          "weight_kg": 25.0
+        }
+      ]
+    },
+    {
+      "id": "2cea3ea512e04b8ca57959949544bcc2",
+      "date": "2026-12-01",
+      "exercise": {
+        "group": "back",
+        "section": "lats",
+        "filename": "seated_cable_row.gif"
+      },
+      "equipment": "cable",
+      "sets": [
+        {
+          "reps": 10,
+          "weight_kg": 47.5
+        },
+        {
+          "reps": 9,
+          "weight_kg": 47.5
+        },
+        {
+          "reps": 8,
+          "weight_kg": 47.5
+        }
+      ]
+    },
+    {
+      "id": "80dcc1595ab34da686204d7f480164c3",
+      "date": "2026-12-01",
+      "exercise": {
+        "group": "back",
+        "section": "lats",
+        "filename": "single_arm_dumbbell_row.gif"
+      },
+      "equipment": "dumbbell",
+      "sets": [
+        {
+          "reps": 10,
+          "weight_kg": 27.0
+        },
+        {
+          "reps": 9,
+          "weight_kg": 27.0
+        },
+        {
+          "reps": 8,
+          "weight_kg": 27.0
+        }
+      ]
+    },
+    {
+      "id": "9bf5893ad4f448e48933e8e834528770",
+      "date": "2026-12-01",
+      "exercise": {
+        "group": "back",
+        "section": "lats",
+        "filename": "wide_grip_lat_pulldown.gif"
+      },
+      "equipment": "cable",
+      "sets": [
+        {
+          "reps": 10,
+          "weight_kg": 50.0
+        },
+        {
+          "reps": 9,
+          "weight_kg": 50.0
+        },
+        {
+          "reps": 8,
+          "weight_kg": 50.0
+        },
+        {
+          "reps": 7,
+          "weight_kg": 50.0
+        }
+      ]
+    },
+    {
+      "id": "b779db31ff444fb58d90ed6bef49b8b6",
+      "date": "2026-12-01",
+      "exercise": {
+        "group": "biceps",
+        "section": "additional_exercises",
+        "filename": "hammer_curl.gif"
+      },
+      "equipment": "dumbbell",
+      "sets": [
+        {
+          "reps": 11,
+          "weight_kg": 12.0
+        },
+        {
+          "reps": 10,
+          "weight_kg": 12.0
+        },
+        {
+          "reps": 9,
+          "weight_kg": 12.0
+        }
+      ]
+    },
+    {
+      "id": "2c04304a729b4b1783b1d4848630cb46",
+      "date": "2026-12-02",
+      "exercise": {
+        "group": "shoulders",
+        "section": "side_deltoid",
+        "filename": "standing_dumbbell_lateral_raise.gif"
+      },
+      "equipment": "dumbbell",
+      "sets": [
+        {
+          "reps": 13,
+          "weight_kg": 8.0
+        },
+        {
+          "reps": 12,
+          "weight_kg": 8.0
+        },
+        {
+          "reps": 11,
+          "weight_kg": 8.0
+        }
+      ]
+    },
+    {
+      "id": "50000b1233894ad6996a29bb3c32f52e",
+      "date": "2026-12-02",
+      "exercise": {
+        "group": "forearms",
+        "section": "wrist_extensors",
+        "filename": "reverse_dumbbell_wrist_curl.gif"
+      },
+      "equipment": "dumbbell",
+      "sets": [
+        {
+          "reps": 15,
+          "weight_kg": 6.0
+        },
+        {
+          "reps": 14,
+          "weight_kg": 6.0
+        },
+        {
+          "reps": 13,
+          "weight_kg": 6.0
+        }
+      ]
+    },
+    {
+      "id": "706677e4542a4152861793e59cb5a542",
+      "date": "2026-12-02",
+      "exercise": {
+        "group": "forearms",
+        "section": "wrist_flexors",
+        "filename": "dumbbell_wrist_curl.gif"
+      },
+      "equipment": "dumbbell",
+      "sets": [
+        {
+          "reps": 16,
+          "weight_kg": 9.0
+        },
+        {
+          "reps": 15,
+          "weight_kg": 9.0
+        },
+        {
+          "reps": 14,
+          "weight_kg": 9.0
+        }
+      ]
+    },
+    {
+      "id": "981ff6569f3e487e8d9e4d57f376af54",
+      "date": "2026-12-02",
+      "exercise": {
+        "group": "shoulders",
+        "section": "front_deltoid",
+        "filename": "seated_dumbbell_shoulder_press.gif"
+      },
+      "equipment": "dumbbell",
+      "sets": [
+        {
+          "reps": 11,
+          "weight_kg": 18.0
+        },
+        {
+          "reps": 10,
+          "weight_kg": 18.0
+        },
+        {
+          "reps": 9,
+          "weight_kg": 18.0
+        },
+        {
+          "reps": 8,
+          "weight_kg": 18.0
+        }
+      ]
+    },
+    {
+      "id": "fd7e316af73b473eb15882b403595357",
+      "date": "2026-12-02",
+      "exercise": {
+        "group": "shoulders",
+        "section": "rear_deltoid",
+        "filename": "reverse_pec_deck.gif"
+      },
+      "equipment": "machine",
+      "sets": [
+        {
+          "reps": 12,
+          "weight_kg": 30.0
+        },
+        {
+          "reps": 11,
+          "weight_kg": 30.0
+        },
+        {
+          "reps": 10,
+          "weight_kg": 30.0
+        }
+      ]
+    },
+    {
+      "id": "002b66631b3c45de8012256301ff4ddd",
+      "date": "2026-12-03",
+      "exercise": {
+        "group": "legs",
+        "section": "hamstrings",
+        "filename": "seated_leg_curl.gif"
+      },
+      "equipment": "machine",
+      "sets": [
+        {
+          "reps": 11,
+          "weight_kg": 35.0
+        },
+        {
+          "reps": 10,
+          "weight_kg": 35.0
+        },
+        {
+          "reps": 9,
+          "weight_kg": 35.0
+        }
+      ]
+    },
+    {
+      "id": "30084a40fb0544c0a808932360ff8260",
+      "date": "2026-12-03",
+      "exercise": {
+        "group": "legs",
+        "section": "quadriceps",
+        "filename": "leg_press.gif"
+      },
+      "equipment": "machine",
+      "sets": [
+        {
+          "reps": 10,
+          "weight_kg": 105.0
+        },
+        {
+          "reps": 9,
+          "weight_kg": 105.0
+        },
+        {
+          "reps": 8,
+          "weight_kg": 105.0
+        }
+      ]
+    },
+    {
+      "id": "54ad59c1f26047bf943c90925746d66d",
+      "date": "2026-12-03",
+      "exercise": {
+        "group": "legs",
+        "section": "quadriceps",
+        "filename": "barbell_back_squat.gif"
+      },
+      "equipment": "barbell",
+      "sets": [
+        {
+          "reps": 8,
+          "weight_kg": 70.0
+        },
+        {
+          "reps": 7,
+          "weight_kg": 70.0
+        },
+        {
+          "reps": 6,
+          "weight_kg": 70.0
+        },
+        {
+          "reps": 5,
+          "weight_kg": 70.0
+        }
+      ]
+    },
+    {
+      "id": "80f50ac9458442e3b534193f83408b79",
+      "date": "2026-12-03",
+      "exercise": {
+        "group": "legs",
+        "section": "calves",
+        "filename": "standing_machine_calf_raise.gif"
+      },
+      "equipment": "machine",
+      "sets": [
+        {
+          "reps": 14,
+          "weight_kg": 45.0
+        },
+        {
+          "reps": 13,
+          "weight_kg": 45.0
+        },
+        {
+          "reps": 12,
+          "weight_kg": 45.0
+        }
+      ]
+    },
+    {
+      "id": "9ceb2615f6ec46849e8373043dbc5c69",
+      "date": "2026-12-03",
+      "exercise": {
+        "group": "legs",
+        "section": "hamstrings",
+        "filename": "romanian_deadlift.gif"
+      },
+      "equipment": "barbell",
+      "sets": [
+        {
+          "reps": 8,
+          "weight_kg": 65.0
+        },
+        {
+          "reps": 7,
+          "weight_kg": 65.0
+        },
+        {
+          "reps": 6,
+          "weight_kg": 65.0
+        }
+      ]
+    },
+    {
+      "id": "18e5b1ac9a874434ab22bf01a0ffea61",
+      "date": "2026-12-04",
+      "exercise": {
+        "group": "abs_and_core",
+        "section": "transverse_abdominis",
+        "filename": "dead_bug.gif"
+      },
+      "equipment": "bodyweight",
+      "sets": [
+        {
+          "reps": 14,
+          "weight_kg": null
+        },
+        {
+          "reps": 13,
+          "weight_kg": null
+        },
+        {
+          "reps": 12,
+          "weight_kg": null
+        }
+      ]
+    },
+    {
+      "id": "36cfa86ac482451d8686e2ff449ae57a",
+      "date": "2026-12-04",
+      "exercise": {
+        "group": "abs_and_core",
+        "section": "rectus_abdominis",
+        "filename": "cable_crunch.gif"
+      },
+      "equipment": "cable",
+      "sets": [
+        {
+          "reps": 11,
+          "weight_kg": 30.0
+        },
+        {
+          "reps": 10,
+          "weight_kg": 30.0
+        },
+        {
+          "reps": 9,
+          "weight_kg": 30.0
+        }
+      ]
+    },
+    {
+      "id": "457bbdf072e049d89c0e3df5d5a87b0a",
+      "date": "2026-12-04",
+      "exercise": {
+        "group": "abs_and_core",
+        "section": "rectus_abdominis",
+        "filename": "hanging_leg_raises.gif"
+      },
+      "equipment": "bodyweight",
+      "sets": [
+        {
+          "reps": 11,
+          "weight_kg": null
+        },
+        {
+          "reps": 10,
+          "weight_kg": null
+        },
+        {
+          "reps": 9,
+          "weight_kg": null
+        }
+      ]
+    },
+    {
+      "id": "7d77834d046d4263bd292f3a3e457924",
+      "date": "2026-12-04",
+      "exercise": {
+        "group": "abs_and_core",
+        "section": "obliques",
+        "filename": "bicycle_crunches.gif"
+      },
+      "equipment": "bodyweight",
+      "sets": [
+        {
+          "reps": 20,
+          "weight_kg": null
+        },
+        {
+          "reps": 19,
+          "weight_kg": null
+        },
+        {
+          "reps": 18,
+          "weight_kg": null
+        }
+      ]
+    },
+    {
+      "id": "c5b213f4f0e8422caf2afddc27e2a592",
+      "date": "2026-12-04",
+      "exercise": {
+        "group": "abs_and_core",
+        "section": "transverse_abdominis",
+        "filename": "ab_wheel_rollout.gif"
+      },
+      "equipment": "other",
+      "sets": [
+        {
+          "reps": 9,
+          "weight_kg": null
+        },
+        {
+          "reps": 8,
+          "weight_kg": null
+        },
+        {
+          "reps": 7,
+          "weight_kg": null
+        }
+      ]
+    },
+    {
+      "id": "001bcc90ebbd46639def6d0ac1932306",
+      "date": "2026-12-07",
+      "exercise": {
+        "group": "triceps",
+        "section": "long_head",
+        "filename": "overhead_dumbbell_triceps_extension.gif"
+      },
+      "equipment": "dumbbell",
+      "sets": [
+        {
+          "reps": 9,
+          "weight_kg": 18.0
+        },
+        {
+          "reps": 8,
+          "weight_kg": 18.0
+        },
+        {
+          "reps": 7,
+          "weight_kg": 18.0
+        }
+      ]
+    },
+    {
+      "id": "246e4b324d7a40a39e7cef5774555137",
+      "date": "2026-12-07",
+      "exercise": {
+        "group": "chest",
+        "section": "middle_and_lower_chest",
+        "filename": "flat_barbell_bench_press.gif"
+      },
+      "equipment": "barbell",
+      "sets": [
+        {
+          "reps": 7,
+          "weight_kg": 60.0
+        },
+        {
+          "reps": 6,
+          "weight_kg": 60.0
+        },
+        {
+          "reps": 5,
+          "weight_kg": 60.0
+        },
+        {
+          "reps": 4,
+          "weight_kg": 60.0
+        }
+      ]
+    },
+    {
+      "id": "52464dfddde745c49ab92c1dbbb6b99a",
+      "date": "2026-12-07",
+      "exercise": {
+        "group": "chest",
+        "section": "upper_chest",
+        "filename": "incline_dumbbell_bench_press.gif"
+      },
+      "equipment": "dumbbell",
+      "sets": [
+        {
+          "reps": 11,
+          "weight_kg": 25.0
+        },
+        {
+          "reps": 10,
+          "weight_kg": 25.0
+        },
+        {
+          "reps": 9,
+          "weight_kg": 25.0
+        }
+      ]
+    },
+    {
+      "id": "a088f2b9ef3f4288b11312834480263e",
+      "date": "2026-12-07",
+      "exercise": {
+        "group": "triceps",
+        "section": "lateral_head",
+        "filename": "rope_triceps_pushdown.gif"
+      },
+      "equipment": "cable",
+      "sets": [
+        {
+          "reps": 13,
+          "weight_kg": 27.5
+        },
+        {
+          "reps": 12,
+          "weight_kg": 27.5
+        },
+        {
+          "reps": 11,
+          "weight_kg": 27.5
+        }
+      ]
+    },
+    {
+      "id": "e39404482ead4eed8ca05c2787886ee5",
+      "date": "2026-12-07",
+      "exercise": {
+        "group": "chest",
+        "section": "middle_and_lower_chest",
+        "filename": "flat_cable_fly.gif"
+      },
+      "equipment": "cable",
+      "sets": [
+        {
+          "reps": 13,
+          "weight_kg": 14.5
+        },
+        {
+          "reps": 12,
+          "weight_kg": 14.5
+        },
+        {
+          "reps": 11,
+          "weight_kg": 14.5
+        }
+      ]
+    },
+    {
+      "id": "1bf95825f1d94d09926c59888e153487",
+      "date": "2026-12-08",
+      "exercise": {
+        "group": "biceps",
+        "section": "additional_exercises",
+        "filename": "hammer_curl.gif"
+      },
+      "equipment": "dumbbell",
+      "sets": [
+        {
+          "reps": 13,
+          "weight_kg": 12.0
+        },
+        {
+          "reps": 12,
+          "weight_kg": 12.0
+        },
+        {
+          "reps": 11,
+          "weight_kg": 12.0
+        }
+      ]
+    },
+    {
+      "id": "4485c4e24f9740c3b32d92e0cc3e5e43",
+      "date": "2026-12-08",
+      "exercise": {
+        "group": "back",
+        "section": "lats",
+        "filename": "seated_cable_row.gif"
+      },
+      "equipment": "cable",
+      "sets": [
+        {
+          "reps": 11,
+          "weight_kg": 47.5
+        },
+        {
+          "reps": 10,
+          "weight_kg": 47.5
+        },
+        {
+          "reps": 9,
+          "weight_kg": 47.5
+        }
+      ]
+    },
+    {
+      "id": "99dc0128dc65488e919483343935a6bf",
+      "date": "2026-12-08",
+      "exercise": {
+        "group": "biceps",
+        "section": "long_head",
+        "filename": "standing_barbell_curl.gif"
+      },
+      "equipment": "barbell",
+      "sets": [
+        {
+          "reps": 10,
+          "weight_kg": 25.0
+        },
+        {
+          "reps": 9,
+          "weight_kg": 25.0
+        },
+        {
+          "reps": 8,
+          "weight_kg": 25.0
+        }
+      ]
+    },
+    {
+      "id": "9d477c433f63477e997d01f008644b88",
+      "date": "2026-12-08",
+      "exercise": {
+        "group": "back",
+        "section": "lats",
+        "filename": "wide_grip_lat_pulldown.gif"
+      },
+      "equipment": "cable",
+      "sets": [
+        {
+          "reps": 9,
+          "weight_kg": 50.0
+        },
+        {
+          "reps": 8,
+          "weight_kg": 50.0
+        },
+        {
+          "reps": 7,
+          "weight_kg": 50.0
+        },
+        {
+          "reps": 6,
+          "weight_kg": 50.0
+        }
+      ]
+    },
+    {
+      "id": "ca8623ab76e144f49fb740cc0cda9cd0",
+      "date": "2026-12-08",
+      "exercise": {
+        "group": "back",
+        "section": "lats",
+        "filename": "single_arm_dumbbell_row.gif"
+      },
+      "equipment": "dumbbell",
+      "sets": [
+        {
+          "reps": 9,
+          "weight_kg": 27.0
+        },
+        {
+          "reps": 8,
+          "weight_kg": 27.0
+        },
+        {
+          "reps": 7,
+          "weight_kg": 27.0
+        }
+      ]
+    },
+    {
+      "id": "0091376774da4f62b89af9754c0dd487",
+      "date": "2026-12-09",
+      "exercise": {
+        "group": "forearms",
+        "section": "wrist_flexors",
+        "filename": "dumbbell_wrist_curl.gif"
+      },
+      "equipment": "dumbbell",
+      "sets": [
+        {
+          "reps": 15,
+          "weight_kg": 9.0
+        },
+        {
+          "reps": 14,
+          "weight_kg": 9.0
+        },
+        {
+          "reps": 13,
+          "weight_kg": 9.0
+        }
+      ]
+    },
+    {
+      "id": "33e996dc90504e6d8bdecdc8effd3c16",
+      "date": "2026-12-09",
+      "exercise": {
+        "group": "shoulders",
+        "section": "side_deltoid",
+        "filename": "standing_dumbbell_lateral_raise.gif"
+      },
+      "equipment": "dumbbell",
+      "sets": [
+        {
+          "reps": 11,
+          "weight_kg": 8.0
+        },
+        {
+          "reps": 10,
+          "weight_kg": 8.0
+        },
+        {
+          "reps": 9,
+          "weight_kg": 8.0
+        }
+      ]
+    },
+    {
+      "id": "6da45b71c4d3491bbf914435a31cdaac",
+      "date": "2026-12-09",
+      "exercise": {
+        "group": "shoulders",
+        "section": "front_deltoid",
+        "filename": "seated_dumbbell_shoulder_press.gif"
+      },
+      "equipment": "dumbbell",
+      "sets": [
+        {
+          "reps": 9,
+          "weight_kg": 18.0
+        },
+        {
+          "reps": 8,
+          "weight_kg": 18.0
+        },
+        {
+          "reps": 7,
+          "weight_kg": 18.0
+        },
+        {
+          "reps": 6,
+          "weight_kg": 18.0
+        }
+      ]
+    },
+    {
+      "id": "9e85d757ddea4990abda2bc789cbdc23",
+      "date": "2026-12-09",
+      "exercise": {
+        "group": "forearms",
+        "section": "wrist_extensors",
+        "filename": "reverse_dumbbell_wrist_curl.gif"
+      },
+      "equipment": "dumbbell",
+      "sets": [
+        {
+          "reps": 15,
+          "weight_kg": 6.0
+        },
+        {
+          "reps": 14,
+          "weight_kg": 6.0
+        },
+        {
+          "reps": 13,
+          "weight_kg": 6.0
+        }
+      ]
+    },
+    {
+      "id": "cd3434af2b4741d688edbf730147e52d",
+      "date": "2026-12-09",
+      "exercise": {
+        "group": "shoulders",
+        "section": "rear_deltoid",
+        "filename": "reverse_pec_deck.gif"
+      },
+      "equipment": "machine",
+      "sets": [
+        {
+          "reps": 12,
+          "weight_kg": 30.0
+        },
+        {
+          "reps": 11,
+          "weight_kg": 30.0
+        },
+        {
+          "reps": 10,
+          "weight_kg": 30.0
+        }
+      ]
+    },
+    {
+      "id": "0261c18773024e11985cc1b629c30af2",
+      "date": "2026-12-10",
+      "exercise": {
+        "group": "legs",
+        "section": "hamstrings",
+        "filename": "seated_leg_curl.gif"
+      },
+      "equipment": "machine",
+      "sets": [
+        {
+          "reps": 11,
+          "weight_kg": 35.0
+        },
+        {
+          "reps": 10,
+          "weight_kg": 35.0
+        },
+        {
+          "reps": 9,
+          "weight_kg": 35.0
+        }
+      ]
+    },
+    {
+      "id": "291184370dbe40988388d6a45d63e572",
+      "date": "2026-12-10",
+      "exercise": {
+        "group": "legs",
+        "section": "quadriceps",
+        "filename": "leg_press.gif"
+      },
+      "equipment": "machine",
+      "sets": [
+        {
+          "reps": 11,
+          "weight_kg": 105.0
+        },
+        {
+          "reps": 10,
+          "weight_kg": 105.0
+        },
+        {
+          "reps": 9,
+          "weight_kg": 105.0
+        }
+      ]
+    },
+    {
+      "id": "9c4187bd8d7e48dea5170ba519ccc6a8",
+      "date": "2026-12-10",
+      "exercise": {
+        "group": "legs",
+        "section": "quadriceps",
+        "filename": "barbell_back_squat.gif"
+      },
+      "equipment": "barbell",
+      "sets": [
+        {
+          "reps": 8,
+          "weight_kg": 70.0
+        },
+        {
+          "reps": 7,
+          "weight_kg": 70.0
+        },
+        {
+          "reps": 6,
+          "weight_kg": 70.0
+        },
+        {
+          "reps": 5,
+          "weight_kg": 70.0
+        }
+      ]
+    },
+    {
+      "id": "ad9ff00ef54d4b1f90e08ac86e4175d7",
+      "date": "2026-12-10",
+      "exercise": {
+        "group": "legs",
+        "section": "hamstrings",
+        "filename": "romanian_deadlift.gif"
+      },
+      "equipment": "barbell",
+      "sets": [
+        {
+          "reps": 8,
+          "weight_kg": 65.0
+        },
+        {
+          "reps": 7,
+          "weight_kg": 65.0
+        },
+        {
+          "reps": 6,
+          "weight_kg": 65.0
+        }
+      ]
+    },
+    {
+      "id": "c9d67e99accd4f3abfff288dfde97675",
+      "date": "2026-12-10",
+      "exercise": {
+        "group": "legs",
+        "section": "calves",
+        "filename": "standing_machine_calf_raise.gif"
+      },
+      "equipment": "machine",
+      "sets": [
+        {
+          "reps": 14,
+          "weight_kg": 45.0
+        },
+        {
+          "reps": 13,
+          "weight_kg": 45.0
+        },
+        {
+          "reps": 12,
+          "weight_kg": 45.0
+        }
+      ]
+    },
+    {
+      "id": "09802e08f99e4cb09473f383f9d93c8d",
+      "date": "2026-12-11",
+      "exercise": {
+        "group": "abs_and_core",
+        "section": "obliques",
+        "filename": "bicycle_crunches.gif"
+      },
+      "equipment": "bodyweight",
+      "sets": [
+        {
+          "reps": 19,
+          "weight_kg": null
+        },
+        {
+          "reps": 18,
+          "weight_kg": null
+        },
+        {
+          "reps": 17,
+          "weight_kg": null
+        }
+      ]
+    },
+    {
+      "id": "1176f4055eab4c3ea7ebd59b9c1e89b6",
+      "date": "2026-12-11",
+      "exercise": {
+        "group": "abs_and_core",
+        "section": "rectus_abdominis",
+        "filename": "hanging_leg_raises.gif"
+      },
+      "equipment": "bodyweight",
+      "sets": [
+        {
+          "reps": 12,
+          "weight_kg": null
+        },
+        {
+          "reps": 11,
+          "weight_kg": null
+        },
+        {
+          "reps": 10,
+          "weight_kg": null
+        }
+      ]
+    },
+    {
+      "id": "3e20e4a7d41e403a8236dc2d13630863",
+      "date": "2026-12-11",
+      "exercise": {
+        "group": "abs_and_core",
+        "section": "transverse_abdominis",
+        "filename": "ab_wheel_rollout.gif"
+      },
+      "equipment": "other",
+      "sets": [
+        {
+          "reps": 8,
+          "weight_kg": null
+        },
+        {
+          "reps": 7,
+          "weight_kg": null
+        },
+        {
+          "reps": 6,
+          "weight_kg": null
+        }
+      ]
+    },
+    {
+      "id": "70b61bcf20154c128fe052c45477ade5",
+      "date": "2026-12-11",
+      "exercise": {
+        "group": "abs_and_core",
+        "section": "rectus_abdominis",
+        "filename": "cable_crunch.gif"
+      },
+      "equipment": "cable",
+      "sets": [
+        {
+          "reps": 13,
+          "weight_kg": 30.0
+        },
+        {
+          "reps": 12,
+          "weight_kg": 30.0
+        },
+        {
+          "reps": 11,
+          "weight_kg": 30.0
+        }
+      ]
+    },
+    {
+      "id": "fd6c0778b3a04048844b995943eb0468",
+      "date": "2026-12-11",
+      "exercise": {
+        "group": "abs_and_core",
+        "section": "transverse_abdominis",
+        "filename": "dead_bug.gif"
+      },
+      "equipment": "bodyweight",
+      "sets": [
+        {
+          "reps": 14,
+          "weight_kg": null
+        },
+        {
+          "reps": 13,
+          "weight_kg": null
+        },
+        {
+          "reps": 12,
+          "weight_kg": null
+        }
+      ]
+    },
+    {
+      "id": "03795026712d40458790a05f9a40afa5",
+      "date": "2026-12-14",
+      "exercise": {
+        "group": "chest",
+        "section": "upper_chest",
+        "filename": "incline_dumbbell_bench_press.gif"
+      },
+      "equipment": "dumbbell",
+      "sets": [
+        {
+          "reps": 10,
+          "weight_kg": 27.5
+        },
+        {
+          "reps": 9,
+          "weight_kg": 27.5
+        },
+        {
+          "reps": 8,
+          "weight_kg": 27.5
+        }
+      ]
+    },
+    {
+      "id": "05ea145085e04878a3f79abff8724705",
+      "date": "2026-12-14",
+      "exercise": {
+        "group": "chest",
+        "section": "middle_and_lower_chest",
+        "filename": "flat_barbell_bench_press.gif"
+      },
+      "equipment": "barbell",
+      "sets": [
+        {
+          "reps": 9,
+          "weight_kg": 62.5
+        },
+        {
+          "reps": 8,
+          "weight_kg": 62.5
+        },
+        {
+          "reps": 7,
+          "weight_kg": 62.5
+        },
+        {
+          "reps": 6,
+          "weight_kg": 62.5
+        }
+      ]
+    },
+    {
+      "id": "17cb13f54f034e62aed360794c46b4da",
+      "date": "2026-12-14",
+      "exercise": {
+        "group": "triceps",
+        "section": "long_head",
+        "filename": "overhead_dumbbell_triceps_extension.gif"
+      },
+      "equipment": "dumbbell",
+      "sets": [
+        {
+          "reps": 10,
+          "weight_kg": 19.0
+        },
+        {
+          "reps": 9,
+          "weight_kg": 19.0
+        },
+        {
+          "reps": 8,
+          "weight_kg": 19.0
+        }
+      ]
+    },
+    {
+      "id": "ab75638bc8f841a5904fd3816778b0ed",
+      "date": "2026-12-14",
+      "exercise": {
+        "group": "chest",
+        "section": "middle_and_lower_chest",
+        "filename": "flat_cable_fly.gif"
+      },
+      "equipment": "cable",
+      "sets": [
+        {
+          "reps": 13,
+          "weight_kg": 15.5
+        },
+        {
+          "reps": 12,
+          "weight_kg": 15.5
+        },
+        {
+          "reps": 11,
+          "weight_kg": 15.5
+        }
+      ]
+    },
+    {
+      "id": "c402b79390c140fc977e5f83c47e6b2d",
+      "date": "2026-12-14",
+      "exercise": {
+        "group": "triceps",
+        "section": "lateral_head",
+        "filename": "rope_triceps_pushdown.gif"
+      },
+      "equipment": "cable",
+      "sets": [
+        {
+          "reps": 11,
+          "weight_kg": 30.0
+        },
+        {
+          "reps": 10,
+          "weight_kg": 30.0
+        },
+        {
+          "reps": 9,
+          "weight_kg": 30.0
+        }
+      ]
+    },
+    {
+      "id": "0041b0ae9b5f4fc7b6867b1d6b1f6fc8",
+      "date": "2026-12-15",
+      "exercise": {
+        "group": "back",
+        "section": "lats",
+        "filename": "single_arm_dumbbell_row.gif"
+      },
+      "equipment": "dumbbell",
+      "sets": [
+        {
+          "reps": 11,
+          "weight_kg": 29.5
+        },
+        {
+          "reps": 10,
+          "weight_kg": 29.5
+        },
+        {
+          "reps": 9,
+          "weight_kg": 29.5
+        }
+      ]
+    },
+    {
+      "id": "130d3b3c00db4295bc15a182200c353e",
+      "date": "2026-12-15",
+      "exercise": {
+        "group": "back",
+        "section": "lats",
+        "filename": "seated_cable_row.gif"
+      },
+      "equipment": "cable",
+      "sets": [
+        {
+          "reps": 9,
+          "weight_kg": 50.0
+        },
+        {
+          "reps": 8,
+          "weight_kg": 50.0
+        },
+        {
+          "reps": 7,
+          "weight_kg": 50.0
+        }
+      ]
+    },
+    {
+      "id": "13c97076d9da46c38a01f045f0efc447",
+      "date": "2026-12-15",
+      "exercise": {
+        "group": "biceps",
+        "section": "additional_exercises",
+        "filename": "hammer_curl.gif"
+      },
+      "equipment": "dumbbell",
+      "sets": [
+        {
+          "reps": 11,
+          "weight_kg": 13.0
+        },
+        {
+          "reps": 10,
+          "weight_kg": 13.0
+        },
+        {
+          "reps": 9,
+          "weight_kg": 13.0
+        }
+      ]
+    },
+    {
+      "id": "81fb83ebc2fe4bb19a094a30c8defc89",
+      "date": "2026-12-15",
+      "exercise": {
+        "group": "back",
+        "section": "lats",
+        "filename": "wide_grip_lat_pulldown.gif"
+      },
+      "equipment": "cable",
+      "sets": [
+        {
+          "reps": 11,
+          "weight_kg": 52.5
+        },
+        {
+          "reps": 10,
+          "weight_kg": 52.5
+        },
+        {
+          "reps": 9,
+          "weight_kg": 52.5
+        },
+        {
+          "reps": 8,
+          "weight_kg": 52.5
+        }
+      ]
+    },
+    {
+      "id": "b1483d99fa7b42abb881a97906334b29",
+      "date": "2026-12-15",
+      "exercise": {
+        "group": "biceps",
+        "section": "long_head",
+        "filename": "standing_barbell_curl.gif"
+      },
+      "equipment": "barbell",
+      "sets": [
+        {
+          "reps": 10,
+          "weight_kg": 27.5
+        },
+        {
+          "reps": 9,
+          "weight_kg": 27.5
+        },
+        {
+          "reps": 8,
+          "weight_kg": 27.5
+        }
+      ]
+    },
+    {
+      "id": "312a991825974c619da294d14eb3d1e4",
+      "date": "2026-12-16",
+      "exercise": {
+        "group": "shoulders",
+        "section": "front_deltoid",
+        "filename": "seated_dumbbell_shoulder_press.gif"
+      },
+      "equipment": "dumbbell",
+      "sets": [
+        {
+          "reps": 9,
+          "weight_kg": 19.0
+        },
+        {
+          "reps": 8,
+          "weight_kg": 19.0
+        },
+        {
+          "reps": 7,
+          "weight_kg": 19.0
+        },
+        {
+          "reps": 6,
+          "weight_kg": 19.0
+        }
+      ]
+    },
+    {
+      "id": "428e0d8fbb324cbc9833898888385566",
+      "date": "2026-12-16",
+      "exercise": {
+        "group": "shoulders",
+        "section": "rear_deltoid",
+        "filename": "reverse_pec_deck.gif"
+      },
+      "equipment": "machine",
+      "sets": [
+        {
+          "reps": 11,
+          "weight_kg": 32.5
+        },
+        {
+          "reps": 10,
+          "weight_kg": 32.5
+        },
+        {
+          "reps": 9,
+          "weight_kg": 32.5
+        }
+      ]
+    },
+    {
+      "id": "db4a5b130f7b4fb4a17849b6069ab6e0",
+      "date": "2026-12-16",
+      "exercise": {
+        "group": "forearms",
+        "section": "wrist_flexors",
+        "filename": "dumbbell_wrist_curl.gif"
+      },
+      "equipment": "dumbbell",
+      "sets": [
+        {
+          "reps": 15,
+          "weight_kg": 9.5
+        },
+        {
+          "reps": 14,
+          "weight_kg": 9.5
+        },
+        {
+          "reps": 13,
+          "weight_kg": 9.5
+        }
+      ]
+    },
+    {
+      "id": "e0ef8602547d48c1ace42bb0a497cfc6",
+      "date": "2026-12-16",
+      "exercise": {
+        "group": "shoulders",
+        "section": "side_deltoid",
+        "filename": "standing_dumbbell_lateral_raise.gif"
+      },
+      "equipment": "dumbbell",
+      "sets": [
+        {
+          "reps": 11,
+          "weight_kg": 8.5
+        },
+        {
+          "reps": 10,
+          "weight_kg": 8.5
+        },
+        {
+          "reps": 9,
+          "weight_kg": 8.5
+        }
+      ]
+    },
+    {
+      "id": "e987a2f4cd4e4af1bf1c58ed084f74d8",
+      "date": "2026-12-16",
+      "exercise": {
+        "group": "forearms",
+        "section": "wrist_extensors",
+        "filename": "reverse_dumbbell_wrist_curl.gif"
+      },
+      "equipment": "dumbbell",
+      "sets": [
+        {
+          "reps": 15,
+          "weight_kg": 6.5
+        },
+        {
+          "reps": 14,
+          "weight_kg": 6.5
+        },
+        {
+          "reps": 13,
+          "weight_kg": 6.5
+        }
+      ]
+    },
+    {
+      "id": "22f01729af6a48039574f539cf37a6ea",
+      "date": "2026-12-17",
+      "exercise": {
+        "group": "legs",
+        "section": "hamstrings",
+        "filename": "seated_leg_curl.gif"
+      },
+      "equipment": "machine",
+      "sets": [
+        {
+          "reps": 12,
+          "weight_kg": 37.5
+        },
+        {
+          "reps": 11,
+          "weight_kg": 37.5
+        },
+        {
+          "reps": 10,
+          "weight_kg": 37.5
+        }
+      ]
+    },
+    {
+      "id": "2c61458798604abea227f22f98e963b8",
+      "date": "2026-12-17",
+      "exercise": {
+        "group": "legs",
+        "section": "quadriceps",
+        "filename": "barbell_back_squat.gif"
+      },
+      "equipment": "barbell",
+      "sets": [
+        {
+          "reps": 7,
+          "weight_kg": 72.5
+        },
+        {
+          "reps": 6,
+          "weight_kg": 72.5
+        },
+        {
+          "reps": 5,
+          "weight_kg": 72.5
+        },
+        {
+          "reps": 4,
+          "weight_kg": 72.5
+        }
+      ]
+    },
+    {
+      "id": "426c7d323f9e4d9d86c12195d8736155",
+      "date": "2026-12-17",
+      "exercise": {
+        "group": "legs",
+        "section": "quadriceps",
+        "filename": "leg_press.gif"
+      },
+      "equipment": "machine",
+      "sets": [
+        {
+          "reps": 10,
+          "weight_kg": 107.5
+        },
+        {
+          "reps": 9,
+          "weight_kg": 107.5
+        },
+        {
+          "reps": 8,
+          "weight_kg": 107.5
+        }
+      ]
+    },
+    {
+      "id": "b6b9483433d94441ae2f8cf910a1b75a",
+      "date": "2026-12-17",
+      "exercise": {
+        "group": "legs",
+        "section": "calves",
+        "filename": "standing_machine_calf_raise.gif"
+      },
+      "equipment": "machine",
+      "sets": [
+        {
+          "reps": 14,
+          "weight_kg": 47.5
+        },
+        {
+          "reps": 13,
+          "weight_kg": 47.5
+        },
+        {
+          "reps": 12,
+          "weight_kg": 47.5
+        }
+      ]
+    },
+    {
+      "id": "e7f885a4797f424bbb33be64004f4d34",
+      "date": "2026-12-17",
+      "exercise": {
+        "group": "legs",
+        "section": "hamstrings",
+        "filename": "romanian_deadlift.gif"
+      },
+      "equipment": "barbell",
+      "sets": [
+        {
+          "reps": 9,
+          "weight_kg": 67.5
+        },
+        {
+          "reps": 8,
+          "weight_kg": 67.5
+        },
+        {
+          "reps": 7,
+          "weight_kg": 67.5
+        }
+      ]
+    },
+    {
+      "id": "01ca16ad135d4633bbdf896826fcac32",
+      "date": "2026-12-18",
+      "exercise": {
+        "group": "abs_and_core",
+        "section": "rectus_abdominis",
+        "filename": "cable_crunch.gif"
+      },
+      "equipment": "cable",
+      "sets": [
+        {
+          "reps": 12,
+          "weight_kg": 32.5
+        },
+        {
+          "reps": 11,
+          "weight_kg": 32.5
+        },
+        {
+          "reps": 10,
+          "weight_kg": 32.5
+        }
+      ]
+    },
+    {
+      "id": "11009571f8534438b0d0b11a2b4c74bd",
+      "date": "2026-12-18",
+      "exercise": {
+        "group": "abs_and_core",
+        "section": "obliques",
+        "filename": "bicycle_crunches.gif"
+      },
+      "equipment": "bodyweight",
+      "sets": [
+        {
+          "reps": 20,
+          "weight_kg": null
+        },
+        {
+          "reps": 19,
+          "weight_kg": null
+        },
+        {
+          "reps": 18,
+          "weight_kg": null
+        }
+      ]
+    },
+    {
+      "id": "6a2ffe4e82a24f20bfd542c118bc307b",
+      "date": "2026-12-18",
+      "exercise": {
+        "group": "abs_and_core",
+        "section": "rectus_abdominis",
+        "filename": "hanging_leg_raises.gif"
+      },
+      "equipment": "bodyweight",
+      "sets": [
+        {
+          "reps": 11,
+          "weight_kg": null
+        },
+        {
+          "reps": 10,
+          "weight_kg": null
+        },
+        {
+          "reps": 9,
+          "weight_kg": null
+        }
+      ]
+    },
+    {
+      "id": "89c94da9d8d8409f9d175d0b9582de9a",
+      "date": "2026-12-18",
+      "exercise": {
+        "group": "abs_and_core",
+        "section": "transverse_abdominis",
+        "filename": "dead_bug.gif"
+      },
+      "equipment": "bodyweight",
+      "sets": [
+        {
+          "reps": 14,
+          "weight_kg": null
+        },
+        {
+          "reps": 13,
+          "weight_kg": null
+        },
+        {
+          "reps": 12,
+          "weight_kg": null
+        }
+      ]
+    },
+    {
+      "id": "93c65f4bbaa9452989aef686c3d7dc40",
+      "date": "2026-12-18",
+      "exercise": {
+        "group": "abs_and_core",
+        "section": "transverse_abdominis",
+        "filename": "ab_wheel_rollout.gif"
+      },
+      "equipment": "other",
+      "sets": [
+        {
+          "reps": 11,
+          "weight_kg": null
+        },
+        {
+          "reps": 10,
+          "weight_kg": null
+        },
+        {
+          "reps": 9,
+          "weight_kg": null
+        }
+      ]
+    },
+    {
+      "id": "7cbe09b182c042dc88ddb636ab6f568d",
+      "date": "2026-12-19",
+      "exercise": {
+        "group": "triceps",
+        "section": "lateral_head",
+        "filename": "rope_triceps_pushdown.gif"
+      },
+      "equipment": "cable",
+      "sets": [
+        {
+          "reps": 8,
+          "weight_kg": 4.0
+        },
+        {
+          "reps": 8,
+          "weight_kg": 4.0
+        },
+        {
+          "reps": 8,
+          "weight_kg": 4.0
+        }
+      ]
+    },
+    {
+      "id": "b4d15356f0ca41f0824517a9a5bf50c0",
+      "date": "2026-12-19",
+      "exercise": {
+        "group": "chest",
+        "section": "middle_and_lower_chest",
+        "filename": "flat_barbell_bench_press.gif"
+      },
+      "equipment": "barbell",
+      "sets": [
+        {
+          "reps": 8,
+          "weight_kg": 12.0
+        },
+        {
+          "reps": 8,
+          "weight_kg": 12.0
+        },
+        {
+          "reps": 8,
+          "weight_kg": 12.0
+        }
+      ]
+    }
+  ]
+}
