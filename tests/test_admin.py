@@ -62,8 +62,39 @@ class AdminStorageTests(unittest.TestCase):
                 recycle_exercise(root, root / "recycle_bin", "chest", "upper_chest", r"..\valid.gif")
             self.assertEqual(list((root / "chest" / "upper_chest").iterdir()), [])
 
+    def test_category_upload_recycle_and_duplicate_check(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            section = root / "gifs" / "chest" / "upper_chest"
+            for category in ("barbell", "dumbbell"):
+                (section / category).mkdir(parents=True)
+            path = add_exercise(root / "gifs", "chest", "upper_chest", "Press", image_bytes(), "barbell")
+            with self.assertRaises(FileExistsError):
+                add_exercise(root / "gifs", "chest", "upper_chest", "Press", image_bytes(), "dumbbell")
+            with self.assertRaises(ValueError):
+                add_exercise(root / "gifs", "chest", "upper_chest", "Press 2", image_bytes(), "..")
+            recycled = recycle_exercise(root / "gifs", root / "recycle_bin", "chest", "upper_chest", path.name, "barbell")
+            self.assertFalse(path.exists())
+            self.assertIn("barbell", recycled.parts)
+            self.assertEqual(recycled.read_bytes(), image_bytes())
+
 
 class AdminAppTests(unittest.TestCase):
+    def test_upload_dialog_offers_existing_equipment_categories(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            shutil.copyfile(Path(__file__).resolve().parent.parent / "app.py", root / "app.py")
+            for category in ("barbell", "dumbbell", "bodyweight", "cable", "machine", "other"):
+                (root / "gifs" / "chest" / "upper_chest" / category).mkdir(parents=True)
+            app = AppTest.from_file(str(root / "app.py"), default_timeout=30).run()
+            app.session_state.admin_requested = True
+            app.session_state.admin_day = india_date()
+            app.run()
+            app.button(key="open-chest").click().run()
+            app.button(key="add-chest-upper_chest").click().run()
+            self.assertEqual(app.selectbox[0].options, ["Bodyweight", "Dumbbell", "Barbell", "Cable", "Machine", "Other"])
+            self.assertFalse(app.exception)
+
     def test_login_expiry_delete_confirmation_and_logout(self):
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)
@@ -85,8 +116,7 @@ class AdminAppTests(unittest.TestCase):
                 app.session_state.admin_day = today
                 app.run()
                 self.assertTrue(any(b.label == "Exit admin" for b in app.button))
-                self.assertFalse(any(b.label == "Create plan" for b in app.button))
-                self.assertTrue(any(b.label == "View plans" for b in app.button))
+                self.assertTrue(any(b.label == "My Plans" for b in app.button))
                 app.button(key="open-chest").click().run()
                 self.assertEqual(len([b for b in app.button if b.label == "+ Add new"]), 1)
                 app.button(key="delete-chest-upper_chest-sample").click().run()
@@ -103,7 +133,7 @@ class AdminAppTests(unittest.TestCase):
                 app.run()
                 next(b for b in app.button if b.label == "Exit admin").click().run()
                 self.assertFalse(any(b.label in ("Admin", "Exit admin") for b in app.button))
-                self.assertTrue(any(b.label == "Create plan" for b in app.button))
+                self.assertTrue(any(b.label == "My Plans" for b in app.button))
 
 
 if __name__ == "__main__":

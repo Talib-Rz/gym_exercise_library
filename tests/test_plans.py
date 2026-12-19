@@ -1,17 +1,14 @@
 import io
-import json
 import shutil
 import tempfile
 import unittest
-from datetime import timedelta
 from pathlib import Path
 from unittest.mock import patch
 
 from PIL import Image
 from streamlit.testing.v1 import AppTest
 
-from admin_storage import india_date
-from plan_storage import Exercise, authenticate, create_plan, delete_plan, list_plans, load_plan, recycle_and_update_plans, update_plan
+from plan_storage import Exercise, create_plan, delete_plan, list_plans, load_plan, recycle_and_update_plans, update_plan
 
 
 def gif_bytes():
@@ -29,134 +26,109 @@ class PlanTests(unittest.TestCase):
         self.plans = self.root / "user_plans"
         self.chest = Exercise("chest", "upper_chest", "press.gif")
         self.back = Exercise("back", "lats", "row.gif")
-        for item in (self.chest, self.back):
-            path = self.gifs / item.group / item.section / item.filename
+        for item, category in ((self.chest, "barbell"), (self.back, "cable")):
+            path = self.gifs / item.group / item.section / category / item.filename
             path.parent.mkdir(parents=True, exist_ok=True)
             path.write_bytes(gif_bytes())
 
-    def create(self, user_id="alice", exercises=None):
-        create_plan(self.plans, self.gifs, user_id, "Alice", "a strong password", exercises or {self.chest, self.back})
-
-    def test_create_authenticate_edit_and_conflicts(self):
-        self.create()
-        raw = (self.plans / "alice" / "plan.json").read_text(encoding="utf-8")
-        self.assertNotIn("a strong password", raw)
-        self.assertEqual(len(json.loads(raw)["exercises"]), 2)
-        self.assertEqual([plan.user_id for plan in list_plans(self.plans)], ["alice"])
-        with self.assertRaisesRegex(ValueError, "Incorrect"):
-            authenticate(self.plans, "alice", "wrong password")
-        plan = authenticate(self.plans, "alice", "a strong password")
-        update_plan(self.plans, self.gifs, "alice", plan.revision, {self.back})
-        self.assertEqual(set(load_plan(self.plans, "alice").exercises), {self.back})
+    def test_multiple_plans_rename_and_stale_edits(self):
+        first = create_plan(self.plans, self.gifs, "Monday", {self.chest})
+        second = create_plan(self.plans, self.gifs, "Tuesday", {self.back})
+        self.assertNotEqual(first.plan_id, second.plan_id)
+        self.assertEqual([path.name for path in self.plans.iterdir()], ["plans.json"])
+        self.assertEqual([item.name for item in list_plans(self.plans)], ["Monday", "Tuesday"])
+        update_plan(self.plans, self.gifs, first.plan_id, first.revision, "Push day", {self.chest, self.back})
+        self.assertEqual(load_plan(self.plans, first.plan_id).name, "Push day")
         with self.assertRaisesRegex(ValueError, "changed"):
-            update_plan(self.plans, self.gifs, "alice", plan.revision, {self.chest})
-        with self.assertRaisesRegex(ValueError, "already exists"):
-            self.create()
+            update_plan(self.plans, self.gifs, first.plan_id, first.revision, "Old", {self.chest})
         with self.assertRaises(ValueError):
-            self.create("../other")
+            create_plan(self.plans, self.gifs, "", {self.chest})
+        with self.assertRaises(ValueError):
+            create_plan(self.plans, self.gifs, "Empty", set())
+        with self.assertRaises(ValueError):
+            load_plan(self.plans, "..")
+        delete_plan(self.plans, second.plan_id, second.revision)
+        self.assertEqual([item.name for item in list_plans(self.plans)], ["Push day"])
 
-    def test_delete_removes_only_matching_path_from_every_plan(self):
-        self.create()
-        self.create("bob", {self.chest})
-        before = load_plan(self.plans, "alice")
-        recycled = recycle_and_update_plans(self.gifs, self.root / "recycle_bin", self.plans, self.chest)
-        self.assertEqual(recycled.read_bytes(), gif_bytes())
-        self.assertFalse((self.gifs / "chest" / "upper_chest" / "press.gif").exists())
-        self.assertEqual(set(load_plan(self.plans, "alice").exercises), {self.back})
-        self.assertEqual(load_plan(self.plans, "bob").exercises, ())
-        with self.assertRaisesRegex(ValueError, "changed"):
-            update_plan(self.plans, self.gifs, "alice", before.revision, {self.back})
-        with self.assertRaisesRegex(ValueError, "no longer available"):
-            create_plan(self.plans, self.gifs, "carol", "Carol", "a strong password", {self.chest})
-
-    def test_failed_delete_restores_plans(self):
-        self.create()
-        self.create("bob", {self.chest})
-        originals = {plan.user_id: (self.plans / plan.user_id / "plan.json").read_bytes() for plan in list_plans(self.plans)}
+    def test_recycling_updates_all_plans_and_rolls_back_on_failure(self):
+        first = create_plan(self.plans, self.gifs, "Monday", {self.chest, self.back})
+        second = create_plan(self.plans, self.gifs, "Friday", {self.chest})
         with patch("plan_storage.recycle_exercise", side_effect=OSError("move failed")):
             with self.assertRaisesRegex(OSError, "move failed"):
-                recycle_and_update_plans(self.gifs, self.root / "recycle_bin", self.plans, self.chest)
-        for user_id, original in originals.items():
-            self.assertEqual((self.plans / user_id / "plan.json").read_bytes(), original)
-        self.assertTrue((self.gifs / "chest" / "upper_chest" / "press.gif").exists())
+                recycle_and_update_plans(self.gifs, self.root / "recycle_bin", self.plans, self.chest, "barbell")
+        self.assertEqual(load_plan(self.plans, first.plan_id).revision, first.revision)
+        self.assertEqual(load_plan(self.plans, second.plan_id).revision, second.revision)
+        recycled = recycle_and_update_plans(self.gifs, self.root / "recycle_bin", self.plans, self.chest, "barbell")
+        self.assertEqual(recycled.read_bytes(), gif_bytes())
+        self.assertEqual(load_plan(self.plans, second.plan_id).exercises, ())
+        self.assertEqual(set(load_plan(self.plans, first.plan_id).exercises), {self.back})
 
-    def test_permanent_plan_deletion_and_stale_confirmation(self):
-        self.create()
-        self.create("bob", {self.back})
-        plan = load_plan(self.plans, "alice")
-        update_plan(self.plans, self.gifs, "alice", plan.revision, {self.chest})
-        with self.assertRaisesRegex(ValueError, "changed"):
-            delete_plan(self.plans, "alice", plan.revision)
-        current = load_plan(self.plans, "alice")
-        extra = self.plans / "alice" / "other.txt"
-        extra.write_text("keep")
-        with self.assertRaisesRegex(ValueError, "unexpected files"):
-            delete_plan(self.plans, "alice", current.revision)
-        self.assertTrue(extra.exists())
-        extra.unlink()
-        delete_plan(self.plans, "alice", current.revision)
-        self.assertFalse((self.plans / "alice").exists())
-        self.assertEqual([item.user_id for item in list_plans(self.plans)], ["bob"])
-        self.assertTrue((self.gifs / "chest" / "upper_chest" / "press.gif").exists())
-
-    def test_failed_plan_folder_removal_restores_plan(self):
-        self.create()
-        plan = load_plan(self.plans, "alice")
-        original = (self.plans / "alice" / "plan.json").read_bytes()
-        with patch.object(Path, "rmdir", side_effect=OSError("folder removal failed")):
-            with self.assertRaisesRegex(OSError, "folder removal failed"):
-                delete_plan(self.plans, "alice", plan.revision)
-        self.assertEqual((self.plans / "alice" / "plan.json").read_bytes(), original)
-
-    def test_delete_control_requires_admin_and_can_be_cancelled(self):
-        self.create()
+    def test_equipment_order_in_library_selection_and_saved_plan(self):
+        section = self.gifs / "chest" / "upper_chest"
+        examples = [
+            ("bodyweight", "bodyweight.gif"), ("dumbbell", "dumbbell.gif"),
+            ("cable", "cable.gif"), ("machine", "machine.gif"), ("other", "other.gif"),
+        ]
+        exercises = {self.chest}
+        for category, filename in examples:
+            path = section / category / filename
+            path.parent.mkdir(exist_ok=True)
+            path.write_bytes(gif_bytes())
+            exercises.add(Exercise("chest", "upper_chest", filename))
+        plan = create_plan(self.plans, self.gifs, "Monday", exercises)
         shutil.copyfile(Path(__file__).resolve().parent.parent / "app.py", self.root / "app.py")
         app = AppTest.from_file(str(self.root / "app.py"), default_timeout=30).run()
-        next(button for button in app.button if button.label == "View plans").click().run()
-        self.assertFalse(any(button.label == "Delete plan" for button in app.button))
-        app.session_state.admin_requested = True
-        app.session_state.admin_day = india_date()
-        app.run()
-        app.button(key="delete-plan-alice").click().run()
-        self.assertTrue(any(button.label == "Delete permanently" for button in app.button))
-        next(button for button in app.button if button.label == "Cancel").click().run()
-        self.assertTrue((self.plans / "alice" / "plan.json").exists())
-        app.session_state.admin_day = india_date() - timedelta(days=1)
-        app.run()
-        self.assertFalse(any(button.label == "Delete plan" for button in app.button))
 
-    def test_plan_ui_selection_creation_view_and_edit(self):
-        shutil.copyfile(Path(__file__).resolve().parent.parent / "app.py", self.root / "app.py")
-        app = AppTest.from_file(str(self.root / "app.py"), default_timeout=30).run()
-        next(button for button in app.button if button.label == "Create plan").click().run()
+        def assert_order(row_key):
+            row = app.get_by_key(row_key)
+            self.assertEqual(row.proto.flex_container.direction, row.proto.flex_container.HORIZONTAL)
+            self.assertFalse(row.proto.flex_container.wrap)
+            cards = [item.value for item in row.markdown if 'class="gif-card"' in item.value]
+            self.assertEqual(len(cards), 6)
+            for card, category in zip(cards, ("bodyweight", "dumbbell", "barbell", "cable", "machine", "other")):
+                self.assertIn(f'class="equipment-tag equipment-{category}"', card)
+
         app.button(key="open-chest").click().run()
-        app.checkbox(key="select-chest-upper_chest-press").check().run()
-        self.assertIn("1 exercise selected", app.info[0].value)
+        assert_order("exercise-row-chest-upper_chest")
         next(button for button in app.button if button.label == "Back").click().run()
+        next(button for button in app.button if button.label == "My Plans").click().run()
+        app.button(key=f"view-plan-{plan.plan_id}").click().run()
+        assert_order("plan-row-chest-upper_chest")
+        self.assertFalse(app.exception)
+
+    def test_plan_ui_create_rename_view_and_delete(self):
+        shutil.copyfile(Path(__file__).resolve().parent.parent / "app.py", self.root / "app.py")
+        app = AppTest.from_file(str(self.root / "app.py"), default_timeout=30).run()
+        self.assertTrue(all(any(button.label == label for button in app.button)
+                            for label in ("My Plans", "Workout Calendar", "Analytics", "Personal Info")))
+        next(button for button in app.button if button.label == "My Plans").click().run()
+        next(button for button in app.button if button.label == "Create new plan").click().run()
+        app.button(key="open-chest").click().run()
+        self.assertTrue(any('equipment-barbell">Barbell</span>' in item.value for item in app.markdown))
+        app.checkbox(key="select-chest-upper_chest-press").check().run()
+        next(button for button in app.button if button.label == "Save plan").click().run()
+        app.text_input[0].set_value("Monday")
+        next(button for button in app.button if button.label == "Save plan").click().run()
+        plan = list_plans(self.plans)[0]
+        for action, icon in (("view", "visibility"), ("edit", "edit"), ("delete", "delete")):
+            button = app.button(key=f"{action}-plan-{plan.plan_id}")
+            self.assertEqual(button.proto.icon, f":material/{icon}:")
+        app.button(key=f"view-plan-{plan.plan_id}").click().run()
+        self.assertEqual(app.title[0].value, "Monday")
+        self.assertTrue(any('equipment-barbell">Barbell</span>' in item.value for item in app.markdown))
+        next(button for button in app.button if button.label == "Back").click().run()
+        app.button(key=f"edit-plan-{plan.plan_id}").click().run()
         app.button(key="open-back").click().run()
         app.checkbox(key="select-back-lats-row").check().run()
         next(button for button in app.button if button.label == "Save plan").click().run()
-        self.assertIn("2 exercises selected", app.caption[0].value)
-        app.text_input[0].set_value("Alice")
-        app.text_input[1].set_value("alice")
-        app.text_input[2].set_value("a strong password")
-        app.text_input[3].set_value("a strong password")
-        next(button for button in app.button if button.label == "Create plan").click().run()
-        self.assertEqual(set(load_plan(self.plans, "alice").exercises), {self.chest, self.back})
-        next(button for button in app.button if button.label == "View plans").click().run()
-        app.button(key="view-plan-alice").click().run()
-        self.assertEqual(app.title[0].value, "Alice's plan")
-        next(button for button in app.button if button.label == "Edit this plan").click().run()
-        app.text_input[0].set_value("wrong")
-        next(button for button in app.button if button.label == "Continue").click().run()
-        self.assertIn("Incorrect", app.error[0].value)
-        app.text_input[0].set_value("a strong password")
-        next(button for button in app.button if button.label == "Continue").click().run()
-        app.button(key="open-chest").click().run()
-        self.assertTrue(app.checkbox(key="select-chest-upper_chest-press").value)
-        app.checkbox(key="select-chest-upper_chest-press").uncheck().run()
+        app.text_input[0].set_value("Push and pull")
         next(button for button in app.button if button.label == "Save plan").click().run()
-        self.assertEqual(set(load_plan(self.plans, "alice").exercises), {self.back})
+        self.assertEqual(load_plan(self.plans, plan.plan_id).name, "Push and pull")
+        self.assertEqual(set(load_plan(self.plans, plan.plan_id).exercises), {self.chest, self.back})
+        app.button(key=f"delete-plan-{plan.plan_id}").click().run()
+        self.assertTrue(any("workouts and measurements will be kept" in item.value for item in app.markdown))
+        next(button for button in app.button if button.label == "Delete permanently").click().run()
+        self.assertEqual(list_plans(self.plans), [])
         self.assertFalse(app.exception)
 
 

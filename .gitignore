@@ -22,6 +22,7 @@ ENV/
 
 # Local app data
 /user_plans/
+/user_data/
 /recycle_bin/
 
 # Build output

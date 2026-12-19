@@ -44,9 +44,25 @@ def section_path(root: Path, group: str, section: str) -> Path:
     return directory
 
 
-def add_exercise(root: Path, group: str, section: str, name: str, data: bytes) -> Path:
-    filename = exercise_filename(name)
+def category_path(root: Path, group: str, section: str, category: str) -> Path:
     directory = section_path(root, group, section)
+    if not category:
+        return directory
+    if not FOLDER_NAME.fullmatch(category):
+        raise ValueError("Invalid equipment category.")
+    target = directory / category
+    if target.is_symlink() or not target.is_dir() or target.resolve().parent != directory.resolve():
+        raise ValueError("The equipment category is no longer available.")
+    return target
+
+
+def add_exercise(root: Path, group: str, section: str, name: str, data: bytes, category: str = "") -> Path:
+    filename = exercise_filename(name)
+    directory = category_path(root, group, section, category)
+    section_dir = section_path(root, group, section)
+    locations = [section_dir, *(path for path in section_dir.iterdir() if path.is_dir() and not path.is_symlink())]
+    if any(any(item.name.casefold() == filename.casefold() for item in location.iterdir()) for location in locations):
+        raise FileExistsError("An exercise with this name already exists in this section.")
     try:
         with Image.open(io.BytesIO(data)) as image:
             if image.format != "GIF":
@@ -70,8 +86,8 @@ def add_exercise(root: Path, group: str, section: str, name: str, data: bytes) -
     return destination
 
 
-def recycle_exercise(root: Path, recycle_root: Path, group: str, section: str, filename: str) -> Path:
-    directory = section_path(root, group, section)
+def recycle_exercise(root: Path, recycle_root: Path, group: str, section: str, filename: str, category: str = "") -> Path:
+    directory = category_path(root, group, section, category)
     if (
         Path(filename).name != filename
         or not filename.endswith(".gif")
@@ -82,7 +98,10 @@ def recycle_exercise(root: Path, recycle_root: Path, group: str, section: str, f
     if source.is_symlink() or not source.is_file():
         raise FileNotFoundError("The exercise is no longer available.")
 
-    destination_dir = recycle_root / group / section / uuid4().hex
+    destination_dir = recycle_root / group / section
+    if category:
+        destination_dir = destination_dir / category
+    destination_dir = destination_dir / uuid4().hex
     destination_dir.mkdir(parents=True, exist_ok=False)
     destination = destination_dir / filename
     try:

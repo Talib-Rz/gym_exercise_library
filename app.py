@@ -8,14 +8,16 @@ from pathlib import Path
 import streamlit as st
 
 from admin_storage import add_exercise, india_date
-from catalog import collect_gifs, display_name
-from plan_storage import Exercise, authenticate, create_plan, delete_plan, list_plans, load_plan, recycle_and_update_plans, update_plan
+from catalog import collect_gifs, display_name, equipment_rank
+from plan_storage import Exercise, create_plan, delete_plan, list_plans, load_plan, recycle_and_update_plans, update_plan
+from workout_ui import analytics_screen, profile_screen, record_workout_screen
 
 
 ROOT = Path(__file__).resolve().parent
 GIF_ROOT = ROOT / "gifs"
 RECYCLE_ROOT = ROOT / "recycle_bin"
 PLANS_ROOT = ROOT / "user_plans"
+DATA_ROOT = ROOT / "user_data"
 
 footer = st.components.v2.component(
     "admin_footer",
@@ -73,9 +75,17 @@ def gif_frame_html(path: Path, title: str) -> str:
     )
 
 
-def fixed_gif_html(path: Path, title: str) -> str:
+def exercise_sort_key(item: tuple[Path, str]) -> tuple[int, str]:
+    path, category = item
+    return equipment_rank(category), path.name.casefold()
+
+
+def fixed_gif_html(path: Path, title: str, category: str) -> str:
+    if category not in {"dumbbell", "barbell", "cable", "machine", "bodyweight"}:
+        category = "other"
     return (
         f'<div class="gif-card">'
+        f'<span class="equipment-tag equipment-{category}">{display_name(category)}</span>'
         f'<div class="exercise-title">{html.escape(title)}</div>'
         f'{gif_frame_html(path, title)}'
         f"</div>"
@@ -92,6 +102,13 @@ st.set_page_config(
     layout="wide",
     initial_sidebar_state="collapsed",
 )
+
+if (DATA_ROOT / "plans").exists() or (DATA_ROOT / "workouts.json").exists():
+    st.error(
+        "Data from the previous storage layout is still present. Back it up and migrate it before using this version; "
+        "no existing data has been changed."
+    )
+    st.stop()
 
 st.markdown(
     """
@@ -146,12 +163,30 @@ st.markdown(
         min-height: 42px;
         display: flex;
         align-items: center;
-        justify-content: center;
-        text-align: center;
+        justify-content: flex-start;
+        text-align: left;
         font-size: 0.88rem;
         font-weight: 700;
         color: #172033;
         line-height: 1.15;
+    }
+    .equipment-tag {
+        display: inline-block;
+        border-radius: 999px;
+        padding: 3px 8px;
+        font-size: 0.7rem;
+        font-weight: 700;
+        line-height: 1.3;
+    }
+    .equipment-dumbbell { background: #dbeafe; color: #1e40af; }
+    .equipment-barbell { background: #fee2e2; color: #991b1b; }
+    .equipment-cable { background: #dcfce7; color: #166534; }
+    .equipment-machine { background: #f3e8ff; color: #6b21a8; }
+    .equipment-bodyweight { background: #ffedd5; color: #9a3412; }
+    .equipment-other { background: #e2e8f0; color: #334155; }
+    [class*="st-key-exercise-row-"],
+    [class*="st-key-plan-row-"] {
+        overflow-y: hidden;
     }
     .gif-frame {
         width: min(220px, 100%);
@@ -326,9 +361,10 @@ st.session_state.setdefault("admin_day", None)
 st.session_state.setdefault("page", "library")
 st.session_state.setdefault("building_plan", False)
 st.session_state.setdefault("plan_selection", set())
-st.session_state.setdefault("editing_user", None)
+st.session_state.setdefault("editing_plan", None)
+st.session_state.setdefault("plan_name", "")
 st.session_state.setdefault("plan_revision", None)
-st.session_state.setdefault("view_user", None)
+st.session_state.setdefault("view_plan", None)
 catalog = collect_gifs(GIF_ROOT)
 
 
@@ -349,6 +385,13 @@ def add_exercise_dialog(group: str, section: str) -> None:
     require_admin()
     st.caption(f"{display_name(group)} · {display_name(section)}")
     with st.form("add_exercise"):
+        categories = sorted(catalog[group][section], key=equipment_rank)
+        if not categories:
+            categories = [""]
+        category = st.selectbox(
+            "Equipment category", categories,
+            format_func=lambda value: display_name(value) if value else "Uncategorized",
+        )
         name = st.text_input("Exercise name")
         upload = st.file_uploader("Exercise GIF", type=["gif"])
         submitted = st.form_submit_button("Add exercise")
@@ -358,7 +401,7 @@ def add_exercise_dialog(group: str, section: str) -> None:
             st.error("Choose a GIF file.")
         else:
             try:
-                add_exercise(GIF_ROOT, group, section, name, upload.getvalue())
+                add_exercise(GIF_ROOT, group, section, name, upload.getvalue(), category)
             except (ValueError, OSError) as exc:
                 st.error(f"Could not add exercise: {exc}")
             else:
@@ -370,39 +413,37 @@ def add_exercise_dialog(group: str, section: str) -> None:
 
 
 @st.dialog("Move exercise to recycle bin?")
-def delete_exercise_dialog(group: str, section: str, path: Path) -> None:
+def delete_exercise_dialog(group: str, section: str, category: str, path: Path) -> None:
     require_admin()
-    st.write(f"Move **{display_name(path.stem)}** to the recycle bin and remove it from all user plans?")
+    st.write(f"Move **{display_name(path.stem)}** to the recycle bin and remove it from all plans?")
     confirm, cancel = st.columns(2)
     if confirm.button("Move to recycle bin", type="primary"):
         require_admin()
         try:
             recycle_and_update_plans(
-                GIF_ROOT, RECYCLE_ROOT, PLANS_ROOT, Exercise(group, section, path.name)
+                GIF_ROOT, RECYCLE_ROOT, PLANS_ROOT, Exercise(group, section, path.name), category
             )
         except (ValueError, OSError) as exc:
             st.error(f"Could not move exercise: {exc}")
         else:
             gif_data_uri.clear()
-            st.session_state.notice = "Exercise moved to the recycle bin and removed from user plans."
+            st.session_state.notice = "Exercise moved to the recycle bin and removed from plans."
             st.rerun()
     if cancel.button("Cancel"):
         st.rerun()
 
 
 @st.dialog("Permanently delete plan?")
-def delete_plan_dialog(user_id: str, name: str, revision: str) -> None:
-    require_admin()
-    st.text(f"Delete {name}'s plan (user ID: {user_id}) permanently? This cannot be undone.")
+def delete_plan_dialog(plan_id: str, name: str, revision: str) -> None:
+    st.write(f"Delete **{name}**? Recorded workouts and measurements will be kept.")
     confirm, cancel = st.columns(2)
     if confirm.button("Delete permanently", type="primary"):
-        require_admin()
         try:
-            delete_plan(PLANS_ROOT, user_id, revision)
+            delete_plan(PLANS_ROOT, plan_id, revision)
         except (ValueError, OSError) as exc:
             st.error(f"Could not delete plan: {exc}")
         else:
-            st.session_state.notice = "User plan permanently deleted."
+            st.session_state.notice = "Plan deleted. Workout history was kept."
             st.rerun()
     if cancel.button("Cancel"):
         st.rerun()
@@ -426,10 +467,11 @@ def admin_login_dialog() -> None:
         st.rerun()
 
 
-def start_plan(user_id: str | None = None, exercises: set[Exercise] | None = None, revision: str | None = None) -> None:
+def start_plan(plan_id: str | None = None, name: str = "", exercises: set[Exercise] | None = None, revision: str | None = None) -> None:
     st.session_state.building_plan = True
     st.session_state.plan_selection = exercises if exercises is not None else set()
-    st.session_state.editing_user = user_id
+    st.session_state.editing_plan = plan_id
+    st.session_state.plan_name = name
     st.session_state.plan_revision = revision
     st.session_state.selected_group = None
     st.session_state.page = "library"
@@ -438,10 +480,11 @@ def start_plan(user_id: str | None = None, exercises: set[Exercise] | None = Non
 def discard_plan() -> None:
     st.session_state.building_plan = False
     st.session_state.plan_selection = set()
-    st.session_state.editing_user = None
+    st.session_state.editing_plan = None
+    st.session_state.plan_name = ""
     st.session_state.plan_revision = None
     st.session_state.selected_group = None
-    st.session_state.page = "library"
+    st.session_state.page = "plans"
 
 
 def plan_controls() -> None:
@@ -454,20 +497,8 @@ def plan_controls() -> None:
         if st.button("Save plan", type="primary"):
             if not st.session_state.plan_selection:
                 st.error("Select at least one exercise.")
-            elif st.session_state.editing_user:
-                try:
-                    update_plan(
-                        PLANS_ROOT, GIF_ROOT, st.session_state.editing_user,
-                        st.session_state.plan_revision, st.session_state.plan_selection,
-                    )
-                except (ValueError, OSError) as exc:
-                    st.error(f"Could not save plan: {exc}")
-                else:
-                    discard_plan()
-                    st.session_state.notice = "Your plan was saved."
-                    st.rerun()
             else:
-                st.session_state.page = "create_account"
+                st.session_state.page = "save_plan"
                 st.rerun()
 
 
@@ -503,11 +534,19 @@ def home_screen() -> None:
         plan_controls()
     else:
         with st.container(horizontal=True, horizontal_alignment="center"):
-            if not admin_active() and st.button("Create plan", type="primary", icon=":material/add:"):
-                start_plan()
-                st.rerun()
-            if st.button("View plans", icon=":material/groups:"):
+            if st.button("My Plans", type="primary", icon=":material/list_alt:"):
                 st.session_state.page = "plans"
+                st.rerun()
+            if st.button("Workout Calendar", icon=":material/edit_note:"):
+                st.session_state.tracker_revision = None
+                st.session_state.page = "record_workout"
+                st.rerun()
+            if st.button("Analytics", icon=":material/monitoring:"):
+                st.session_state.page = "analytics"
+                st.rerun()
+            if st.button("Personal Info", icon=":material/account_circle:", key="profile-button"):
+                st.session_state.tracker_revision = None
+                st.session_state.page = "profile"
                 st.rerun()
 
     groups = list(catalog)
@@ -517,7 +556,7 @@ def home_screen() -> None:
             for column, group in zip(columns, groups[row_start:row_start + 4]):
                 label = display_name(group)
                 preview = next(
-                    (path for paths in catalog[group].values() for path in paths),
+                    (path for categories in catalog[group].values() for paths in categories.values() for path in paths),
                     None,
                 )
                 with column:
@@ -554,12 +593,15 @@ def detail_screen(group: str) -> None:
         plan_controls()
 
     sections = catalog[group]
-    if not any(sections.values()) and not admin_active():
+    if not any(paths for categories in sections.values() for paths in categories.values()) and not admin_active():
         st.info("No GIFs are available for this muscle group.")
         return
 
-    for section, paths in sections.items():
-        if not paths and not admin_active():
+    if any(sum(len(paths) for paths in categories.values()) > 1 for categories in sections.values()):
+        st.caption("Swipe or scroll sideways to explore exercises.")
+
+    for section, categories in sections.items():
+        if not any(categories.values()) and not admin_active():
             continue
         with st.container(horizontal=True, horizontal_alignment="distribute", vertical_alignment="center"):
             st.markdown(
@@ -568,15 +610,18 @@ def detail_screen(group: str) -> None:
             )
             if admin_active() and not st.session_state.building_plan and st.button("+ Add new", key=f"add-{group}-{section}"):
                 add_exercise_dialog(group, section)
-        for row_start in range(0, len(paths), 4):
-            with st.container(key=f"grid-row-exercise-{group}-{section}-{row_start}"):
-                columns = st.columns(4)
-                for column, path in zip(columns, paths[row_start:row_start + 4]):
-                    with column:
+        exercises = sorted(
+            ((path, category) for category, paths in categories.items() for path in paths),
+            key=exercise_sort_key,
+        )
+        if exercises:
+            with st.container(key=f"exercise-row-{group}-{section}", horizontal=True, wrap=False):
+                for path, category in exercises:
+                    with st.container(width=220):
                         if st.session_state.building_plan:
                             with st.container(key=f"plan-exercise-{group}-{section}-{path.stem}"):
                                 st.markdown(
-                                    fixed_gif_html(path, display_name(path.stem)),
+                                    fixed_gif_html(path, display_name(path.stem), category),
                                     unsafe_allow_html=True,
                                 )
                                 exercise = Exercise(group, section, path.name)
@@ -592,7 +637,7 @@ def detail_screen(group: str) -> None:
                         elif admin_active():
                             with st.container(key=f"admin-exercise-{group}-{section}-{path.stem}"):
                                 st.markdown(
-                                    fixed_gif_html(path, display_name(path.stem)),
+                                    fixed_gif_html(path, display_name(path.stem), category),
                                     unsafe_allow_html=True,
                                 )
                                 if st.button(
@@ -600,36 +645,36 @@ def detail_screen(group: str) -> None:
                                     key=f"delete-{group}-{section}-{path.stem}",
                                     help=f"Delete {display_name(path.stem)}",
                                 ):
-                                    delete_exercise_dialog(group, section, path)
+                                    delete_exercise_dialog(group, section, category, path)
                         else:
                             st.markdown(
-                                fixed_gif_html(path, display_name(path.stem)),
+                                fixed_gif_html(path, display_name(path.stem), category),
                                 unsafe_allow_html=True,
                             )
 
 
-def create_account_screen() -> None:
+def save_plan_screen() -> None:
     st.title("Save your plan")
     count = exercise_count(len(st.session_state.plan_selection))
-    st.caption(f"{count} selected. Choose a user ID and password to edit your plan later.")
+    st.caption(f"{count} selected. Give this plan a name, such as Monday or Chest and triceps.")
     with st.form("create_plan"):
-        name = st.text_input("Your name", max_chars=80)
-        user_id = st.text_input("User ID", max_chars=32, help="Lowercase letters, numbers, and underscores.")
-        password = st.text_input("Password", type="password", max_chars=128)
-        confirmation = st.text_input("Confirm password", type="password", max_chars=128)
-        submitted = st.form_submit_button("Create plan")
+        name = st.text_input("Plan name", value=st.session_state.plan_name, max_chars=80)
+        submitted = st.form_submit_button("Save plan", type="primary")
     if submitted:
-        if password != confirmation:
-            st.error("Passwords do not match.")
-        else:
-            try:
-                create_plan(PLANS_ROOT, GIF_ROOT, user_id.strip(), name, password, st.session_state.plan_selection)
-            except (ValueError, OSError) as exc:
-                st.error(f"Could not create plan: {exc}")
+        try:
+            if st.session_state.editing_plan:
+                update_plan(
+                    PLANS_ROOT, GIF_ROOT, st.session_state.editing_plan,
+                    st.session_state.plan_revision, name, st.session_state.plan_selection,
+                )
             else:
-                discard_plan()
-                st.session_state.notice = "Your plan was created. Remember your user ID and password to edit it."
-                st.rerun()
+                create_plan(PLANS_ROOT, GIF_ROOT, name, st.session_state.plan_selection)
+        except (ValueError, OSError) as exc:
+            st.error(f"Could not save plan: {exc}")
+        else:
+            discard_plan()
+            st.session_state.notice = "Plan saved."
+            st.rerun()
     if st.button("Back to selection"):
         st.session_state.page = "library"
         st.rerun()
@@ -637,87 +682,81 @@ def create_account_screen() -> None:
 
 def plans_screen() -> None:
     with st.container(horizontal=True, horizontal_alignment="distribute", vertical_alignment="center"):
-        st.title("All user plans")
-        if st.button("← Home"):
+        st.title("My Plans")
+        if st.button("Back"):
             st.session_state.page = "library"
             st.rerun()
+    if st.button("Create new plan", type="primary", icon=":material/add:"):
+        start_plan()
+        st.rerun()
     try:
         plans = list_plans(PLANS_ROOT)
     except (ValueError, OSError) as exc:
-        st.error(f"Could not load user plans: {exc}")
+        st.error(f"Could not load plans: {exc}")
         return
     if not plans:
-        st.info("No user plans yet.")
+        st.info("No plans yet. Create one for a day or training combination.")
     for plan in plans:
         with st.container(horizontal=True, horizontal_alignment="distribute", vertical_alignment="center", border=True):
-            count = exercise_count(len(plan.exercises))
-            st.text(f"{plan.name} · {plan.user_id} · {count}")
-            if st.button("View plan", key=f"view-plan-{plan.user_id}"):
-                st.session_state.view_user = plan.user_id
-                st.session_state.page = "view_plan"
-                st.rerun()
-            if admin_active() and st.button("Delete plan", key=f"delete-plan-{plan.user_id}"):
-                delete_plan_dialog(plan.user_id, plan.name, plan.revision)
+            with st.container(width="content", gap=None):
+                st.text(plan.name)
+                st.caption(exercise_count(len(plan.exercises)))
+            with st.container(horizontal=True, width="content", vertical_alignment="center", gap="xsmall"):
+                if st.button("View", icon=":material/visibility:", key=f"view-plan-{plan.plan_id}"):
+                    st.session_state.view_plan = plan.plan_id
+                    st.session_state.page = "view_plan"
+                    st.rerun()
+                if st.button("Edit", icon=":material/edit:", key=f"edit-plan-{plan.plan_id}"):
+                    start_plan(plan.plan_id, plan.name, set(plan.exercises), plan.revision)
+                    st.rerun()
+                if st.button("Delete", icon=":material/delete:", key=f"delete-plan-{plan.plan_id}"):
+                    delete_plan_dialog(plan.plan_id, plan.name, plan.revision)
 
 
 def plan_view_screen() -> None:
     try:
-        plan = load_plan(PLANS_ROOT, st.session_state.view_user)
+        plan = load_plan(PLANS_ROOT, st.session_state.view_plan)
     except (ValueError, OSError) as exc:
         st.error(f"Could not load plan: {exc}")
-        if st.button("← All user plans"):
+        if st.button("Back"):
             st.session_state.page = "plans"
             st.rerun()
         return
     with st.container(horizontal=True, horizontal_alignment="distribute", vertical_alignment="center"):
-        st.title(f"{plan.name}'s plan")
-        if st.button("← All user plans"):
+        st.title(plan.name)
+        if st.button("Back"):
             st.session_state.page = "plans"
             st.rerun()
-    st.caption(f"User ID: {plan.user_id}")
     if st.button("Edit this plan"):
-        st.session_state.page = "edit_login"
+        start_plan(plan.plan_id, plan.name, set(plan.exercises), plan.revision)
         st.rerun()
     if not plan.exercises:
         st.info("This plan has no exercises.")
+    else:
+        st.caption("Swipe or scroll sideways to explore exercises.")
     remaining = set(plan.exercises)
     for group, sections in catalog.items():
         group_items = [item for item in remaining if item.group == group]
         if not group_items:
             continue
         st.header(display_name(group))
-        for section, paths in sections.items():
-            matches = [path for path in paths if Exercise(group, section, path.name) in remaining]
+        for section, categories in sections.items():
+            matches = sorted(
+                ((path, category)
+                for category, paths in categories.items()
+                for path in paths if Exercise(group, section, path.name) in remaining),
+                key=exercise_sort_key,
+            )
             if not matches:
                 continue
             st.subheader(display_name(section))
-            for row_start in range(0, len(matches), 4):
-                with st.container(key=f"grid-row-plan-{group}-{section}-{row_start}"):
-                    for column, path in zip(st.columns(4), matches[row_start:row_start + 4]):
-                        with column:
-                            st.markdown(fixed_gif_html(path, display_name(path.stem)), unsafe_allow_html=True)
-                        remaining.remove(Exercise(group, section, path.name))
+            with st.container(key=f"plan-row-{group}-{section}", horizontal=True, wrap=False):
+                for path, category in matches:
+                    with st.container(width=220):
+                        st.markdown(fixed_gif_html(path, display_name(path.stem), category), unsafe_allow_html=True)
+                    remaining.remove(Exercise(group, section, path.name))
     if remaining:
         st.warning(f"{len(remaining)} saved exercises are unavailable in the GIF library.")
-
-
-def edit_login_screen() -> None:
-    st.title("Edit your plan")
-    st.caption(f"User ID: {st.session_state.view_user}")
-    with st.form("edit_plan_login", clear_on_submit=True):
-        password = st.text_input("Password", type="password")
-        submitted = st.form_submit_button("Continue")
-    if submitted:
-        try:
-            plan = authenticate(PLANS_ROOT, st.session_state.view_user, password)
-        except (ValueError, OSError) as exc:
-            st.error(f"Could not open plan: {exc}")
-        else:
-            start_plan(plan.user_id, set(plan.exercises), plan.revision)
-            st.rerun()
-    if st.button("Cancel"):
-        st.session_state.page = "view_plan"
-        st.rerun()
 
 
 if notice := st.session_state.pop("notice", None):
@@ -729,14 +768,18 @@ if st.session_state.admin_requested and not admin_active():
     st.session_state.selected_group = None
     st.warning("Admin access expired. Sign in again to manage exercises.")
 
-if st.session_state.page == "create_account":
-    create_account_screen()
+if st.session_state.page == "save_plan":
+    save_plan_screen()
 elif st.session_state.page == "plans":
     plans_screen()
 elif st.session_state.page == "view_plan":
     plan_view_screen()
-elif st.session_state.page == "edit_login":
-    edit_login_screen()
+elif st.session_state.page == "record_workout":
+    record_workout_screen(DATA_ROOT, PLANS_ROOT, GIF_ROOT)
+elif st.session_state.page == "profile":
+    profile_screen(DATA_ROOT)
+elif st.session_state.page == "analytics":
+    analytics_screen(DATA_ROOT)
 elif st.session_state.selected_group in catalog:
     detail_screen(st.session_state.selected_group)
 else:
