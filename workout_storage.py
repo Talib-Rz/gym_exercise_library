@@ -9,7 +9,7 @@ from datetime import date
 from pathlib import Path
 
 from catalog import collect_gifs
-from plan_storage import Exercise, _LOCK, _atomic_write, _list_plans
+from plan_storage import Exercise, _LOCK, _atomic_write, _list_plans, _plan_path
 
 
 WEIGHTED_EQUIPMENT = {"dumbbell", "barbell", "cable", "machine"}
@@ -173,6 +173,48 @@ def _load_tracker(root: Path) -> Tracker:
 def load_tracker(root: Path) -> Tracker:
     with _LOCK:
         return _load_tracker(root)
+
+
+def reset_user_data(root: Path, plans_root: Path, revision: str, plan_revisions: tuple[tuple[str, str], ...]) -> None:
+    with _LOCK:
+        if _load_tracker(root).revision != revision:
+            raise ValueError("The tracker changed. Close this confirmation and review the data before resetting.")
+        if tuple((plan.plan_id, plan.revision) for plan in _list_plans(plans_root)) != plan_revisions:
+            raise ValueError("Plans changed. Close this confirmation and review the data before resetting.")
+
+        paths = (_data_path(root, "user_info.json"), _data_path(root, "user_workout.json"), _plan_path(plans_root))
+        originals = {}
+        for path in paths:
+            try:
+                originals[path] = path.read_bytes()
+            except FileNotFoundError:
+                originals[path] = None
+        contents = (
+            _serialize({"version": 1, "name": "", "height_inches": None, "measurements": [],
+                        "reset_id": uuid.uuid4().hex}),
+            _serialize({"version": 1, "workouts": []}),
+            _serialize({"version": 1, "plans": []}),
+        )
+        written = []
+        try:
+            for path, content in zip(paths, contents):
+                path.parent.mkdir(parents=True, exist_ok=True)
+                _atomic_write(path, content)
+                written.append(path)
+        except OSError as exc:
+            errors = []
+            for path in reversed(written):
+                try:
+                    original = originals[path]
+                    if original is None:
+                        path.unlink()
+                    else:
+                        _atomic_write(path, original)
+                except OSError as rollback_error:
+                    errors.append(f"{path.name}: {rollback_error}")
+            if errors:
+                raise OSError(f"Reset failed ({exc}); restoring data also failed: {'; '.join(errors)}") from exc
+            raise
 
 
 def _write(root: Path, expected_revision: str, filename: str, data: dict) -> None:

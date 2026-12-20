@@ -7,9 +7,9 @@ from pathlib import Path
 
 import streamlit as st
 
-from admin_storage import add_exercise, india_date
+from admin_storage import add_exercise, india_date, recycle_exercise
 from catalog import collect_gifs, display_name, equipment_rank
-from plan_storage import Exercise, create_plan, delete_plan, list_plans, load_plan, recycle_and_update_plans, update_plan
+from plan_storage import Exercise, create_plan, delete_plan, list_plans, load_plan, update_plan
 from workout_ui import analytics_screen, profile_screen, record_workout_screen
 
 
@@ -415,19 +415,17 @@ def add_exercise_dialog(group: str, section: str) -> None:
 @st.dialog("Move exercise to recycle bin?")
 def delete_exercise_dialog(group: str, section: str, category: str, path: Path) -> None:
     require_admin()
-    st.write(f"Move **{display_name(path.stem)}** to the recycle bin and remove it from all plans?")
+    st.write(f"Move **{display_name(path.stem)}** to the recycle bin? Saved plans and workouts will not be changed.")
     confirm, cancel = st.columns(2)
     if confirm.button("Move to recycle bin", type="primary"):
         require_admin()
         try:
-            recycle_and_update_plans(
-                GIF_ROOT, RECYCLE_ROOT, PLANS_ROOT, Exercise(group, section, path.name), category
-            )
+            recycle_exercise(GIF_ROOT, RECYCLE_ROOT, group, section, path.name, category)
         except (ValueError, OSError) as exc:
             st.error(f"Could not move exercise: {exc}")
         else:
             gif_data_uri.clear()
-            st.session_state.notice = "Exercise moved to the recycle bin and removed from plans."
+            st.session_state.notice = "Exercise moved to the recycle bin. Saved plans and workouts were not changed."
             st.rerun()
     if cancel.button("Cancel"):
         st.rerun()
@@ -461,6 +459,7 @@ def admin_login_dialog() -> None:
             st.session_state.admin_requested = True
             st.session_state.admin_day = today
             st.session_state.selected_group = None
+            st.session_state.page = "library"
             st.rerun()
         st.error("Incorrect password.")
     if st.button("Cancel"):
@@ -490,6 +489,23 @@ def discard_plan() -> None:
 def plan_controls() -> None:
     count = exercise_count(len(st.session_state.plan_selection))
     st.info(f"Building your plan: {count} selected. Choose exercises across muscle groups.")
+    available = {
+        Exercise(group, section, path.name)
+        for group, sections in catalog.items()
+        for section, categories in sections.items()
+        for paths in categories.values()
+        for path in paths
+    }
+    unavailable = sorted(st.session_state.plan_selection - available)
+    if unavailable:
+        st.warning("These saved exercises are no longer in the library. Remove them before saving this plan.")
+        for item in unavailable:
+            if st.button(
+                f"Remove {display_name(Path(item.filename).stem)} · {display_name(item.group)} / {display_name(item.section)}",
+                key=f"remove-unavailable-{item.group}-{item.section}-{item.filename}",
+            ):
+                st.session_state.plan_selection.remove(item)
+                st.rerun()
     with st.container(horizontal=True, horizontal_alignment="right"):
         if st.button("Discard plan"):
             discard_plan()
@@ -523,14 +539,16 @@ def home_screen() -> None:
     )
     st.markdown(
         '<div class="hero-subtitle">'
-        + ("Choose muscle groups and select exercises for your plan" if st.session_state.building_plan
-           else "Admin mode · choose a muscle group to manage exercises" if admin_active()
+        + ("Admin mode · choose a muscle group to manage exercises" if admin_active()
+           else "Choose muscle groups and select exercises for your plan" if st.session_state.building_plan
            else "Choose a muscle group to explore every exercise")
         + "</div>",
         unsafe_allow_html=True,
     )
 
-    if st.session_state.building_plan:
+    if admin_active():
+        pass
+    elif st.session_state.building_plan:
         plan_controls()
     else:
         with st.container(horizontal=True, horizontal_alignment="center"):
@@ -578,7 +596,7 @@ def home_screen() -> None:
         data={"adminActive": admin_active()},
         on_open_admin_change=lambda: None,
     )
-    if result.open_admin and not admin_active():
+    if result.open_admin and not admin_active() and not st.session_state.building_plan:
         admin_login_dialog()
 
 
@@ -589,7 +607,7 @@ def detail_screen(group: str) -> None:
             st.session_state.selected_group = None
             st.rerun()
 
-    if st.session_state.building_plan:
+    if st.session_state.building_plan and not admin_active():
         plan_controls()
 
     sections = catalog[group]
@@ -618,7 +636,7 @@ def detail_screen(group: str) -> None:
             with st.container(key=f"exercise-row-{group}-{section}", horizontal=True, wrap=False):
                 for path, category in exercises:
                     with st.container(width=220):
-                        if st.session_state.building_plan:
+                        if st.session_state.building_plan and not admin_active():
                             with st.container(key=f"plan-exercise-{group}-{section}-{path.stem}"):
                                 st.markdown(
                                     fixed_gif_html(path, display_name(path.stem), category),
@@ -768,7 +786,14 @@ if st.session_state.admin_requested and not admin_active():
     st.session_state.selected_group = None
     st.warning("Admin access expired. Sign in again to manage exercises.")
 
-if st.session_state.page == "save_plan":
+if admin_active():
+    st.session_state.page = "library"
+    if st.session_state.selected_group in catalog:
+        detail_screen(st.session_state.selected_group)
+    else:
+        st.session_state.selected_group = None
+        home_screen()
+elif st.session_state.page == "save_plan":
     save_plan_screen()
 elif st.session_state.page == "plans":
     plans_screen()
@@ -777,7 +802,7 @@ elif st.session_state.page == "view_plan":
 elif st.session_state.page == "record_workout":
     record_workout_screen(DATA_ROOT, PLANS_ROOT, GIF_ROOT)
 elif st.session_state.page == "profile":
-    profile_screen(DATA_ROOT)
+    profile_screen(DATA_ROOT, PLANS_ROOT)
 elif st.session_state.page == "analytics":
     analytics_screen(DATA_ROOT)
 elif st.session_state.selected_group in catalog:

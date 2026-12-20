@@ -1,7 +1,7 @@
 {
   "version": 1,
   "name": "Sudhanshu",
-  "height_inches": 69,
+  "height_inches": 64,
   "gender": "Male",
   "age": 26,
   "blood_group": "O+",
@@ -60,7 +60,7 @@
     },
     {
       "date": "2026-12-14",
-      "weight_kg": 77.3
+      "weight_kg": 69.0
     }
   ]
 }

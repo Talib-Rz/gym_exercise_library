@@ -9,9 +9,6 @@ import uuid
 from dataclasses import dataclass
 from pathlib import Path
 
-from admin_storage import recycle_exercise
-
-
 _LOCK = threading.RLock()
 
 
@@ -186,28 +183,3 @@ def delete_plan(root: Path, plan_id: str, revision: str) -> None:
         if plan.revision != revision:
             raise ValueError("This plan changed. Return to the list and review it before deleting.")
         _save_plans(root, [item for item in _list_plans(root) if item.plan_id != plan_id])
-
-
-def recycle_and_update_plans(
-    gif_root: Path, recycle_root: Path, plans_root: Path, exercise: Exercise, category: str = ""
-) -> Path:
-    with _LOCK:
-        plans = _list_plans(plans_root)
-        changed = any(exercise in plan.exercises for plan in plans)
-        path = _plan_path(plans_root)
-        original = path.read_bytes() if changed else None
-        if changed:
-            updated = [
-                Plan(plan.plan_id, plan.name, tuple(item for item in plan.exercises if item != exercise))
-                for plan in plans
-            ]
-            _save_plans(plans_root, updated)
-        try:
-            return recycle_exercise(gif_root, recycle_root, exercise.group, exercise.section, exercise.filename, category)
-        except (OSError, ValueError) as exc:
-            if original is not None:
-                try:
-                    _atomic_write(path, original)
-                except OSError as rollback_error:
-                    raise OSError(f"Could not delete exercise ({exc}); restoring plans also failed: {rollback_error}") from rollback_error
-            raise

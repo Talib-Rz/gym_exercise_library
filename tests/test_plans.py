@@ -3,12 +3,11 @@ import shutil
 import tempfile
 import unittest
 from pathlib import Path
-from unittest.mock import patch
 
 from PIL import Image
 from streamlit.testing.v1 import AppTest
 
-from plan_storage import Exercise, create_plan, delete_plan, list_plans, load_plan, recycle_and_update_plans, update_plan
+from plan_storage import Exercise, create_plan, delete_plan, list_plans, load_plan, update_plan
 
 
 def gif_bytes():
@@ -49,19 +48,6 @@ class PlanTests(unittest.TestCase):
             load_plan(self.plans, "..")
         delete_plan(self.plans, second.plan_id, second.revision)
         self.assertEqual([item.name for item in list_plans(self.plans)], ["Push day"])
-
-    def test_recycling_updates_all_plans_and_rolls_back_on_failure(self):
-        first = create_plan(self.plans, self.gifs, "Monday", {self.chest, self.back})
-        second = create_plan(self.plans, self.gifs, "Friday", {self.chest})
-        with patch("plan_storage.recycle_exercise", side_effect=OSError("move failed")):
-            with self.assertRaisesRegex(OSError, "move failed"):
-                recycle_and_update_plans(self.gifs, self.root / "recycle_bin", self.plans, self.chest, "barbell")
-        self.assertEqual(load_plan(self.plans, first.plan_id).revision, first.revision)
-        self.assertEqual(load_plan(self.plans, second.plan_id).revision, second.revision)
-        recycled = recycle_and_update_plans(self.gifs, self.root / "recycle_bin", self.plans, self.chest, "barbell")
-        self.assertEqual(recycled.read_bytes(), gif_bytes())
-        self.assertEqual(load_plan(self.plans, second.plan_id).exercises, ())
-        self.assertEqual(set(load_plan(self.plans, first.plan_id).exercises), {self.back})
 
     def test_equipment_order_in_library_selection_and_saved_plan(self):
         section = self.gifs / "chest" / "upper_chest"

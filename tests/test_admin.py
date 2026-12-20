@@ -10,6 +10,8 @@ from PIL import Image
 from streamlit.testing.v1 import AppTest
 
 from admin_storage import add_exercise, india_date, recycle_exercise
+from plan_storage import Exercise, create_plan, load_plan
+from workout_storage import WorkoutSet, load_tracker, save_measurement, save_profile, save_workout
 
 
 def image_bytes(image_format: str = "GIF") -> bytes:
@@ -116,7 +118,8 @@ class AdminAppTests(unittest.TestCase):
                 app.session_state.admin_day = today
                 app.run()
                 self.assertTrue(any(b.label == "Exit admin" for b in app.button))
-                self.assertTrue(any(b.label == "My Plans" for b in app.button))
+                self.assertFalse(any(b.label in ("My Plans", "Workout Calendar", "Analytics", "Personal Info")
+                                     for b in app.button))
                 app.button(key="open-chest").click().run()
                 self.assertEqual(len([b for b in app.button if b.label == "+ Add new"]), 1)
                 app.button(key="delete-chest-upper_chest-sample").click().run()
@@ -134,6 +137,55 @@ class AdminAppTests(unittest.TestCase):
                 next(b for b in app.button if b.label == "Exit admin").click().run()
                 self.assertFalse(any(b.label in ("Admin", "Exit admin") for b in app.button))
                 self.assertTrue(any(b.label == "My Plans" for b in app.button))
+
+    def test_admin_removes_only_exercise_and_user_can_update_missing_plan_item(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            shutil.copyfile(Path(__file__).resolve().parent.parent / "app.py", root / "app.py")
+            section = root / "gifs" / "chest" / "upper_chest" / "barbell"
+            section.mkdir(parents=True)
+            (section / "sample.gif").write_bytes(image_bytes())
+            (section / "other.gif").write_bytes(image_bytes())
+            exercise = Exercise("chest", "upper_chest", "sample.gif")
+            other = Exercise("chest", "upper_chest", "other.gif")
+            plans, data, gifs = root / "user_plans", root / "user_data", root / "gifs"
+            plan = create_plan(plans, gifs, "Monday", {exercise, other})
+            save_profile(data, load_tracker(data).revision, 67, "Test")
+            save_measurement(data, load_tracker(data).revision, india_date().isoformat(), 70)
+            save_workout(data, plans, gifs, load_tracker(data).revision, None,
+                         india_date().isoformat(), exercise, (WorkoutSet(8, 40),))
+            originals = {path: path.read_bytes() for path in
+                         (plans / "plans.json", data / "user_info.json", data / "user_workout.json")}
+            app = AppTest.from_file(str(root / "app.py"), default_timeout=30).run()
+            app.session_state.admin_requested = True
+            app.session_state.admin_day = india_date()
+            app.session_state.page = "plans"
+            app.run()
+            self.assertFalse(any(b.label in ("My Plans", "Create new plan", "Workout Calendar", "Analytics", "Personal Info")
+                                 for b in app.button))
+            app.button(key="open-chest").click().run()
+            app.button(key="add-chest-upper_chest").click().run()
+            next(item for item in app.text_input if item.label == "Exercise name").set_value("New exercise")
+            app.file_uploader[0].upload("new.gif", image_bytes())
+            next(button for button in app.button if button.label == "Add exercise").click().run()
+            self.assertTrue((section / "new_exercise.gif").exists())
+            self.assertEqual({path: path.read_bytes() for path in originals}, originals)
+            app.button(key="delete-chest-upper_chest-sample").click().run()
+            next(button for button in app.button if button.label == "Move to recycle bin").click().run()
+            self.assertFalse((section / "sample.gif").exists())
+            self.assertEqual({path: path.read_bytes() for path in originals}, originals)
+            self.assertEqual(load_plan(plans, plan.plan_id).exercises, plan.exercises)
+            next(button for button in app.button if button.label == "Back").click().run()
+            next(button for button in app.button if button.label == "Exit admin").click().run()
+            next(button for button in app.button if button.label == "My Plans").click().run()
+            app.button(key=f"view-plan-{plan.plan_id}").click().run()
+            self.assertTrue(any("unavailable in the GIF library" in warning.value for warning in app.warning))
+            next(button for button in app.button if button.label == "Edit this plan").click().run()
+            app.button(key="remove-unavailable-chest-upper_chest-sample.gif").click().run()
+            next(button for button in app.button if button.label == "Save plan").click().run()
+            next(button for button in app.button if button.label == "Save plan").click().run()
+            self.assertEqual(load_plan(plans, plan.plan_id).exercises, (other,))
+            self.assertFalse(app.exception)
 
 
 if __name__ == "__main__":

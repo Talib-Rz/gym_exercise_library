@@ -4,14 +4,15 @@ import tempfile
 import unittest
 from datetime import date, timedelta
 from pathlib import Path
+from unittest.mock import patch
 
 from streamlit.testing.v1 import AppTest
 
 from admin_storage import india_date
-from plan_storage import Exercise, create_plan, delete_plan, update_plan
+from plan_storage import Exercise, create_plan, delete_plan, list_plans, update_plan
 from workout_storage import (
     ProfileDetails, WorkoutSet, delete_measurement, delete_workout, load_tracker, plan_exercises,
-    save_measurement, save_profile, save_workout,
+    reset_user_data, save_measurement, save_profile, save_workout,
 )
 from workout_ui import _bmi_category
 
@@ -196,6 +197,65 @@ class WorkoutTests(unittest.TestCase):
         self.assertEqual(load_tracker(self.data).details, ProfileDetails("Non-binary", 30, "O+"))
         self.assertEqual(next(item.value for item in app.metric if item.label == "Current body weight"), "70 kg")
         self.assertFalse(app.exception)
+
+    def test_reset_user_data_confirmation_and_new_start(self):
+        create_plan(self.plans, self.gifs, "Monday", {self.press})
+        save_profile(self.data, load_tracker(self.data).revision, 67, "Test", ProfileDetails(age=30))
+        save_measurement(self.data, load_tracker(self.data).revision, self.today, 70)
+        save_workout(self.data, self.plans, self.gifs, load_tracker(self.data).revision,
+                     None, self.today, self.press, (WorkoutSet(8, 40),))
+        old_revision = load_tracker(self.data).revision
+        app = self.app()
+        app.button(key="profile-button").click().run()
+        app.button(key="reset-user-data").click().run()
+        self.assertTrue(any("permanently removes" in item.value for item in app.warning))
+        next(button for button in app.button if button.label == "Cancel").click().run()
+        self.assertEqual(len(list_plans(self.plans)), 1)
+        self.assertEqual(load_tracker(self.data).name, "Test")
+        app.button(key="reset-user-data").click().run()
+        next(button for button in app.button if button.label == "Reset all data").click().run()
+        tracker = load_tracker(self.data)
+        self.assertEqual((tracker.name, tracker.height_inches, tracker.measurements, tracker.workouts),
+                         ("", None, (), ()))
+        self.assertEqual(tracker.details, ProfileDetails())
+        self.assertNotEqual(tracker.revision, old_revision)
+        self.assertEqual(list_plans(self.plans), [])
+        self.assertTrue((self.gifs / "chest" / "upper" / "barbell" / "press.gif").exists())
+        with self.assertRaisesRegex(ValueError, "changed"):
+            save_profile(self.data, old_revision, 67, "Old")
+        create_plan(self.plans, self.gifs, "New plan", {self.press})
+        save_profile(self.data, tracker.revision, 68, "New")
+        self.assertEqual(load_tracker(self.data).name, "New")
+        self.assertFalse(app.exception)
+
+    def test_reset_rejects_stale_data_and_restores_failed_writes(self):
+        from plan_storage import _atomic_write
+
+        plan = create_plan(self.plans, self.gifs, "Monday", {self.press})
+        save_profile(self.data, load_tracker(self.data).revision, 67, "Test")
+        revision = load_tracker(self.data).revision
+        plan_revisions = ((plan.plan_id, plan.revision),)
+        create_plan(self.plans, self.gifs, "Tuesday", {self.pushup})
+        with self.assertRaisesRegex(ValueError, "Plans changed"):
+            reset_user_data(self.data, self.plans, revision, plan_revisions)
+        plan_revisions = tuple((item.plan_id, item.revision) for item in list_plans(self.plans))
+        save_measurement(self.data, revision, self.today, 70)
+        with self.assertRaisesRegex(ValueError, "tracker changed"):
+            reset_user_data(self.data, self.plans, revision, plan_revisions)
+        revision = load_tracker(self.data).revision
+        original_info = (self.data / "user_info.json").read_bytes()
+
+        def fail_workout_write(path, content):
+            if path.name == "user_workout.json":
+                raise OSError("write failed")
+            return _atomic_write(path, content)
+
+        with patch("workout_storage._atomic_write", side_effect=fail_workout_write):
+            with self.assertRaisesRegex(OSError, "write failed"):
+                reset_user_data(self.data, self.plans, revision, plan_revisions)
+        self.assertEqual((self.data / "user_info.json").read_bytes(), original_info)
+        self.assertEqual(len(list_plans(self.plans)), 2)
+        self.assertFalse((self.data / "user_workout.json").exists())
 
     def test_record_edit_calendar_and_analytics(self):
         create_plan(self.plans, self.gifs, "Monday", {self.press})

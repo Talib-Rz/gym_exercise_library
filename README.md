@@ -51,6 +51,10 @@ entry. Entries are saved to the selected calendar date. Use **Personal Info**
 on the home page to manage your name, gender, age, height and blood group.
 Current body weight is shown from the latest measurement through today; it is
 updated through the calendar, not the profile form. Age is entered manually.
+**Reset user data** on that page permanently clears the profile, body weights,
+workouts and all plans after confirmation, while keeping the exercise library.
+Back up any data you want to keep first. Resetting local files does not remove
+copies from Git history, backups, or other deployments.
 
 Log an available exercise from any of your plans for any date from 1900 onward.
 Body weight is optional and saves with the workout when entered; it can also
@@ -88,15 +92,17 @@ local machine; do not expose it to a network or the public internet.
 All plans are stored in `user_plans\plans.json`. Profile details and dated
 body weights are stored in `user_data\user_info.json`; workout entries are
 stored in `user_data\user_workout.json`. Files are created on first save and
-excluded from Git. Plans contain exercise references, not GIF copies.
+are currently tracked by Git in this repository. Do not push personal data;
+resetting the app does not remove it from Git history. Plans contain exercise references, not GIF copies.
 Workout entries include an ID, date, exercise identity, equipment snapshot
 and ordered reps/weight sets.
 Editing replaces saved data without a separate edit-history log.
 Older `user_data\plans` and `user_data\workouts.json` files are not
 automatically migrated. Back them up and migrate them before using this
 version; the app stops rather than silently ignoring them.
-Deleting an exercise
-through admin removes that specific group/section/file from all saved plans.
+Deleting an exercise through admin leaves saved plans and workouts unchanged.
+Plans containing it show an unavailable-exercise warning; remove the missing
+exercise when editing the plan, or restore it to the same muscle part.
 Moving a GIF between equipment folders within the same muscle part preserves
 saved plan references. Moving it to another muscle part or deleting it manually
 can leave unavailable references.
@@ -107,7 +113,8 @@ coordinate writes across multiple server processes or machines.
 
 Double-click the footer text on the home page to open the date-code prompt.
 You can also focus the footer and press Enter or Space twice. Enter the current date in India as
-`DDMMYYYY`. Access expires at the next midnight in India. The admin view can
+`DDMMYYYY`. Access expires at the next midnight in India. Admin mode hides user
+plans, workouts, analytics and personal information. The admin view can
 add a named GIF to an existing equipment folder or move an exercise to `recycle_bin`,
 preserving its original filename. Re-adding an existing filename is rejected.
 Choose an existing equipment folder when uploading.

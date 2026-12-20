@@ -15,7 +15,7 @@ from catalog import display_name, equipment_rank
 from plan_storage import Exercise, list_plans
 from workout_storage import (
     BLOOD_GROUPS, WEIGHTED_EQUIPMENT, Measurement, ProfileDetails, Tracker, Workout, WorkoutSet, delete_measurement, delete_workout,
-    load_tracker, plan_exercises, save_measurement, save_profile, save_workout,
+    load_tracker, plan_exercises, reset_user_data, save_measurement, save_profile, save_workout,
 )
 
 
@@ -472,7 +472,26 @@ def _profile_editor(root: Path, tracker: Tracker, revision: str) -> None:
             _refresh(root, "Profile saved.")
 
 
-def profile_screen(root: Path) -> None:
+@st.dialog("Reset all user data?")
+def _confirm_user_reset(root: Path, plans_root: Path, revision: str, plan_revisions: tuple[tuple[str, str], ...]) -> None:
+    st.warning("This permanently removes your personal information, body weights, workouts, and all plans. "
+               "The exercise library stays unchanged. This cannot be undone.")
+    with st.container(horizontal=True, horizontal_alignment="distribute", wrap=False):
+        if st.button("Reset all data", type="primary"):
+            try:
+                reset_user_data(root, plans_root, revision, plan_revisions)
+            except (ValueError, OSError) as exc:
+                st.error(f"Could not reset user data: {exc}")
+            else:
+                st.session_state.clear()
+                st.session_state.page = "library"
+                st.session_state.notice = "User data reset."
+                st.rerun()
+        if st.button("Cancel"):
+            st.rerun()
+
+
+def profile_screen(root: Path, plans_root: Path) -> None:
     with st.container(horizontal=True, horizontal_alignment="distribute", vertical_alignment="center"):
         st.title("Personal information")
         if st.button("Back"):
@@ -491,6 +510,13 @@ def profile_screen(root: Path) -> None:
             _refresh(root, "Tracker reloaded.")
         return
     _profile_editor(root, tracker, st.session_state.tracker_revision)
+    if st.button("Reset user data", key="reset-user-data"):
+        try:
+            plan_revisions = tuple((plan.plan_id, plan.revision) for plan in list_plans(plans_root))
+        except (ValueError, OSError) as exc:
+            st.error(f"Could not open reset confirmation: {exc}")
+        else:
+            _confirm_user_reset(root, plans_root, tracker.revision, plan_revisions)
 
 
 def _workout_day_screen(
